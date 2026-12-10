@@ -1,7 +1,7 @@
 import {render,browserMeasure,pngBlob,svgBlob,listThemes} from '../engine/index.mjs';
 import {cohortOptions,recommend,searchExamMatches,manualExam,conflicts} from '../domain/schedule/index.mjs';
 import {dateLabel,timeLabel} from '../engine/layout.mjs';
-import {specimens,activeCollections,families,familyOf,specimensFor,specimenPresets,assertDeviceDimensions} from './catalog.mjs';
+import {specimens,activeCollections,families,familyOf,specimensFor,specimenPresets,assertDeviceDimensions,detectGothamAssets} from './catalog.mjs';
 import {validateDataset,selectedExams,chooseCohort,canConfirm,forRender,saveSetup,restoreSetup,profileComplete} from './state.mjs';
 const $=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const measure=browserMeasure(), empty={manifest:{campus:'Manual',term:'Custom'},exams:[]};
@@ -41,7 +41,7 @@ $('print-gallery').onclick=printSchedule;$('print-editor').onclick=printSchedule
 $('png').onclick=()=>download('png');$('svg').onclick=()=>download('svg');
 // Load campus data before first setup, but do not trap users on a failed request.
 async function loadData(url){try{const response=await fetch(url,{signal:AbortSignal.timeout(8000)});if(!response.ok)throw new Error('Schedule request returned HTTP '+response.status+'. Serve the repository root from the phase5-theme-ecosystem branch.');return validateDataset(await response.json());}catch(e){dataLoadError=e.message||'Could not load the bundled schedule.';return null;}}
-campusData=await loadData('./src/data/islamabad-fall-2026.json');if(campusData)sample={manifest:campusData.manifest,exams:campusData.exams.filter(e=>e.cohorts.some(c=>c.program==='BS(CS)'&&c.batch===2025&&c.section==='J'))};
+[campusData]=await Promise.all([loadData('./src/data/islamabad-fall-2026.json'),detectGothamAssets()]);if(campusData)sample={manifest:campusData.manifest,exams:campusData.exams.filter(e=>e.cohorts.some(c=>c.program==='BS(CS)'&&c.batch===2025&&c.section==='J'))};
 $('startup-note').hidden=true;
 try{committed=restoreSetup(localStorage,{campus:campusData});}catch{}
 if(committed){manualId=Math.max(0,...committed.manual.map(e=>Number(e.id.replace('manual-',''))||0));firstRun=false;$('main').hidden=false;summary();gallery();route();}else{openSchedule();}

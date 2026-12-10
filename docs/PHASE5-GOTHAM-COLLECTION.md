@@ -32,3 +32,7 @@ Open `http://localhost:8000/?prototypes=1`. Pick your schedule and open Special 
 - Chromium with actual supplied JPEG bytes: gallery, Crimson Ledge schedule-only PNG download, Gotham Eclipse phone SVG download with embedded JPEG, mobile viewport width. The sandbox uses data-URL module loading and intercepted local asset fetches, not live HTTP hosting. Four desktop and two phone editions were visually reviewed at the default resolution; the phone framing and monochrome treatment were adjusted in a second pass.
 - 52/52 short-name PNG combinations of 26 edition/preset pairs × two compositions passed with all eight BCS-3J fixture IDs and exact dimensions. The same 52 dense full-name cases report explicit capacity errors because the two very long same-day official religion course titles cannot fit. No truncation, hidden exams, or layout switching. All six editions also passed full-name PNG export with the ordinary six-paper schedule at their default size (58 total successful PNGs). Real-device clock placement and browser engines other than Chromium are untested.
 - Public release remains gated on artwork rights and deployment validation. No source schedule data changed.
+
+## Gallery availability update
+
+The prototype query flag is no longer required. The normal gallery automatically discovers installed JPEGs and shows only the editions with available artwork. The four asset paths are no longer ignored by Git. See [Artwork credits](ARTWORK-CREDITS.md). Attribution does not grant reuse rights. The source changes alone do not install the four image files.

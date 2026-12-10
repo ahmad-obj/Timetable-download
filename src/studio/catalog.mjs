@@ -17,8 +17,22 @@ const references=families.flatMap(f=>reference.map(s=>{
   description:phone?s.description+(layoutStyle==='calendar'?' · Weekly grid':' · Exam list'):s.description};
 }));
 export const crimsonPrototype={id:'crimson-knight-desktop',themeId:'crimson-knight',variantId:'default',name:'Crimson Knight',description:'Desktop · private artwork prototype',collectionIds:['special'],deviceMode:'desktop',layoutStyle:'calendar',ratioRange:[1.6,2.5],presets:['1920x1200','1920x1080','2560x1440','3440x1440','3840x2160']};
-export const gothamPrototypes=editions.map(e=>({id:e.id+'-edition',themeId:e.id,variantId:'default',name:e.name,description:e.description+' · Local artwork prototype',collectionIds:['special'],deviceMode:e.deviceMode,layoutStyle:'calendar',prototype:true,ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[0.4,0.57]}));
-export const specimens=[...references,...(typeof location!=='undefined'&&new URLSearchParams(location.search).get('prototypes')==='1'?gothamPrototypes:[])];
+export const gothamPrototypes=editions.map(e=>({id:e.id+'-edition',themeId:e.id,variantId:'default',name:e.name,description:e.description,collectionIds:['special'],deviceMode:e.deviceMode,layoutStyle:'calendar',prototype:true,ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[0.4,0.57]}));
+export const specimens=[...references];
+// The normal gallery exposes an artwork edition only if its asset is installed.
+export function setGothamAvailability(available){
+ const enabled=gothamPrototypes.filter(s=>available.has(editions.find(e=>e.id===s.themeId).art));
+ specimens.splice(0,specimens.length,...references,...enabled);
+}
+export async function detectGothamAssets(fetchAsset=fetch){
+ const names=[...new Set(editions.map(e=>e.art))];
+ const found=await Promise.all(names.map(async name=>{
+  try{const response=await fetchAsset('./src/engine/themes/assets/'+name,{method:'HEAD',signal:AbortSignal.timeout(3000)});
+   return response.ok&&/^image\/jpeg(?:;|$)/i.test(response.headers.get('content-type')??'')?name:null;
+  }catch{return null;}
+ }));
+ const available=new Set(found.filter(Boolean));setGothamAvailability(available);return available;
+}
 export const familyOf=id=>families.find(f=>f.id===id);
 export const specimensFor=id=>specimens.filter(s=>s.deviceMode===id);
 export const activeCollections=id=>collections.filter(c=>(id?specimensFor(id):specimens).some(s=>s.collectionIds.includes(c.id)));

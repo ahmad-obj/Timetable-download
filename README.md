@@ -51,3 +51,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 Open http://127.0.0.1:8000/ in a browser. Serve the repository root, not the `src` directory or a file:// URL. The official schedule is already committed at `src/data/islamabad-fall-2026.json`; no workbook import is needed. If the schedule fails to load, check that http://127.0.0.1:8000/src/data/islamabad-fall-2026.json returns JSON, and inspect the browser console and network errors. For the six local artwork prototypes, first run `python3 scripts/install-gotham-artwork.py /path/to/images` using the four supplied original JPEGs and open http://127.0.0.1:8000/?prototypes=1. Artwork is intentionally not redistributed in the public Git repository. See [Gotham collection instructions](docs/PHASE5-GOTHAM-COLLECTION.md).
 
 Subject fitting now retries at smaller sizes for indivisible words, with wrapping only at word boundaries and explicit capacity limits at the existing font-size floor. 59 unit tests and the Chromium studio walkthrough passed; actual HTTP hosting on the user's machine was not inspected.
+
+
+### Artwork availability update
+
+The normal gallery discovers installed artwork automatically; no `?prototypes=1` query parameter is required. See [Artwork credits](docs/ARTWORK-CREDITS.md). The four artwork filenames may now be tracked in Git; attribution is not a license.
