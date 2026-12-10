@@ -30,4 +30,4 @@ The architectural proposal and acceptance criteria live in [docs/ARCHITECTURE.md
 
 ## Status
 
-Planning only. No application, dataset, deployment, or tests exist yet. Website brand and UI direction require Ahmad's approval; the technical proposal can evolve based on measured implementation evidence.
+Schedule intelligence and adaptive renderer are implemented on the phase branches; dataset review and broad browser testing remain pending. Ahmad approved Contact Sheet as the website direction on 10 December 2026. See [PRODUCT.md](PRODUCT.md), [DESIGN.md](DESIGN.md), and [gallery/studio brief](docs/surfaces/gallery-studio.md). The production UI, final brand, complete theme catalogue and deployment are not yet implemented.
