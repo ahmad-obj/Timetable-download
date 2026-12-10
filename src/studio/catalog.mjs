@@ -1,5 +1,21 @@
 // Collection and specimen metadata: renderer modules remain independent of gallery organization.
 export const collections=[{id:'essentials',name:'Essentials',description:'Simple, clear, made for every day.'},{id:'abstract',name:'Abstract & Generative',description:'Geometry, color and computation.'},{id:'editorial',name:'Editorial & Typography',description:'Type-led compositions.'},{id:'special',name:'Special Editions',description:'Original, individually directed artwork.'}];
-export const specimens=[{id:'daylight',themeId:'swiss',variantId:'default',name:'Daylight',description:'Ivory and cobalt · Reference design',collectionIds:['essentials']},{id:'after-hours',themeId:'swiss',variantId:'night',name:'After Hours',description:'Deep navy and soft blue · Reference design',collectionIds:['essentials']}];
-export const activeCollections=()=>collections.filter(c=>specimens.some(s=>s.collectionIds.includes(c.id)));
+// A device family is an art-direction boundary, not a resize setting.
+export const families=[
+ {id:'desktop',name:'Desktop',description:'Landscape wallpapers for laptops and monitors.',preview:{width:960,height:600},range:[1.01,4]},
+ {id:'phone-lock',name:'Phone lock screen',description:'Portrait artwork with space for the clock.',preview:{width:540,height:1170},range:[0.3,0.75]},
+ {id:'tablet',name:'Tablet',description:'Tablet-specific landscape and portrait compositions.',preview:{width:960,height:720},range:[0.65,1.8]}
+];
 export const presets={desktop:['1920x1200','1920x1080','2560x1440','3440x1440','3840x2160'],tablet:['2048x1536','1536x2048','1920x1280','1080x1080'],'phone-lock':['1080x2340','1080x2400','1080x1920'],custom:['custom']};
+// Generic reference specimens intentionally share the existing Swiss renderer. Future art can use independent modules and IDs.
+const reference=[{id:'daylight',themeId:'swiss',variantId:'default',name:'Daylight',description:'Ivory and cobalt · Reference design',collectionIds:['essentials']},{id:'after-hours',themeId:'swiss',variantId:'night',name:'After Hours',description:'Deep navy and soft blue · Reference design',collectionIds:['essentials']}];
+export const specimens=families.flatMap(f=>reference.map(s=>({...s,id:f.id==='desktop'?s.id:f.id+'-'+s.id,deviceMode:f.id})));
+export const familyOf=id=>families.find(f=>f.id===id);
+export const specimensFor=id=>specimens.filter(s=>s.deviceMode===id);
+export const activeCollections=id=>collections.filter(c=>(id?specimensFor(id):specimens).some(s=>s.collectionIds.includes(c.id)));
+export function specimenPresets(s){return s.presets??presets[s.deviceMode]??[];}
+export function assertDeviceDimensions(s,{width,height}){
+ const f=familyOf(s.deviceMode),range=s.ratioRange??f?.range;
+ if(!range||![width,height].every(x=>Number.isFinite(x)&&x>0)||width/height<range[0]||width/height>range[1])throw new RangeError('These dimensions do not suit this '+(f?.name??'device')+' design. Choose a compatible size or another device collection.');
+ return {width,height};
+}

@@ -1,0 +1,7 @@
+# Device-specific wallpaper catalogue
+
+Approved change: choose a device family in the gallery, before choosing artwork. Desktop, phone lock screen and tablet are separate catalogue families. There is no device switch in the editor. Each specimen has its own stable route ID and immutable deviceMode; multiple editions can share a renderer today or use entirely independent theme modules later. Only populated device and collection categories appear. Tablet is retained as a separate optional family, not forced into desktop or phone.
+
+Existing Daylight/After Hours are generic reference variants only; their device-specific editions reuse the Swiss renderer. No new artwork. Desktop IDs stay compatible; phone and tablet IDs are prefixed. Native preview ratios and phone safe-area rendering apply in the gallery itself. Returning from the editor preserves the current device/collection, and direct links select the right family. Resolution presets and compatible custom dimensions remain in the editor; future specimens may narrow their allowed ratios and presets. Device dimension checks supplement existing renderer pixel and legibility limits. Printable PDF is unaffected.
+
+Use `npm test` and `python tests/studio_browser.py` to verify. Future theme authors should create independent renderer modules for families with distinct art direction, and not assume every design must be offered for all devices.
