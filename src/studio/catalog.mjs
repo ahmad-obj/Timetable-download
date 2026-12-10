@@ -1,4 +1,5 @@
 import {editions} from '../engine/themes/gotham-manifests.mjs';
+import {graphicEditions} from '../engine/themes/graphic-editions.mjs';
 // Collection and specimen metadata: renderer modules remain independent of gallery organization.
 export const collections=[{id:'essentials',name:'Essentials',description:'Simple, clear, made for every day.'},{id:'abstract',name:'Abstract & Generative',description:'Geometry, color and computation.'},{id:'editorial',name:'Editorial & Typography',description:'Type-led compositions.'},{id:'special',name:'Special Editions',description:'Original, individually directed artwork.'}];
 // A device family is an art-direction boundary, not a resize setting.
@@ -18,11 +19,12 @@ const references=families.flatMap(f=>reference.map(s=>{
 }));
 export const crimsonPrototype={id:'crimson-knight-desktop',themeId:'crimson-knight',variantId:'default',name:'Crimson Knight',description:'Desktop · private artwork prototype',collectionIds:['special'],deviceMode:'desktop',layoutStyle:'calendar',ratioRange:[1.6,2.5],presets:['1920x1200','1920x1080','2560x1440','3440x1440','3840x2160']};
 export const gothamPrototypes=editions.map(e=>({id:e.id+'-edition',themeId:e.id,variantId:'default',name:e.name,description:e.description,collectionIds:['special'],deviceMode:e.deviceMode,layoutStyle:'calendar',prototype:true,ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[0.4,0.57]}));
-export const specimens=[...references];
+export const graphicSpecimens=graphicEditions.map(e=>({id:e.id,themeId:e.id,variantId:'default',name:e.name,description:e.description,collectionIds:[e.collection],deviceMode:e.deviceMode,layoutStyle:'calendar',ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[.4,.57]}));
+export const specimens=[...references,...graphicSpecimens];
 // The normal gallery exposes an artwork edition only if its asset is installed.
 export function setGothamAvailability(available){
  const enabled=gothamPrototypes.filter(s=>available.has(editions.find(e=>e.id===s.themeId).art));
- specimens.splice(0,specimens.length,...references,...enabled);
+ specimens.splice(0,specimens.length,...references,...graphicSpecimens,...enabled);
 }
 export async function detectGothamAssets(fetchAsset=fetch){
  const names=[...new Set(editions.map(e=>e.art))];

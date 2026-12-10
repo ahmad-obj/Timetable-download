@@ -1,0 +1,7 @@
+# Optional placement and graphic editions
+
+All occupied exam slots use a single visual treatment regardless of theory/lab type; exam names retain Lab. The new calendar layer is separate from art, heading and footer. Edit calendar placement opens a temporary selection frame with four proportional corner handles, dragging, a size slider, arrow-key movement, Done and Reset. Translation and scale are constrained to the existing device safe region. The original layout is unchanged by default; changing other editor settings resets placement. Moving the calendar over artwork or headings is an intentional manual override and can reduce contrast. PNG and SVG share the same transform, without the editing frame.
+
+Added original graphic calendar families: Cobalt Index (desktop/phone), Redline (desktop), Solar Archive (desktop/phone). Each supports full/schedule-only, short/full names, fixed rows, adaptive typography and compatible dimensions. No new third-party assets. Existing Gotham artworks remain unchanged.
+
+Verification: 66 Node tests, including every new preset and naming/composition mode and exact lab/theory equality. Chromium: pointer corner resizing, drag, reset, SVG download with transform and no selection frame, mobile-sized preview size control, 20 real PNG exports for five editions at default resolutions in four mode combinations. Actual physical-device and cross-browser testing pending.

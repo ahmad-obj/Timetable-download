@@ -8,7 +8,9 @@ export function createScene(input,theme,measure,assets={}){
   assertUniformRows(layout);
   if(r.exams.length&&r.preferences.layoutStyle!=='auto'&&layout.mode!==r.preferences.layoutStyle)throw new Error('Theme must honor its declared layout');
   if(r.preferences.composition==='schedule-only'&&layout.header!==0)throw new Error('Schedule-only layout must release the heading space');
+  let grouped=false;
   const kit={
+    calendar(draw){if(grouped)throw Error("Only one editable timetable group is allowed");grouped=true;nodes.push('<g data-calendar-layer="true">');draw();nodes.push('</g>');},
     rect(x,y,w,h,fill){if(w<0||h<0)throw new Error('Negative dimensions');nodes.push(`<rect x="${num(x)}" y="${num(y)}" width="${num(w)}" height="${num(h)}" fill="${paint(fill)}"/>`);},
     circle(x,y,rad,fill){if(rad<0)throw new Error('Negative radius');nodes.push(`<circle cx="${num(x)}" cy="${num(y)}" r="${num(rad)}" fill="${paint(fill)}"/>`);},
     path(d,fill){if(!/^[MmLlHhVvCcSsQqTtAaZz0-9.,\s+\-]+$/.test(d))throw new Error('Invalid path');nodes.push(`<path d="${esc(d)}" fill="${paint(fill)}"/>`);},
@@ -28,5 +30,5 @@ export function createScene(input,theme,measure,assets={}){
   const adjustedNames=layout.items.flatMap(item=>(item.blocks??[]).filter(b=>b.shortened).map(b=>({id:b.exam.id,code:b.exam.code,title:b.exam.title,label:b.label})));
   const desc=adjustedNames.length?`<desc>${esc(adjustedNames.map(e=>e.label+' = '+e.title).join('; '))}</desc>`:'';
   const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${r.width}" height="${r.height}" viewBox="0 0 ${num(r.W)} ${num(r.H)}" role="img"><title>${esc(r.label)}</title>${desc}<g font-family="${FONT}">${nodes.join('')}</g></svg>`;
-  return {svg,width:r.width,height:r.height,mode:layout.mode,examIds:[...seen],layout,adjustedNames};
+  return {svg,width:r.width,height:r.height,mode:layout.mode,examIds:[...seen],layout,adjustedNames,calendarBounds:grouped?{...layout.body}:null,editBounds:{...r.area}};
 }

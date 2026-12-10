@@ -24,3 +24,6 @@ body{background:var(--canvas)}.mast{height:84px;border-bottom:3px solid var(--in
 
 /* Different caption lengths must not offset the top edges of the artwork. */
 .specimen{align-self:start}
+
+/* Optional placement controls — no editing furniture in the default view or export. */
+.placement-tools{margin-top:12px}.placement-tools #placement-panel{border:1px solid var(--ink);padding:12px;margin-top:8px}.placement-tools p{font-size:13px;margin:0 0 10px}.placement-range{display:flex;flex-direction:row;align-items:center;gap:12px;margin:0 0 10px}.placement-range input[type=range]{flex:1;min-width:0;padding:0;accent-color:var(--blue)}.placement-range output{min-width:45px;text-align:right;font-variant-numeric:tabular-nums}.placement-actions{display:flex;gap:8px;justify-content:flex-end}.artboard.is-editing{touch-action:none;user-select:none}.calendar-move{cursor:move}.calendar-handle.nw,.calendar-handle.se{cursor:nwse-resize}.calendar-handle.ne,.calendar-handle.sw{cursor:nesw-resize}

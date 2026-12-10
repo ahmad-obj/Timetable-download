@@ -25,18 +25,19 @@ export function makeGothamTheme(manifest){
    const {area:a,hero}=geometry(r),b=l.body;
    k.rect(0,0,r.W,r.H,p.bg);k.image(assets.hero,hero.x,hero.y,hero.w,hero.h,hero);
    // The calendar field never crosses the character silhouette. The pale artwork's diagonal is retained above it.
-   if(kind==='silent-descent')k.rect(a.x-8,l.header?b.y-8:a.y-8,a.w+16,a.y+a.h-(l.header?b.y:a.y)+8,p.bg);
+   
    if(l.header){let s=Math.min(phone?70:80,l.header*.59);while(s>26&&measure(r.label,s,700)>a.w)s-=2;
     const lines=wrap(r.label,a.w,s,700,measure);if(!lines||lines.length!==1)throw Error('Title cannot fit');
     k.text(lines[0],a.x,a.y+s,s,p.ink,700,a.w);
     if(r.subtitle){let sub=19;while(sub>14&&measure(r.subtitle,sub,400)>a.w)sub--;k.text(r.subtitle,a.x,a.y+s+24,sub,p.muted,400,a.w);}
    }
+   k.calendar(()=>{if(kind==='silent-descent')k.rect(b.x,b.y,b.w,b.h,p.bg);
    if(l.mode==='calendar'){
     const cw=l.items[0].w,i=l.cellInset,g=l.columnGap;
     ['MON','TUE','WED','THU','FRI','SAT','SUN'].forEach((d,j)=>k.text(d,b.x+j*(cw+g)+i,l.headerY+23,16,p.muted,700,cw-2*i));
-    for(const item of l.items){if(item.hiddenDay||item.day.outsideExamRange)continue;const {day,x,y,w,h}=item,active=day.exams.length>0,lab=active&&day.exams.every(e=>e.kind==='lab');
-     const filled=active&&(kind==='knight-signal'||kind==='gotham-eclipse'||(kind==='crimson-ledge'&&lab));
-     const fill=lab?p.lab:p.active,ink=filled?p.on:p.ink,quiet=filled?ink:p.muted;
+    for(const item of l.items){if(item.hiddenDay||item.day.outsideExamRange)continue;const {day,x,y,w,h}=item,active=day.exams.length>0;
+     const filled=active&&(kind==='knight-signal'||kind==='gotham-eclipse');
+     const fill=p.active,ink=filled?p.on:p.ink,quiet=filled?ink:p.muted;
      if(filled)k.rect(x,y,w,h,fill);else if(active&&kind==='silent-descent'){k.rect(x,y,w,3,p.ink);k.rect(x+i,y+h-i,w-2*i,1,p.rule);}else if(active&&kind==='crimson-ledge'){k.rect(x,y,w,3,p.ink);k.rect(x,y,2,h,p.ink);}else k.rect(x,y,w,1,p.rule);
      const date=dateLabel(day.date);let ds=23;while(ds>16&&measure(date,ds,700)>w-2*i)ds--;
      k.text(date,x+i,y+29,ds,active?ink:p.muted,700,w-2*i);
@@ -48,7 +49,7 @@ export function makeGothamTheme(manifest){
       k.exam(block.exam.id);by+=block.h;
      }
     }
-   }else k.text('Select your examinations',b.x,b.y+40,28,p.ink,700,b.w);
+   }else k.text('Select your examinations',b.x,b.y+40,28,p.ink,700,b.w);});
    // Keep the schedule-only variant free from heading and decorative labels; retain necessary metadata.
    if(l.header){k.rect(b.x,a.y+a.h-33,b.w,1,p.rule);k.text(r.exams.length+' examination slots',b.x,a.y+a.h-8,16,p.muted,400,b.w);}
   }
