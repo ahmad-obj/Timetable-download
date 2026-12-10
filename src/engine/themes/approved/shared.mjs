@@ -7,6 +7,20 @@ export function splitStage(r,{side='right',fraction=.32,artFit='cover',align='ce
  const art=side==='left'?{x:0,y:inset,w:area.x-12,h:r.H-2*inset}:{x:area.x+w+12,y:inset,w:r.W-area.x-w-12,h:r.H-2*inset};
  return {area,art:{...art,fit:artFit,align}};
 }
+// Preserve the right-hand illustration and its original proportions. On narrower
+// desktops a small amount of the blank left field is cropped; on wide screens
+// the sampled flat field extends to the left. Phone gets its own art band.
+export function comicStage(r,{ratio,start,phone=false}){
+ const a=r.area,W=r.W,H=r.H;
+ if(phone){
+  const artH=Math.min(H*.32,W*.85),y=Math.max(a.y,artH+24);
+  return {area:{...a,y,h:a.y+a.h-y},art:{x:0,y:0,w:W,h:artH,fit:'cover',align:'right'}};
+ }
+ const height=Math.min(H,(W-790)/(ratio*(1-start)));
+ const h=Math.max(H*.68,height),w=h*ratio,x=W-w,y=H-h;
+ const right=Math.min(a.x+a.w,x+w*start-22);
+ return {area:{...a,w:right-a.x},art:{x,y,w,h,fit:'contain',align:'right'}};
+}
 function fitLabel(k,measure,value,x,y,size,color,weight,width,floor=12){
  while(size>floor&&measure(value,size,weight)>width)size--;
  if(measure(value,size,weight)>width)throw Error('Caption cannot fit');

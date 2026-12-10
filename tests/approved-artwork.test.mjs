@@ -10,12 +10,12 @@ import {makeHeavyRain} from '../src/engine/themes/approved/heavy-rain.mjs';
 import {makeRedInk} from '../src/engine/themes/approved/red-ink.mjs';
 import {makeSketchbook} from '../src/engine/themes/approved/sketchbook.mjs';
 import {makeSentinel} from '../src/engine/themes/approved/sentinel.mjs';
-const makers=[makeHeavyRain,makeHeavyRain,makeRedInk,makeSketchbook,makeSentinel];
+const makers=[makeHeavyRain,makeHeavyRain,makeRedInk,makeSketchbook,makeSentinel,makeRedInk,makeSketchbook,makeSentinel];
 const schedule=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url))).exams;
 // Synthetic raster is a technical fixture only. Never install it as production artwork.
 const hero='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/WZkAAAAASUVORK5CYII=';
 const measure=(s,size)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*size,1);
-for(const [idx,e] of approvedEditions.entries())test(e.name+' preserves all exam IDs, whole words, both compositions and fixed rows at all desktop presets',()=>{
+for(const [idx,e] of approvedEditions.entries())test(e.name+' preserves all exam IDs, whole words, both compositions and fixed rows at all supported presets',()=>{
  const theme=makers[idx](e),s=approvedSpecimens.find(x=>x.id===e.id);
  for(const resolution of specimenPresets(s))for(const composition of ['full','schedule-only'])for(const nameStyle of ['short','full']){
   const [width,height]=resolution.split('x').map(Number),input={schedule,dimensions:{width,height},deviceMode:e.deviceMode,label:'Final exams',subtitle:'BCS 3J',preferences:{composition,nameStyle,layoutStyle:'calendar'}};

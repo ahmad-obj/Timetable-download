@@ -10,3 +10,8 @@ The Gotham collection uses user-supplied third-party imagery. Batman and associa
 | Silent Descent | Wallpaperset image 61505 | Artist credit not independently verified |
 
 Source listings are not proof of permission to redistribute. The image reuse licenses are unverified. Obtain appropriate rights before public release. If a rights holder identifies a credit error or requests removal, update or remove the affected asset.
+
+
+## Batch 1 — Rain & comic print
+
+The owner provided the exact four originals. Preserve visible signatures. Heavy Rain: [Steam Workshop reference](https://steamcommunity.com/sharedfiles/filedetails/?id=1680674205); artist attribution not independently verified. Red Ink: [Alpha Coders 817547](https://wall.alphacoders.com/big.php?i=817547). Sketchbook: [Alpha Coders 663256](https://wall.alphacoders.com/big.php?i=663256); signature in the image appears to read Charles Holbert Jr. Sentinel: [Alpha Coders 425931](https://wall.alphacoders.com/big.php?i=425931). Batman and Spider-Man characters belong to their respective rights holders. Source attribution does not establish permission for public redistribution.
