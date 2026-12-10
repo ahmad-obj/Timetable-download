@@ -29,18 +29,17 @@ with sync_playwright() as p:
  with page.expect_download() as dl:page.locator('#svg').click()
  assert b'data:image/jpeg;base64,' in dl.value.path().read_bytes();page.set_viewport_size({'width':390,'height':844});assert page.evaluate('document.documentElement.scrollWidth<=innerWidth');page.screenshot(path=str(out/'phone-editor.png'),full_page=True)
  page.evaluate('''async ({engine,catalog,exams})=>{window.engine=await import(engine);window.catalog=await import(catalog);window.exams=exams}''',{'engine':module(str(root/'src/engine/index.mjs')),'catalog':module(str(root/'src/studio/catalog.mjs')),'exams':fixture})
- count=0;limits=[];regular_full=0
+ count=0;shortened=0;regular_full=0
  for s in page.evaluate('catalog.gothamPrototypes.map(s=>({...s,sizes:catalog.specimenPresets(s)}))'):
   for res in s['sizes']:
    w,h=map(int,res.split('x'))
    for composition in ['full','schedule-only']:
     for names in ['short','full']:
-     result=page.evaluate('''async ({s,w,h,composition,names,save})=>{try{const scene=await engine.render({themeId:s.themeId,dimensions:{width:w,height:h},schedule:exams,deviceMode:s.deviceMode,label:'Final exams',subtitle:'BS(CS) · 2025 · J',preferences:{layoutStyle:'calendar',composition,nameStyle:names}},engine.browserMeasure());const xml=new DOMParser().parseFromString(scene.svg,'image/svg+xml');const texts=[...xml.querySelectorAll('text')].map(x=>x.textContent);const blob=await engine.pngBlob(scene);const image=await createImageBitmap(blob);const result={w:image.width,h:image.height,count:scene.examIds.length,header:texts.includes('Final exams'),uniform:scene.layout.items.every(i=>Math.abs(i.h-scene.layout.rowHeight)<.001),safe:s.deviceMode!=='phone-lock'||scene.layout.body.y>=.23*h/Math.min(w,h)*1000};image.close();if(save){const data=new Uint8Array(await blob.arrayBuffer());let text='';for(let i=0;i<data.length;i+=8192)text+=String.fromCharCode(...data.subarray(i,i+8192));result.png=btoa(text);}return result;}catch(e){return {error:e.name,message:e.message}}}''',dict(s=s,w=w,h=h,composition=composition,names=names,save=res==s['sizes'][0] and names=='short'))
-     if result.get('error')=='CapacityError' and names=='full':limits.append((s['id'],res,composition));continue
+     result=page.evaluate('''async ({s,w,h,composition,names,save})=>{try{const scene=await engine.render({themeId:s.themeId,dimensions:{width:w,height:h},schedule:exams,deviceMode:s.deviceMode,label:'Final exams',subtitle:'BS(CS) · 2025 · J',preferences:{layoutStyle:'calendar',composition,nameStyle:names}},engine.browserMeasure());const xml=new DOMParser().parseFromString(scene.svg,'image/svg+xml');const texts=[...xml.querySelectorAll('text')].map(x=>x.textContent);const blob=await engine.pngBlob(scene);const image=await createImageBitmap(blob);const result={w:image.width,h:image.height,count:scene.examIds.length,adjusted:scene.adjustedNames.length,header:texts.includes('Final exams'),uniform:scene.layout.items.every(i=>Math.abs(i.h-scene.layout.rowHeight)<.001),safe:s.deviceMode!=='phone-lock'||scene.layout.body.y>=.23*h/Math.min(w,h)*1000};image.close();if(save){const data=new Uint8Array(await blob.arrayBuffer());let text='';for(let i=0;i<data.length;i+=8192)text+=String.fromCharCode(...data.subarray(i,i+8192));result.png=btoa(text);}return result;}catch(e){return {error:e.name,message:e.message}}}''',dict(s=s,w=w,h=h,composition=composition,names=names,save=res==s['sizes'][0] and names=='short'))
      assert 'error' not in result,(s['id'],res,composition,names,result)
      assert result['w']==w and result['h']==h and result['count']==8 and result['header']==(composition=='full') and result['uniform'] and result['safe'],result
      if 'png' in result:(out/f'{s["id"]}-{composition}.png').write_bytes(base64.b64decode(result.pop('png')))
-     count+=1
+     shortened+=bool(result['adjusted']);count+=1
  # Ordinary six-paper cohort must also work in full-name mode at the default size.
  for s in page.evaluate('catalog.gothamPrototypes.map(s=>({...s,sizes:catalog.specimenPresets(s)}))'):
   w,h=map(int,s['sizes'][0].split('x'))
@@ -48,4 +47,4 @@ with sync_playwright() as p:
   assert result.get('count')==6,(s['id'],result)
   regular_full+=1
  print(f'{regular_full} regular-schedule full-name PNG exports passed',flush=True)
- print(f'{count} real artwork PNG exports; {len(limits)} explicit full-name capacity limits; gallery and both download types passed',flush=True);print(limits,flush=True);assert not errors,errors;b.close()
+ print(f'{count} real artwork PNG exports; {shortened} combinations with disclosed shortened labels; gallery and both download types passed',flush=True);assert not errors,errors;b.close()

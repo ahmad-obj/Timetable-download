@@ -1,7 +1,7 @@
 import {validateExam,sortExams,conflicts,recommend} from '../domain/schedule/index.mjs';
 export function validateDataset(data){if(!data?.manifest||typeof data.manifest.campus!=='string'||typeof data.manifest.term!=='string'||!Array.isArray(data.exams)||data.exams.length>10000)throw Error('Invalid normalized schedule');const ids=new Set();for(const e of data.exams){validateExam(e);if(typeof e.id!=='string'||typeof e.code!=='string'||typeof e.title!=='string'||e.title.length>512||ids.has(e.id)||!e.cohorts.every(c=>c&&typeof c.program==='string'&&(c.batch==null||Number.isInteger(c.batch))&&(c.section==null||typeof c.section==='string')&&(c.group==null||typeof c.group==='string'))||!e.flags.every(f=>typeof f==='string'))throw Error('Invalid or duplicate exam record');ids.add(e.id);}return data;}
 export const selectedExams=d=>sortExams([...d.dataset.exams,...d.manual].filter(e=>d.ids.has(e.id)));
-export function chooseCohort(d,student){d.student=student;d.ids=new Set(recommend(d.dataset.exams,student).recommended.map(e=>e.id));for(const e of d.manual)d.ids.add(e.id);}
+export function chooseCohort(d,student){d.student=student;const {recommended,confirm}=profileComplete(student)?recommend(d.dataset.exams,student):{recommended:[],confirm:[]};d.ids=new Set([...recommended,...confirm].map(e=>e.id));for(const e of d.manual)d.ids.add(e.id);}
 export function canConfirm(d){const exams=selectedExams(d);return exams.length>0&&conflicts(exams).length===0;}
 export const shortTitles={CS3004:'Software Design & Analysis',SS1021:'Quran / Religions · SS1021',SS1022:'Quran / Religions · SS1022',EL1005:'DLD Lab',CL2001:'Data Structures Lab'};
 export const forRender=exams=>exams.map(e=>({...e,shortTitle:shortTitles[e.code]||e.shortTitle||e.title}));

@@ -43,42 +43,80 @@ const clock=t=>{const [h,m]=t.split(':').map(Number);return [(h%12||12)+':'+Stri
 export function timeLabel(e){const [a,ap]=clock(e.start),[b,bp]=clock(e.end);return a+(ap===bp?'':' '+ap)+'–'+b+' '+bp;}
 // All weekly cells share the exact same height. Per-day text may shrink, never the row.
 export const TYPE_FLOORS={title:16,time:13};
-export function fitExamBlock(e,w,maxH,preferred,r,measure){
-  const title=displayName(e,r.preferences.nameStyle);
-  const maxSize=Math.max(TYPE_FLOORS.title,Math.floor(preferred));
+export function fitExamBlock(e,w,maxH,preferred,r,measure,options={}){
+  const requested=displayName(e,r.preferences.nameStyle),title=options.label??requested;
+  const floors=options.floors??TYPE_FLOORS,spacing=options.spacing??7;
+  const maxSize=Math.max(floors.title,Math.floor(preferred));
   // Prefer two lines over tall stacks of large text when a name is unusually long.
-  const startSize=Math.max(TYPE_FLOORS.title,Math.min(maxSize,Math.floor(maxSize*2*w/Math.max(1,measure(title,maxSize,700)))));
-  for(let size=startSize;size>=TYPE_FLOORS.title;size--){
+  const startSize=Math.max(floors.title,Math.min(maxSize,Math.floor(maxSize*2*w/Math.max(1,measure(title,maxSize,700)))));
+  for(let size=startSize;size>=floors.title;size--){
     const lines=wrap(title,w,size,700,measure);if(!lines?.length)continue;
-    let timeSize=Math.max(TYPE_FLOORS.time,Math.floor(size*.78));
+    let timeSize=Math.max(floors.time,Math.floor(size*.78));
     const time=timeLabel(e);
-    while(r.preferences.showTimes&&timeSize>TYPE_FLOORS.time&&measure(time,timeSize,400)>w)timeSize--;
+    while(r.preferences.showTimes&&timeSize>floors.time&&measure(time,timeSize,400)>w)timeSize--;
     const times=r.preferences.showTimes?wrap(time,w,timeSize,400,measure,true):[];if(!times)continue;
-    const h=lines.length*size*1.23+times.length*timeSize*1.25+7;
-    if(h<=maxH+.001)return {exam:e,lines,times,size,timeSize,h};
+    const h=lines.length*size*1.23+times.length*timeSize*1.25+spacing;
+    if(h<=maxH+.001)return {exam:e,lines,times,size,timeSize,h,label:title,shortened:title!==requested};
   }
   return null;
 }
-function dayBlocks(day,w,h,size,r,measure){
+// Dense fitting is an additional pass, never a change to weekday or row geometry.
+const DENSE_FLOORS={title:12,time:10};
+function dayBlocks(day,w,h,size,r,measure,density='normal'){
   if(!day.exams.length)return [];
-  const count=day.exams.length, budget=h/count;
-  // Dense days get smaller type and an equal share of their fixed slot.
-  const preferred=count>1?size*.84:size;
-  const blocks=day.exams.map(e=>fitExamBlock(e,w,budget,preferred,r,measure));
-  return blocks.some(b=>!b)?null:blocks;
+  const count=day.exams.length, budget=h/count,preferred=count>1?size*.84:size;
+  const options=density==='normal'?{}:{floors:DENSE_FLOORS,spacing:4};
+  const floor=options.floors?.title??TYPE_FLOORS.title;
+  const fit=(e,maxH,sz,label)=>fitExamBlock(e,w,maxH,sz,r,measure,{...options,label});
+  const equal=day.exams.map(e=>fit(e,budget,preferred));
+  if(equal.every(Boolean))return equal;
+  // Reserve each exam's minimum required height before distributing unused space.
+  const labels=day.exams.map(e=>displayName(e,r.preferences.nameStyle));
+  const minimum=day.exams.map((e,i)=>fit(e,h,floor,labels[i]));
+  let blocks=minimum.slice();
+  const total=()=>blocks.reduce((sum,b)=>sum+(b?.h??Infinity),0);
+  // Only the last rescue pass may choose shorter labels. Prefer the normal short
+  // form, then the course code if necessary; never silently omit an exam.
+  if(density==='rescue'){
+    while(total()>h+.001){
+      let best=null;
+      for(let i=0;i<day.exams.length;i++){
+        const e=day.exams[i];
+        const choices=[displayName(e,'short'),...(e.code&&e.code!=='MANUAL'?[e.code]:[])];
+        for(const label of new Set(choices)){
+          if(label===labels[i])continue;
+          const next=fit(e,h,floor,label);if(!next)continue;
+          const gain=blocks[i]?blocks[i].h-next.h:Infinity;
+          if(gain<=0)continue;
+          // Prefer fixing an impossible word, then the least intrusive abbreviation.
+          const score=Number.isFinite(gain)?gain-(label===e.code?5:0):1e6-(label===e.code?5:0);
+          if(!best||score>best.score)best={i,label,next,score};
+        }
+      }
+      if(!best)return null;
+      labels[best.i]=best.label;blocks[best.i]=best.next;
+    }
+  }
+  if(blocks.some(b=>!b)||total()>h+.001)return null;
+  // Give each block a fair portion of spare height; unused space is reusable.
+  for(let i=0;i<blocks.length;i++){
+    const spare=Math.max(0,h-total()),cap=blocks[i].h+spare/(blocks.length-i);
+    blocks[i]=fit(day.exams[i],cap,preferred,labels[i])??blocks[i];
+  }
+  return blocks;
 }
-function grid(r,b,measure,size){
+function grid(r,b,measure,size,density='normal'){
   const days=r.days;if(!days.length)return null;
-  const narrow=b.w<1100,gap=narrow?8:12,cw=(b.w-gap*6)/7;if(cw<100)return null;
-  const pad=narrow?8:12,head=38,weeks=days.length/7,rh=(b.h-head-gap*(weeks-1))/weeks;
+  const dense=density!=='normal',narrow=b.w<1100,gap=dense?5:narrow?8:12,cw=(b.w-gap*6)/7;if(cw<(dense?86:100))return null;
+  const pad=dense?5:narrow?8:12,head=38,weeks=days.length/7,rh=(b.h-head-gap*(weeks-1))/weeks;
   if(rh<82)return null;
   const items=[];
   for(let i=0;i<days.length;i++){
-    const day=days[i],blocks=dayBlocks(day,cw-pad*2,rh-39-pad,size,r,measure);
+    const day=days[i],blocks=dayBlocks(day,cw-pad*2,rh-39-pad,size,r,measure,density);
     if(!blocks)return null;
     items.push({day,blocks,hiddenDay:!r.preferences.showEmptyDays&&!day.exams.length,x:b.x+(i%7)*(cw+gap),y:b.y+head+Math.floor(i/7)*(rh+gap),w:cw,h:rh});
   }
-  return {mode:'calendar',items,columns:7,headerY:b.y,size,body:b,rowHeight:rh,cellInset:pad,columnGap:gap};
+  return {mode:'calendar',items,columns:7,headerY:b.y,size,body:b,rowHeight:rh,cellInset:pad,columnGap:gap,density};
 }
 function agenda(r,b,measure,size,columns=1){
   const gap=8,columnGap=24,cw=(b.w-columnGap*(columns-1))/columns,dateW=Math.min(175,cw*.25),rows=[];let empty=[];
@@ -110,6 +148,7 @@ export function plan(r,measure){
   const requested=r.preferences.layoutStyle;
   const candidates=requested==='calendar'?[grid]:requested==='agenda'?[agenda]:requested==='split-agenda'?[split]:r.preferences.showEmptyDays?preferred:preferred.filter(fn=>fn!==grid);
   for(const fn of candidates)for(const size of [30,27,24,21,19]){const p=fn(r,body,measure,size);if(p)return {...p,header,footer};}
+  if(candidates.includes(grid))for(const density of ['dense','rescue']){const p=grid(r,body,measure,30,density);if(p)return {...p,header,footer};}
   if(requested!=='auto'){const error=new CapacityError();error.message='This '+(requested==='calendar'?'calendar':'agenda')+' cannot fit legibly. Try short subject names, schedule-only mode, a compatible larger ratio, or a different template.';throw error;}
   throw new CapacityError();
 }

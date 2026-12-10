@@ -26,7 +26,8 @@ export const theme={...manifest,compose(r,l,k,measure){
     const cw=l.items[0].w,pad=l.cellInset,gap=l.columnGap;['MON','TUE','WED','THU','FRI','SAT','SUN'].forEach((d,i)=>k.text(d,x+i*(cw+gap)+pad,l.headerY+23,18,p.muted,700,cw-pad*2));
     for(const item of l.items){if(item.hiddenDay)continue;const {day,x:dx,y:dy,w:dw,h:dh}=item;const isLab=day.exams.length&&day.exams.every(e=>e.kind==='lab'),solid=day.exams.length&&day.exams.every(e=>e.kind==='theory');
       if(day.exams.length)k.rect(dx,dy,dw,dh,solid?p.accent:isLab?p.lab:p.paper);else k.rect(dx,dy,dw,1,p.rule);
-      k.text(dateLabel(day.date),dx+pad,dy+30,23,solid?p.onAccent:day.outsideExamRange?p.faint:p.ink,700,dw-pad*2);
+      const date=dateLabel(day.date);let ds=23;while(ds>14&&measure(date,ds,700)>dw-pad*2)ds--;
+      k.text(date,dx+pad,dy+30,ds,solid?p.onAccent:day.outsideExamRange?p.faint:p.ink,700,dw-pad*2);
       blocks(item,dx+pad,dy+39,dw-pad*2,solid);
     }
   }else if(l.mode==='agenda'||l.mode==='split-agenda'){
