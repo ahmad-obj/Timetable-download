@@ -1,4 +1,5 @@
 import {editions} from '../engine/themes/gotham-manifests.mjs';
+import {approvedEditions} from '../engine/themes/approved-manifests.mjs';
 import {graphicEditions} from '../engine/themes/graphic-editions.mjs';
 // Collection and specimen metadata: renderer modules remain independent of gallery organization.
 export const collections=[{id:'essentials',name:'Essentials',description:'Simple, clear, made for every day.'},{id:'abstract',name:'Abstract & Generative',description:'Geometry, color and computation.'},{id:'editorial',name:'Editorial & Typography',description:'Type-led compositions.'},{id:'special',name:'Special Editions',description:'Original, individually directed artwork.'}];
@@ -20,11 +21,22 @@ const references=families.flatMap(f=>reference.map(s=>{
 export const crimsonPrototype={id:'crimson-knight-desktop',themeId:'crimson-knight',variantId:'default',name:'Crimson Knight',description:'Desktop · private artwork prototype',collectionIds:['special'],deviceMode:'desktop',layoutStyle:'calendar',ratioRange:[1.6,2.5],presets:['1920x1200','1920x1080','2560x1440','3440x1440','3840x2160']};
 export const gothamPrototypes=editions.map(e=>({id:e.id+'-edition',themeId:e.id,variantId:'default',name:e.name,description:e.description,collectionIds:['special'],deviceMode:e.deviceMode,layoutStyle:'calendar',prototype:true,ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[0.4,0.57]}));
 export const graphicSpecimens=graphicEditions.map(e=>({id:e.id,themeId:e.id,variantId:'default',name:e.name,description:e.description,collectionIds:[e.collection],deviceMode:e.deviceMode,layoutStyle:'calendar',ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[.4,.57]}));
+export const approvedSpecimens=approvedEditions.map(e=>({id:e.id,themeId:e.id,variantId:'default',name:e.name,description:e.description,collectionIds:['special'],deviceMode:e.deviceMode,layoutStyle:'calendar',ratioRange:[1.6,2.5]}));
 export const specimens=[...references,...graphicSpecimens];
+let availableApproved=new Set(),availableGotham=new Set();
+function refreshAvailable(){
+ const gotham=gothamPrototypes.filter(s=>availableGotham.has(editions.find(e=>e.id===s.themeId).art));
+ const approved=approvedSpecimens.filter(s=>availableApproved.has(approvedEditions.find(e=>e.id===s.themeId).asset));
+ specimens.splice(0,specimens.length,...references,...graphicSpecimens,...gotham,...approved);
+}
+export function setApprovedAvailability(available){availableApproved=new Set(available);refreshAvailable();}
+export async function detectApprovedAssets(fetchAsset=fetch){
+ const found=await Promise.all([...new Set(approvedEditions.map(e=>e.asset))].map(async name=>{try{const response=await fetchAsset('./src/engine/themes/assets/approved/'+name,{method:'HEAD',signal:AbortSignal.timeout(3000)});return response.ok&&/^image\/jpeg(?:;|$)/i.test(response.headers.get('content-type')??'')?name:null;}catch{return null;}}));
+ const available=new Set(found.filter(Boolean));setApprovedAvailability(available);return available;
+}
 // The normal gallery exposes an artwork edition only if its asset is installed.
 export function setGothamAvailability(available){
- const enabled=gothamPrototypes.filter(s=>available.has(editions.find(e=>e.id===s.themeId).art));
- specimens.splice(0,specimens.length,...references,...graphicSpecimens,...enabled);
+ availableGotham=new Set(available);refreshAvailable();
 }
 export async function detectGothamAssets(fetchAsset=fetch){
  const names=[...new Set(editions.map(e=>e.art))];
