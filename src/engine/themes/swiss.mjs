@@ -16,7 +16,7 @@ export const theme={...manifest,compose(r,l,k,measure){
   function blocks(item,bx,by,width,solid){
     for(const block of item.blocks){const isLab=block.exam.kind==='lab';const c=solid?p.onAccent:isLab?p.ink:block.exam.kind==='unknown'?p.ink:p.accent;let yy=by;
       for(const t of block.lines){yy+=block.size;k.text(t,bx,yy,block.size,c,700,width);yy+=block.size*.23;}
-      const ts=Math.max(18,block.size*.8);for(const t of block.times){yy+=ts;k.text(t,bx,yy,ts,solid?p.onAccent:p.ink,400,width);yy+=ts*.25;}
+      const ts=block.timeSize;for(const t of block.times){yy+=ts;k.text(t,bx,yy,ts,solid?p.onAccent:p.ink,400,width);yy+=ts*.25;}
       k.exam(block.exam.id);by+=block.h;
     }
   }
@@ -29,7 +29,7 @@ export const theme={...manifest,compose(r,l,k,measure){
     }
   }else if(l.mode==='agenda'||l.mode==='split-agenda'){
     for(const item of l.items){const {x:dx,y:dy,w:dw,h:dh}=item;
-      if(item.free){k.text(item.label,dx+2,dy+25,19,p.muted,400,dw-4);k.rect(dx,dy+dh-1,dw,1,p.rule);continue;}
+      if(item.free){k.text(item.label,dx+2,dy+21,17,p.muted,400,dw-4);k.rect(dx,dy+dh-1,dw,1,p.rule);continue;}
       const isLab=item.day.exams.every(e=>e.kind==='lab'),solid=item.day.exams.every(e=>e.kind==='theory');k.rect(dx,dy,dw,dh,solid?p.accent:isLab?p.lab:p.paper);
       k.text(item.label,dx+12,dy+30,22,solid?p.onAccent:p.ink,700,item.dateW-16);
       blocks(item,dx+item.dateW+12,dy+4,dw-item.dateW-36,solid);

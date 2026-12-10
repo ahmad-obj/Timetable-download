@@ -24,7 +24,9 @@ with sync_playwright() as p:
   if query=='discreet':assert 'Did you mean' in page.locator('#search-results').inner_text()
  page.locator('#exam-search').fill('DM');page.locator('#search-results input[data-exam="fsc-d105"]').check();assert '7 selected' in page.locator('#selection-count').inner_text();page.locator('#exam-review input[data-exam="fsc-b37"]').check();page.locator('#exam-review input[data-exam="fsc-d37"]').check();page.locator('#confirm-schedule').click();assert '9 selected' in page.locator('#schedule-description').inner_text();page.locator('.specimen-art svg').last.wait_for();page.screenshot(path=str(output/'gallery-desktop.png'),full_page=True)
  page.locator('#print-gallery').click();assert page.evaluate('window.printRequested');assert page.locator('#print-sheet tbody tr').count()==9;page.pdf(path=str(output/'printable.pdf'),prefer_css_page_size=True);print('Print document: 9 selected exam rows')
- page.get_by_role('button',name='Daylight').click();page.locator('#artboard svg').wait_for();page.screenshot(path=str(output/'editor-desktop.png'),full_page=True)
+ page.get_by_role('button',name='Daylight').click();page.locator('#artboard svg').wait_for();assert page.locator('#name-style').input_value()=='short';assert 'DS' in page.locator('#artboard svg').text_content();page.screenshot(path=str(output/'editor-desktop.png'),full_page=True)
+ page.locator('#name-style').select_option('full');page.wait_for_function("document.querySelector('#preview-status')?.textContent.startsWith('Live preview')");assert 'Data Structures' in page.locator('#artboard svg').text_content();page.screenshot(path=str(output/'editor-full.png'),full_page=True)
+ page.locator('#name-style').select_option('short');page.wait_for_function("document.querySelector('#preview-status')?.textContent.startsWith('Live preview')")
  with page.expect_download() as dl:page.locator('#png').click()
  assert dl.value.suggested_filename=='finals-1920x1200.png';assert dl.value.path().read_bytes()[:8]==b'\x89PNG\r\n\x1a\n'
  page.locator('#device').select_option('phone-lock');page.wait_for_function("document.querySelector('#artboard svg')?.getAttribute('height')==='2340'")

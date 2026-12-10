@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {render} from '../src/engine/index.mjs';
+import {displayName,abbreviatedName} from '../src/engine/names.mjs';
+import {fitExamBlock,resolve,assertUniformRows,TYPE_FLOORS} from '../src/engine/layout.mjs';
+const fixture=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url),'utf8')).exams;
+const data=JSON.parse(readFileSync(new URL('../src/data/islamabad-fall-2026.json',import.meta.url),'utf8')).exams;
+const measure=(s,size)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*size,1);
+const input=(width=1920,height=1200,nameStyle='short',schedule=fixture)=>({dimensions:{width,height},schedule,deviceMode:height>width?'phone-lock':'desktop',preferences:{nameStyle},label:'Final exams',subtitle:'BCS-3J'});
+const find=code=>data.find(e=>e.code===code);
+test('short names recognize common codes, preserve lab identity and source religion alternatives',()=>{for(const [code,label] of [['CS2001','DS'],['CS1004','OOP'],['CS1005','DM'],['EL1005','DLD Lab'],['CL2001','DS Lab'],['MT1004','LA']])assert.equal(abbreviatedName(find(code)),label);assert.equal(abbreviatedName(find('SS1021')),'UHQ I / MWR I');assert.equal(abbreviatedName(find('SS1022')),'UHQ I / MWR II');assert.ok(data.every(e=>abbreviatedName(e).trim().length>0));});
+test('full names are official titles, no silent abbreviation',()=>{for(const e of data)assert.equal(displayName({...e,shortTitle:'SHORT'},'full'),e.title);assert.throws(()=>resolve({...input(),preferences:{nameStyle:'bad'}}),/Invalid subject/);});
+test('equal-height desktop calendar even with two exams on one date',async()=>{const s=await render(input(),measure);assert.equal(s.mode,'calendar');assert.equal(new Set(s.layout.items.map(i=>i.h)).size,1);const double=s.layout.items.find(i=>i.blocks.length===2);const single=s.layout.items.find(i=>i.blocks.length===1);assert.ok(double.blocks.every(b=>b.size<single.blocks[0].size));assert.ok(double.blocks.reduce((v,b)=>v+b.h,0)<=double.h-51+.001);assert.equal(s.examIds.length,8);assert.ok(s.svg.includes('>DS<'));});
+test('phone and full-name landscape use uniform exam rows with compact prep separators',async()=>{for(const args of [[1080,2340,'short'],[1080,2340,'full'],[1920,1200,'full']]){const s=await render(input(...args),measure);assertUniformRows(s.layout);assert.equal(s.examIds.length,8);assert.equal(new Set(s.layout.items.filter(i=>!i.free).map(i=>i.h)).size,1);if(args[2]==='full')for(const item of s.layout.items)for(const b of item.blocks)assert.equal(b.lines.join(' '),b.exam.title.replace(/\s+/g,' ').trim());}});
+test('long titles shrink, wrap and retain breathing room without changing row height',()=>{const r=resolve(input(1920,1200,'full'));const e={...fixture[0],title:'Advanced Computational Intelligence and Information Systems'};const a=fitExamBlock({...e,title:'Physics'},190,105,30,r,measure),b=fitExamBlock(e,190,105,30,r,measure);assert.ok(b);assert.ok(b.size<a.size);assert.ok(b.size>=TYPE_FLOORS.title&&b.timeSize>=TYPE_FLOORS.time);assert.ok(b.h<=105);assert.equal(b.lines.join(' '),e.title);});
+test('reject unequal-height row-based theme plans',()=>assert.throws(()=>assertUniformRows({mode:'calendar',rowHeight:100,items:[{h:100},{h:120}]}),/equal-height/));

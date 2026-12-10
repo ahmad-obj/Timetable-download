@@ -1,9 +1,10 @@
-import {FONT,resolve,plan} from './layout.mjs';
+import {FONT,resolve,plan,assertUniformRows} from './layout.mjs';
 const esc=v=>String(v).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,'\uFFFD').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 const num=n=>{if(!Number.isFinite(n))throw new Error('Invalid coordinate');return Number(n.toFixed(3));};
 const paint=s=>{if(!/^#[0-9a-f]{6}$/i.test(s))throw new Error('Invalid paint');return s;};
 export function createScene(input,theme,measure){
   const r=resolve(input),layout=theme.plan?theme.plan(r,measure,plan):plan(r,measure),nodes=[],seen=new Set();
+  assertUniformRows(layout);
   const kit={
     rect(x,y,w,h,fill){if(w<0||h<0)throw new Error('Negative dimensions');nodes.push(`<rect x="${num(x)}" y="${num(y)}" width="${num(w)}" height="${num(h)}" fill="${paint(fill)}"/>`);},
     circle(x,y,rad,fill){if(rad<0)throw new Error('Negative radius');nodes.push(`<circle cx="${num(x)}" cy="${num(y)}" r="${num(rad)}" fill="${paint(fill)}"/>`);},
