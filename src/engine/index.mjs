@@ -3,7 +3,9 @@ import {FONT} from './layout.mjs';
 import {assertThemeCapabilities,themePreferences} from './capabilities.mjs';
 import {manifest as swiss} from './themes/swiss-manifest.mjs';
 import {manifest as crimson} from './themes/crimson-manifest.mjs';
+import {editions} from './themes/gotham-manifests.mjs';
 const registry=new Map([[swiss.id,{manifest:swiss,load:()=>import('./themes/swiss.mjs')}],[crimson.id,{manifest:crimson,load:()=>import('./themes/crimson.mjs')}] ]);
+for(const edition of editions) registry.set(edition.id,{manifest:edition,load:async()=>({theme:(await import('./themes/gotham.mjs')).makeGothamTheme(edition)})});
 export function registerTheme(manifest,load){if(!manifest?.id||registry.has(manifest.id)||typeof load!=='function')throw new Error('Invalid or duplicate theme');assertThemeCapabilities(manifest);registry.set(manifest.id,{manifest,load});}
 export const listThemes=()=>[...registry.values()].map(x=>x.manifest);
 export async function render(input,measure){const entry=registry.get(input.themeId??'swiss');if(!entry)throw new Error('Unknown theme');const {theme}=await entry.load();if(theme?.id!==entry.manifest.id||typeof theme.compose!=='function')throw new Error('Theme contract mismatch');const assets=theme.loadAssets?await theme.loadAssets():{};return createScene({...input,preferences:themePreferences(entry.manifest,input.preferences)},theme,measure,assets);}

@@ -1,3 +1,4 @@
+import {editions} from '../engine/themes/gotham-manifests.mjs';
 // Collection and specimen metadata: renderer modules remain independent of gallery organization.
 export const collections=[{id:'essentials',name:'Essentials',description:'Simple, clear, made for every day.'},{id:'abstract',name:'Abstract & Generative',description:'Geometry, color and computation.'},{id:'editorial',name:'Editorial & Typography',description:'Type-led compositions.'},{id:'special',name:'Special Editions',description:'Original, individually directed artwork.'}];
 // A device family is an art-direction boundary, not a resize setting.
@@ -16,7 +17,8 @@ const references=families.flatMap(f=>reference.map(s=>{
   description:phone?s.description+(layoutStyle==='calendar'?' · Weekly grid':' · Exam list'):s.description};
 }));
 export const crimsonPrototype={id:'crimson-knight-desktop',themeId:'crimson-knight',variantId:'default',name:'Crimson Knight',description:'Desktop · private artwork prototype',collectionIds:['special'],deviceMode:'desktop',layoutStyle:'calendar',ratioRange:[1.6,2.5],presets:['1920x1200','1920x1080','2560x1440','3440x1440','3840x2160']};
-export const specimens=[...references,...(typeof location!=='undefined'&&new URLSearchParams(location.search).get('prototypes')==='1'?[crimsonPrototype]:[])];
+export const gothamPrototypes=editions.map(e=>({id:e.id+'-edition',themeId:e.id,variantId:'default',name:e.name,description:e.description+' · Local artwork prototype',collectionIds:['special'],deviceMode:e.deviceMode,layoutStyle:'calendar',prototype:true,ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[0.4,0.57]}));
+export const specimens=[...references,...(typeof location!=='undefined'&&new URLSearchParams(location.search).get('prototypes')==='1'?gothamPrototypes:[])];
 export const familyOf=id=>families.find(f=>f.id===id);
 export const specimensFor=id=>specimens.filter(s=>s.deviceMode===id);
 export const activeCollections=id=>collections.filter(c=>(id?specimensFor(id):specimens).some(s=>s.collectionIds.includes(c.id)));

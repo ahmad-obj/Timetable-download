@@ -13,7 +13,7 @@ export async function loadRaster(url,mime='image/jpeg'){
  const key=String(url)+'|'+mime;
  if(!pending.has(key))pending.set(key,(async()=>{
   const response=await fetch(url,{credentials:'same-origin',mode:'same-origin',signal:AbortSignal.timeout(8000)});
-  if(!response.ok)throw new Error('Prototype artwork is not installed. See the Crimson Knight setup instructions.');
+  if(!response.ok)throw new Error('Local artwork is not installed. See docs/PHASE5-GOTHAM-COLLECTION.md.');
   if(Number(response.headers.get('content-length'))>MAX_ARTWORK_BYTES)throw new Error('Artwork exceeds 8 MB');
   const bytes=new Uint8Array(await response.arrayBuffer());const uri=rasterDataUri(bytes,mime);
   if(typeof createImageBitmap==='function'){const bitmap=await createImageBitmap(new Blob([bytes],{type:mime}));try{if(bitmap.width*bitmap.height>24000000)throw new Error('Artwork exceeds 24 megapixels');}finally{bitmap.close();}}
