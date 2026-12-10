@@ -10,3 +10,7 @@ Approved experience direction (10 Dec 2026): Contact Sheet (B). Ahmad chose this
 Requirements and constraints: README.md, docs/ARCHITECTURE.md, docs/PHASE1-SCHEDULE.md, docs/PHASE2-RENDERER.md. Schedule accuracy, explicit registration confirmation, responsive re-composition and reliable exports are mandatory. The full dataset needs review; only the Swiss reference engine theme exists as of this decision. Do not present concept designs as downloadable.
 
 Owner approves major art direction, scope and brand decisions. Engineering handles architecture, testability, performance, accessibility and implementation.
+
+## Schedule-first refinement
+
+Use only the owner's supplied Islamabad Fall 2026 workbook-derived dataset. No student schedule-file upload. Degree options come from the dataset; unknown eligibility must be confirmed. Repeat choice defaults to regular subjects only; manual exam addition is collapsed. Phone wallpaper offers lock-screen only. Add plain printable A4 schedule via native print / Save as PDF. Custom artwork is deferred.

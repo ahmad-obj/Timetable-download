@@ -31,3 +31,7 @@ The architectural proposal and acceptance criteria live in [docs/ARCHITECTURE.md
 ## Status
 
 Schedule intelligence and adaptive renderer are implemented on the phase branches; dataset review and broad browser testing remain pending. Ahmad approved Contact Sheet as the website direction on 10 December 2026. See [PRODUCT.md](PRODUCT.md), [DESIGN.md](DESIGN.md), and [gallery/studio brief](docs/surfaces/gallery-studio.md). The production UI, final brand, complete theme catalogue and deployment are not yet implemented.
+
+## Current studio refinement
+
+The supplied Islamabad Fall 2026 schedule is now built in (349 occurrences, review flags retained). The schedule-first experience defaults to regular subjects, supports abbreviation/typo search and manual exam additions, and removes file imports. Phone UI supports lock-screen only. A simple A4 print / PDF workflow is available independent of the wallpaper. The website uses an editorial brutalist Contact Sheet identity. See [Phase 4 refinement](docs/PHASE4-REFINEMENT.md). Custom artwork and public deployment remain pending.

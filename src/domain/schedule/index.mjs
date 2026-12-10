@@ -38,15 +38,25 @@ export function recommend(exams,student) {
     const matching=e.cohorts.filter(c=>c.program===student.program&&(c.batch===student.batch||c.batch==null)&&(c.section===student.section||c.section==null)&&(!c.group||!student.group||c.group===student.group));
     if (!matching.length) {other.push(e);continue;}
     const exact=matching.some(c=>c.batch===student.batch&&c.section===student.section&&(!c.group||c.group===student.group));
-    const unresolved=e.flags.some(f=>['registration_confirmation','source_title_inconsistency','unparsed_eligibility','semester_label_confirmation','unrecognized_program','kind_confirmation','missing_title'].includes(f));
+    const unresolved=e.flags.some(f=>['registration_confirmation','source_title_inconsistency','unparsed_eligibility','semester_label_confirmation','unrecognized_program','kind_confirmation','missing_title','missing_batch','missing_section'].includes(f));
     (exact&&!unresolved?recommended:confirm).push(e);
   }
   return {recommended,confirm,other};
 }
-export function searchExams(exams,query) {
-  const terms=query.toLowerCase().trim().split(/\s+/).filter(Boolean);
-  return sortExams(exams.filter(e=>{const hay=[e.code,e.title,e.date,e.source?.school,...e.cohorts.map(c=>[c.program,c.batch,c.section,c.group].join(' '))].join(' ').toLowerCase();return terms.every(t=>hay.includes(t));}));
+// Course titles and codes remain source-of-truth. Aliases only aid discovery.
+const aliases={CS1004:'oop object oriented programming oops',CL1004:'oop oop lab oops',CS1005:'discrete dm discrete math discrete mathematics ds discrete structures',CS2012:'oop intro oop object oriented programming',CL2012:'oop oop lab',CS2001:'ds dsa data structures',CL2001:'ds dsa data structures lab',CS3004:'sda software design analysis',MT1004:'la linear algebra',EE1005:'dld digital logic design',EL1005:'dld dld lab'};
+const norm=s=>String(s??'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const words=s=>norm(s).split(/ +/).filter(Boolean);
+function distance(a,b){let row=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const next=[i];for(let j=1;j<=b.length;j++)next[j]=Math.min(row[j]+1,next[j-1]+1,row[j-1]+(a[i-1]!==b[j-1]));row=next;}return row[b.length];}
+export function searchExamMatches(exams,query){
+ const q=norm(query).slice(0,100),terms=words(q);if(!terms.length)return {matches:[],suggestions:[]};
+ const ranked=[];for(const e of exams){const title=norm(e.title),code=norm(e.code).replaceAll(' ',''),ts=words(title),initials=ts.filter(w=>!['of','and','the','to','in','for'].includes(w)).map(w=>w[0]).join('');const extra=words(aliases[code.toUpperCase()]||'');const initialsNoLab=initials.endsWith('l')?initials.slice(0,-1):initials;const cohort=words(e.cohorts.map(c=>[c.program,c.batch,c.section,c.group].filter(Boolean).join(' ')).join(' '));let score=0,matched=true,fuzzy=0;if(q.replaceAll(' ','')===code){ranked.push({e,matched:true,score:250});continue;}
+ for(const t of terms){if(code===t){score+=120;continue;}if(ts.includes(t)){score+=70;continue;}if(t===initials||t===initialsNoLab||extra.includes(t)){score+=65;continue;}if(t.length>=2&&ts.some(w=>w.startsWith(t))){score+=40;continue;}if(cohort.includes(t)){score+=10;continue;}matched=false;const candidates=[...ts,code,initials,initialsNoLab,...extra].filter(Boolean);const best=Math.min(...candidates.map(w=>distance(t,w)));const threshold=t.length>=7?2:t.length>=3?1:0;if(best<=threshold)fuzzy+=30-best*8;else if(t.length>=4&&candidates.some(w=>w.includes(t)||t.includes(w)&&w.length>=4))fuzzy+=8;else {fuzzy=-1000;break;}}
+ if(matched||fuzzy>0)ranked.push({e,matched,score:score+fuzzy+(title===q?100:title.includes(q)?35:0)});
+ }
+ const ordered=ranked.sort((a,b)=>b.score-a.score||a.e.date.localeCompare(b.e.date)||a.e.start.localeCompare(b.e.start)||a.e.id.localeCompare(b.e.id));return {matches:ordered.filter(x=>x.matched).map(x=>x.e),suggestions:ordered.filter(x=>!x.matched).map(x=>x.e)};
 }
+export function searchExams(exams,query){return searchExamMatches(exams,query).matches;}
 export function groupDays(exams,{fullWeeks=true}={}) {
   const sorted=sortExams(exams); if(!sorted.length)return [];
   const byDate=new Map(); for(const e of sorted){validateExam(e);if(!byDate.has(e.date))byDate.set(e.date,[]);byDate.get(e.date).push(e);}

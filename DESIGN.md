@@ -52,3 +52,7 @@ Once the student confirms subjects, visible theme previews gradually update to t
 ## Anti-goals
 
 No generic SaaS hero, dashboard statistics, excessive cards, decorative gradients/glass, fake academic imagery, compulsory wizard, tiny controls, fake catalogue inventory, or identical layouts masquerading as distinct artistic themes. No final theme quality claim from the current technical reference.
+
+## Approved refinement — editorial brutalism
+
+The Contact Sheet information architecture remains. The website now uses warm ivory #F4F0E7, ink #1C1B19, vermilion #AD3024, muted #55534D and neutral #E6E0D4. Large bold editorial headings, squared controls, solid black primary buttons, strong rules and restrained red state accents replace the earlier cobalt interface defaults. The wallpaper themes remain independent. A4 print output is entirely monochrome and utilitarian. See docs/PHASE4-REFINEMENT.md for current implementation.

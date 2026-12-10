@@ -1,5 +1,4 @@
 node_modules/
 __pycache__/
 *.xlsx
-/src/data/islamabad-fall-2026.json
 /render-output/
