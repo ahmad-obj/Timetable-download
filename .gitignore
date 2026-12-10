@@ -2,3 +2,5 @@ node_modules/
 __pycache__/
 *.xlsx
 /render-output/
+
+/src/engine/themes/assets/crimson-knight.jpg

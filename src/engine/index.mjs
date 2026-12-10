@@ -2,10 +2,11 @@ import {createScene} from './scene.mjs';
 import {FONT} from './layout.mjs';
 import {assertThemeCapabilities,themePreferences} from './capabilities.mjs';
 import {manifest as swiss} from './themes/swiss-manifest.mjs';
-const registry=new Map([[swiss.id,{manifest:swiss,load:()=>import('./themes/swiss.mjs')}] ]);
+import {manifest as crimson} from './themes/crimson-manifest.mjs';
+const registry=new Map([[swiss.id,{manifest:swiss,load:()=>import('./themes/swiss.mjs')}],[crimson.id,{manifest:crimson,load:()=>import('./themes/crimson.mjs')}] ]);
 export function registerTheme(manifest,load){if(!manifest?.id||registry.has(manifest.id)||typeof load!=='function')throw new Error('Invalid or duplicate theme');assertThemeCapabilities(manifest);registry.set(manifest.id,{manifest,load});}
 export const listThemes=()=>[...registry.values()].map(x=>x.manifest);
-export async function render(input,measure){const entry=registry.get(input.themeId??'swiss');if(!entry)throw new Error('Unknown theme');const {theme}=await entry.load();if(theme?.id!==entry.manifest.id||typeof theme.compose!=='function')throw new Error('Theme contract mismatch');return createScene({...input,preferences:themePreferences(entry.manifest,input.preferences)},theme,measure);}
+export async function render(input,measure){const entry=registry.get(input.themeId??'swiss');if(!entry)throw new Error('Unknown theme');const {theme}=await entry.load();if(theme?.id!==entry.manifest.id||typeof theme.compose!=='function')throw new Error('Theme contract mismatch');const assets=theme.loadAssets?await theme.loadAssets():{};return createScene({...input,preferences:themePreferences(entry.manifest,input.preferences)},theme,measure,assets);}
 export function browserMeasure(){const ctx=document.createElement('canvas').getContext('2d');if(!ctx)throw new Error('Canvas unavailable');return (text,size,weight)=>{ctx.font=weight+' '+size+'px '+FONT;return ctx.measureText(text).width+1;};}
 export const svgBlob=scene=>new Blob([scene.svg],{type:'image/svg+xml;charset=utf-8'});
 export async function pngBlob(scene){
