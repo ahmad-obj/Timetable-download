@@ -26,7 +26,7 @@ Measured token pair contrast (WCAG relative luminance): ink/canvas 15.37:1, prim
 
 ## Composition
 
-Direct-to-gallery. Masthead, persistent schedule context, collection navigation, generously sized wallpaper specimens, descriptive captions. Desktop 2–3 columns as width permits; mobile one column for large art, two only when thumbnails remain identifiable. Different aspect ratios can use a standardized preview frame in gallery, but exported artwork is never cropped or stretched. Do not put every thumbnail in a rounded bordered card. Use whitespace, artwork edges and selective hairlines.
+Schedule-first on a fresh visit; confirmed schedule opens the gallery, with an explicit example-browsing exit. Masthead, persistent schedule context, collection navigation, generously sized wallpaper specimens, descriptive captions. Desktop 2–3 columns as width permits; mobile one column for large art, two only when thumbnails remain identifiable. Different aspect ratios can use a standardized preview frame in gallery, but exported artwork is never cropped or stretched. Do not put every thumbnail in a rounded bordered card. Use whitespace, artwork edges and selective hairlines.
 
 A selected theme opens a focused editor with large live preview, device/ratio, variants, schedule controls and clear export. Back preserves selection, filters and scroll. Gallery and editor have their own navigable state. Keep the studio functional without hover; reduced motion respected.
 

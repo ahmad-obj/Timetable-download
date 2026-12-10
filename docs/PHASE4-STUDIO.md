@@ -12,7 +12,7 @@ python -m http.server 8000
 npm test
 ```
 
-No runtime npm dependencies, bundler, external font, AI service, or database. The static root is the gallery; the earlier `/demo/` engine bench remains unchanged. Hash-based theme navigation works on static hosting. Schedule and preferences are session-local; reload discards the confirmed selection. The two gallery specimens are explicitly labeled generic reference designs: Daylight and After Hours, two variants of the Swiss module, not distinct custom artwork themes.
+No runtime npm dependencies, bundler, external font, AI service, or database. The static root opens a schedule-first setup on a fresh visit, followed by the gallery; the earlier `/demo/` engine bench remains unchanged. Hash-based theme navigation works on static hosting. Confirmed setup is saved locally in the browser when storage is available, and restored only against a matching available source; editor preferences remain session-local. The two gallery specimens are explicitly labeled generic reference designs: Daylight and After Hours, two variants of the Swiss module, not distinct custom artwork themes.
 
 ## Data
 
@@ -39,3 +39,9 @@ Node: 24/24 tests passed (20 previous and four studio tests). Chromium browser w
 ## Next
 
 Custom themes and collections in their own phase, with original artwork, independent composition, portable typography and a visual/export test matrix for each. Then cross-browser, accessibility, density, data review, performance and deployment validation. Do not advertise placeholder designs as finished artwork.
+
+## Schedule-first refinement
+
+On a fresh visit the schedule setup opens before the gallery. The official campus dataset, when served, is loaded before opening the setup (bounded network wait); cohort fields begin unselected. Students choose degree, admission batch, section and any relevant lab group, explicitly answer whether they repeat or take cross-batch subjects, review regular and uncertain papers, and confirm. The repeat search covers all available exam occurrences rather than only the selected cohort; it shows course code, date/time and cohort context. Choosing regular-only removes selected outside-cohort source occurrences; manual additions remain editable. Overlaps block confirmation. An explicit Browse examples action lets visitors see the gallery without confirming, but cannot enable export. If the campus data is unavailable, manual profile and exam entry or explicit sample/import selection are available. Confirmed selection is stored locally (no server), and not restored if its source is unavailable or changed; locally uploaded datasets themselves are not persisted. No custom theme changes.
+
+Verified: 25 Node tests; Chromium fixture walkthrough including fresh first visit, blank cohort controls on a supplied full campus dataset, repeat choice, a nonoverlapping cross-batch Computer Networks occurrence (FSC B23) added to BCS-3J, manual setup, existing exports and mobile overflow check. Local storage matching/version behavior tested in Node; deployed browser persistence, cross-browser/device checks and final data review remain pending.

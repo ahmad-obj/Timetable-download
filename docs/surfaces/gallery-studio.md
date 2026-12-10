@@ -3,14 +3,14 @@
 Mode: Operate, with an artwork-led discovery layer. Approved direction: Contact Sheet.
 
 ## Primary path
-1. Arrive at the gallery. Show a clear schedule selection action, independent project name and source availability. A labeled example may appear before selection; never imply it is the visitor's schedule.
+1. Arrive at timetable setup on a fresh visit. Ask degree, admission batch, section and whether the student is repeating or taking cross-batch subjects. An explicit Browse examples action is allowed, but cannot enable downloads. Restore a confirmed setup locally only against a matching available source.
 2. Select actual campus/term/program/batch/section combinations. Review recommended and ambiguous exams, search other occurrences and add manual records. Show conflicts and source status. Explicit confirmation is required before personalized export.
 3. Browse curated collections, choose a theme. Preview the same confirmed schedule in each design; use static examples where live generation is not ready.
 4. Open focused theme editor. Choose device mode, aspect ratio/preset or custom dimensions, variant and visibility preferences. Reserve phone safe areas where requested. Show current preview and meaningful capacity error without dropping exams.
 5. Export PNG/SVG where supported; clear size and format; report failure honestly and offer retry. Return to gallery without losing state.
 
 ## Information architecture
-- Gallery (default), collections anchored or filterable; only populated verified themes visible.
+- First-visit timetable setup; gallery follows confirmation or explicit example browsing. Collections anchored or filterable; only populated verified themes visible.
 - Theme detail/editor (route or navigable state, with back behavior).
 - Schedule review (accessible inline region or focused dialog appropriate to complexity).
 - About/source notes (secondary, not a conversion funnel).
