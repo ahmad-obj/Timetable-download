@@ -1,0 +1,8 @@
+import {makeArtTheme} from './shared.mjs';
+export const makeWinter=manifest=>makeArtTheme(manifest,{
+ palette:{bg:'#0D203B',ink:'#F1F7FF',muted:'#A7C2E7',on:'#ECF6FF',time:'#C2D9F3',inner:'#4C719B'},titleSize:67,
+ geometry(r){const a=r.area,w=Math.max(730,a.w*.68);return {area:{...a,w},art:{x:a.x+w+12,y:0,w:r.W-a.x-w-12,h:r.H,fit:'cover',align:'center'}};},
+ slot(k,{x,y,w,h},active){if(active){k.rect(x,y,w,h,'#1B3656');k.rect(x,y,w,2,'#A6C9FF');k.rect(x+w-2,y,2,h,'#466E9F');}else{k.rect(x,y,w,1,'#345477');k.rect(x,y,1,8,'#A6C9FF');}},
+ heading(k,r,a,l){k.rect(a.x,a.y+l.header-12,a.w,1,'#769CC9');},
+ footer(k,r,a){k.rect(a.x,a.y+a.h-31,a.w,1,'#345477');}
+});

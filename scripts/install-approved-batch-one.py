@@ -7,13 +7,14 @@ Other supported raster images can be normalized to JPEG with Pillow installed.
 from pathlib import Path
 import argparse, shutil, tempfile
 p=argparse.ArgumentParser(description=__doc__)
-p.add_argument('directory',type=Path,help='Folder containing heavy-rain, red-ink, sketchbook, sentinel with .jpg/.jpeg/.png/.webp extensions')
+p.add_argument('directory',type=Path,help='Folder containing authorized named originals with .jpg/.jpeg/.png/.webp extensions')
+p.add_argument('--batch',choices=['1','2'],default='1',help='Batch 1 or 2')
 a=p.parse_args()
 try:
  from PIL import Image, ImageOps
 except ImportError:
  p.error('Install Pillow first: python3 -m pip install Pillow')
-keys=['heavy-rain','red-ink','sketchbook','sentinel']
+keys=['heavy-rain','red-ink','sketchbook','sentinel'] if a.batch=='1' else ['leap-of-faith','winter-watch','scarlet-shadow','pixel-brooklyn']
 files={}
 for key in keys:
  matches=[f for f in a.directory.glob(key+'.*') if f.suffix.lower() in ('.jpg','.jpeg','.png','.webp') and f.is_file()]
