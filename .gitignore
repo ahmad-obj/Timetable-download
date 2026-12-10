@@ -5,3 +5,6 @@ __pycache__/
 
 /src/engine/themes/assets/crimson-knight.jpg
 
+
+# Pixel Brooklyn is restricted to personal/private use; do not publish the artwork.
+/src/engine/themes/assets/approved/pixel-brooklyn.jpg

@@ -9,6 +9,7 @@ import argparse, shutil, tempfile
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('directory',type=Path,help='Folder containing authorized named originals with .jpg/.jpeg/.png/.webp extensions')
 p.add_argument('--batch',choices=['1','2'],default='1',help='Batch 1 or 2')
+p.add_argument('--partial',action='store_true',help='Install only present originals; leave missing artwork disabled')
 a=p.parse_args()
 try:
  from PIL import Image, ImageOps
@@ -18,8 +19,10 @@ keys=['heavy-rain','red-ink','sketchbook','sentinel'] if a.batch=='1' else ['lea
 files={}
 for key in keys:
  matches=[f for f in a.directory.glob(key+'.*') if f.suffix.lower() in ('.jpg','.jpeg','.png','.webp') and f.is_file()]
+ if not matches and a.partial:continue
  if len(matches)!=1:p.error(f'Expected exactly one original raster for {key}; found {len(matches)}')
  files[key]=matches[0]
+if not files:p.error('No matching originals found')
 dest=Path(__file__).resolve().parents[1]/'src/engine/themes/assets/approved'
 with tempfile.TemporaryDirectory() as tmp:
  for key,src in files.items():
@@ -37,5 +40,5 @@ with tempfile.TemporaryDirectory() as tmp:
      if target.stat().st_size<=8*1024*1024:break
     else:p.error(f'{src.name}: exceeds renderer size limit')
  dest.mkdir(parents=True,exist_ok=True)
- for key in keys:shutil.copyfile(Path(tmp)/(key+'.jpg'),dest/(key+'.jpg'))
-print('Installed the four original artworks. Refresh the local gallery. Verify framing, authorship and rights before publication.')
+ for key in files:shutil.copyfile(Path(tmp)/(key+'.jpg'),dest/(key+'.jpg'))
+print('Installed the supplied original artworks. Refresh the local gallery. Verify framing, authorship and rights before publication.')
