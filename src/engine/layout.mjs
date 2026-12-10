@@ -22,12 +22,15 @@ export function resolve(input){
   if(w<250||h<250)throw new CapacityError();
   return {width,height,W,H,exams,area:{x,y,w,h},days:groupDays(exams),preferences:{showEmptyDays:true,showTimes:true,nameStyle:'compact',layoutStyle:'auto',composition:'full',...input.preferences},label:String(input.label??'Final exams'),subtitle:String(input.subtitle??''),variantId:input.variantId??'default'};
 }
-export function wrap(value,width,size,weight,measure){
+export function wrap(value,width,size,weight,measure,allowWordBreak=false){
   const words=String(value).trim().split(/\s+/),lines=[];let line='';
   for(const word of words){
     const next=line?line+' '+word:word;
     if(measure(next,size,weight)<=width){line=next;continue;}
     if(line){lines.push(line);line='';}
+    if(measure(word,size,weight)<=width){line=word;continue;}
+    // Subject titles never split a word. Let the fitter retry at a smaller size.
+    if(!allowWordBreak)return null;
     for(const char of Array.from(word)){
       if(measure(line+char,size,weight)>width){if(!line)return null;lines.push(line);line=char;}else line+=char;
     }
@@ -50,7 +53,7 @@ export function fitExamBlock(e,w,maxH,preferred,r,measure){
     let timeSize=Math.max(TYPE_FLOORS.time,Math.floor(size*.78));
     const time=timeLabel(e);
     while(r.preferences.showTimes&&timeSize>TYPE_FLOORS.time&&measure(time,timeSize,400)>w)timeSize--;
-    const times=r.preferences.showTimes?wrap(time,w,timeSize,400,measure):[];if(!times)continue;
+    const times=r.preferences.showTimes?wrap(time,w,timeSize,400,measure,true):[];if(!times)continue;
     const h=lines.length*size*1.23+times.length*timeSize*1.25+7;
     if(h<=maxH+.001)return {exam:e,lines,times,size,timeSize,h};
   }

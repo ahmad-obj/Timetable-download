@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {render} from '../src/engine/index.mjs';
 import {displayName,abbreviatedName} from '../src/engine/names.mjs';
-import {fitExamBlock,resolve,assertUniformRows,TYPE_FLOORS} from '../src/engine/layout.mjs';
+import {fitExamBlock,resolve,assertUniformRows,TYPE_FLOORS,wrap} from '../src/engine/layout.mjs';
 const fixture=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url),'utf8')).exams;
 const data=JSON.parse(readFileSync(new URL('../src/data/islamabad-fall-2026.json',import.meta.url),'utf8')).exams;
 const measure=(s,size)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*size,1);
@@ -15,3 +15,6 @@ test('equal-height desktop calendar even with two exams on one date',async()=>{c
 test('phone and full-name landscape use uniform exam rows with compact prep separators',async()=>{for(const args of [[1080,2340,'short'],[1080,2340,'full'],[1920,1200,'full']]){const s=await render(input(...args),measure);assertUniformRows(s.layout);assert.equal(s.examIds.length,8);assert.equal(new Set(s.layout.items.filter(i=>!i.free).map(i=>i.h)).size,1);if(args[2]==='full')for(const item of s.layout.items)for(const b of item.blocks)assert.equal(b.lines.join(' '),b.exam.title.replace(/\s+/g,' ').trim());}});
 test('long titles shrink, wrap and retain breathing room without changing row height',()=>{const r=resolve(input(1920,1200,'full'));const e={...fixture[0],title:'Advanced Computational Intelligence and Information Systems'};const a=fitExamBlock({...e,title:'Physics'},190,105,30,r,measure),b=fitExamBlock(e,190,105,30,r,measure);assert.ok(b);assert.ok(b.size<a.size);assert.ok(b.size>=TYPE_FLOORS.title&&b.timeSize>=TYPE_FLOORS.time);assert.ok(b.h<=105);assert.equal(b.lines.join(' '),e.title);});
 test('reject unequal-height row-based theme plans',()=>assert.throws(()=>assertUniformRows({mode:'calendar',rowHeight:100,items:[{h:100},{h:120}]}),/equal-height/));
+
+test('long indivisible words shrink instead of splitting across lines',()=>{const r=resolve(input(1920,1200,'full')),e={...fixture[0],title:'Programming Fundamentals'};const w=115;assert.equal(wrap('Programming',w,30,700,measure),null);const b=fitExamBlock(e,w,130,30,r,measure);assert.ok(b);assert.ok(b.size<30);assert.deepEqual(b.lines,['Programming','Fundamentals']);assert.ok(b.lines.every(line=>measure(line,b.size)<=w));});
+test('words that cannot fit at the readable floor report capacity instead of fragmenting',()=>{const r=resolve(input(1920,1200,'full')),e={...fixture[0],title:'Electromagnetodynamics'};assert.equal(fitExamBlock(e,45,500,30,r,measure),null);});
