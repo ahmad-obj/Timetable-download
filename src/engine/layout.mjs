@@ -1,10 +1,12 @@
 import {groupDays,sortExams,validateExam} from '../domain/schedule/index.mjs';
 import {displayName} from './names.mjs';
+import {LAYOUT_STYLES,COMPOSITIONS} from './capabilities.mjs';
 export const FONT='Arial, Helvetica, sans-serif';
 export const LIMITS={min:480,max:7680,pixels:24000000,minRatio:0.3,maxRatio:4};
 export class CapacityError extends Error {constructor(){super('This schedule cannot fit legibly. Try short subject names, a different aspect ratio, or separate wallpapers.');this.name='CapacityError';}}
 export function resolve(input){
   const {width,height}=input.dimensions;
+  if(!LAYOUT_STYLES.includes(input.preferences?.layoutStyle??'auto')||!COMPOSITIONS.includes(input.preferences?.composition??'full'))throw new RangeError('Invalid wallpaper layout or composition');
   if(!['compact','short','full'].includes(input.preferences?.nameStyle??'compact'))throw new RangeError('Invalid subject name style');
   if(![width,height].every(n=>Number.isInteger(n)&&n>=LIMITS.min&&n<=LIMITS.max)||width*height>LIMITS.pixels||width/height<LIMITS.minRatio||width/height>LIMITS.maxRatio)throw new RangeError('Unsupported wallpaper dimensions');
   if(!Array.isArray(input.schedule)||input.schedule.length>200)throw new RangeError('Expected at most 200 exam occurrences');
@@ -18,7 +20,7 @@ export function resolve(input){
   if(input.deviceMode==='phone-lock'&&input.safeArea?.bottom==null)safe.bottom=.08;
   const margin=48,x=W*safe.left+margin,y=H*safe.top+margin,w=W*(1-safe.left-safe.right)-margin*2,h=H*(1-safe.top-safe.bottom)-margin*2;
   if(w<250||h<250)throw new CapacityError();
-  return {width,height,W,H,exams,area:{x,y,w,h},days:groupDays(exams),preferences:{showEmptyDays:true,showTimes:true,nameStyle:'compact',...input.preferences},label:String(input.label??'Final exams'),subtitle:String(input.subtitle??''),variantId:input.variantId??'default'};
+  return {width,height,W,H,exams,area:{x,y,w,h},days:groupDays(exams),preferences:{showEmptyDays:true,showTimes:true,nameStyle:'compact',layoutStyle:'auto',composition:'full',...input.preferences},label:String(input.label??'Final exams'),subtitle:String(input.subtitle??''),variantId:input.variantId??'default'};
 }
 export function wrap(value,width,size,weight,measure){
   const words=String(value).trim().split(/\s+/),lines=[];let line='';
@@ -64,16 +66,16 @@ function dayBlocks(day,w,h,size,r,measure){
 }
 function grid(r,b,measure,size){
   const days=r.days;if(!days.length)return null;
-  const gap=12,cw=(b.w-gap*6)/7;if(cw<100)return null;
-  const pad=12,head=38,weeks=days.length/7,rh=(b.h-head-gap*(weeks-1))/weeks;
+  const narrow=b.w<1100,gap=narrow?8:12,cw=(b.w-gap*6)/7;if(cw<100)return null;
+  const pad=narrow?8:12,head=38,weeks=days.length/7,rh=(b.h-head-gap*(weeks-1))/weeks;
   if(rh<82)return null;
   const items=[];
   for(let i=0;i<days.length;i++){
     const day=days[i],blocks=dayBlocks(day,cw-pad*2,rh-39-pad,size,r,measure);
     if(!blocks)return null;
-    items.push({day,blocks,x:b.x+(i%7)*(cw+gap),y:b.y+head+Math.floor(i/7)*(rh+gap),w:cw,h:rh});
+    items.push({day,blocks,hiddenDay:!r.preferences.showEmptyDays&&!day.exams.length,x:b.x+(i%7)*(cw+gap),y:b.y+head+Math.floor(i/7)*(rh+gap),w:cw,h:rh});
   }
-  return {mode:'calendar',items,columns:7,headerY:b.y,size,body:b,rowHeight:rh};
+  return {mode:'calendar',items,columns:7,headerY:b.y,size,body:b,rowHeight:rh,cellInset:pad,columnGap:gap};
 }
 function agenda(r,b,measure,size,columns=1){
   const gap=8,columnGap=24,cw=(b.w-columnGap*(columns-1))/columns,dateW=Math.min(175,cw*.25),rows=[];let empty=[];
@@ -98,12 +100,14 @@ function agenda(r,b,measure,size,columns=1){
   return {mode:columns===2?'split-agenda':'agenda',items,size,body:b,rowHeight:rh};
 }
 export function plan(r,measure){
-  const {x,y,w,h}=r.area;const header=Math.min(112,h*.15),footer=42;const body={x,y:y+header,w,h:h-header-footer};
+  const {x,y,w,h}=r.area;const header=r.preferences.composition==='schedule-only'?0:Math.min(112,h*.15),footer=42;const body={x,y:y+header,w,h:h-header-footer};
   if(!r.exams.length)return {mode:'empty',items:[],body,header,footer,size:26};
   const split=(r,b,m,s)=>agenda(r,b,m,s,2);
   const preferred=w/h>=1.12&&r.preferences.showEmptyDays?[grid,split,agenda]:w/h>=.85?[split,agenda,grid]:[agenda,split,grid];
-  const candidates=r.preferences.showEmptyDays?preferred:preferred.filter(fn=>fn!==grid);
+  const requested=r.preferences.layoutStyle;
+  const candidates=requested==='calendar'?[grid]:requested==='agenda'?[agenda]:requested==='split-agenda'?[split]:r.preferences.showEmptyDays?preferred:preferred.filter(fn=>fn!==grid);
   for(const fn of candidates)for(const size of [30,27,24,21,19]){const p=fn(r,body,measure,size);if(p)return {...p,header,footer};}
+  if(requested!=='auto'){const error=new CapacityError();error.message='This '+(requested==='calendar'?'calendar':'agenda')+' cannot fit legibly. Try short subject names, schedule-only mode, a compatible larger ratio, or a different template.';throw error;}
   throw new CapacityError();
 }
 

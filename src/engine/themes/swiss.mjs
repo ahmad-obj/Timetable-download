@@ -5,6 +5,7 @@ export const theme={...manifest,compose(r,l,k,measure){
   const p=palettes[r.variantId];if(!p)throw new Error('Unknown variant');
   const {x,y,w,h}=r.area;const right=x+w;const body=l.body;
   k.rect(0,0,r.W,r.H,p.bg);
+  if(r.preferences.composition==='full'){
   const art=Math.min(l.header*.67,w*.18),cx=right-art,cy=y+art+4;
   for(const [factor,color] of [[1,p.accent],[.86,p.bg],[.70,p.accent],[.56,p.bg],[.40,p.accent],[.26,p.bg]]){const a=art*factor;k.path(`M ${cx-a} ${cy} A ${a} ${a} 0 0 1 ${cx+a} ${cy} L ${cx-a} ${cy} Z`,color);}
   const titleWidth=w-2*art-24;let titleSize=Math.min(76,l.header*.5);
@@ -13,6 +14,7 @@ export const theme={...manifest,compose(r,l,k,measure){
   k.text(title[0],x,y+titleSize,titleSize,p.accent,700,titleWidth);
   const sub=r.subtitle?wrap(r.subtitle,titleWidth,20,400,measure):[];
   if(sub?.length===1)k.text(sub[0],x,y+titleSize+28,20,p.muted,400,titleWidth);else if(r.subtitle)throw new Error('Subtitle too long for this composition');
+  }
   function blocks(item,bx,by,width,solid){
     for(const block of item.blocks){const isLab=block.exam.kind==='lab';const c=solid?p.onAccent:isLab?p.ink:block.exam.kind==='unknown'?p.ink:p.accent;let yy=by;
       for(const t of block.lines){yy+=block.size;k.text(t,bx,yy,block.size,c,700,width);yy+=block.size*.23;}
@@ -21,11 +23,11 @@ export const theme={...manifest,compose(r,l,k,measure){
     }
   }
   if(l.mode==='calendar'){
-    const cw=l.items[0].w;['MON','TUE','WED','THU','FRI','SAT','SUN'].forEach((d,i)=>k.text(d,x+i*(cw+12)+12,l.headerY+23,18,p.muted,700,cw-24));
-    for(const item of l.items){const {day,x:dx,y:dy,w:dw,h:dh}=item;const isLab=day.exams.length&&day.exams.every(e=>e.kind==='lab'),solid=day.exams.length&&day.exams.every(e=>e.kind==='theory');
+    const cw=l.items[0].w,pad=l.cellInset,gap=l.columnGap;['MON','TUE','WED','THU','FRI','SAT','SUN'].forEach((d,i)=>k.text(d,x+i*(cw+gap)+pad,l.headerY+23,18,p.muted,700,cw-pad*2));
+    for(const item of l.items){if(item.hiddenDay)continue;const {day,x:dx,y:dy,w:dw,h:dh}=item;const isLab=day.exams.length&&day.exams.every(e=>e.kind==='lab'),solid=day.exams.length&&day.exams.every(e=>e.kind==='theory');
       if(day.exams.length)k.rect(dx,dy,dw,dh,solid?p.accent:isLab?p.lab:p.paper);else k.rect(dx,dy,dw,1,p.rule);
-      k.text(dateLabel(day.date),dx+12,dy+30,23,solid?p.onAccent:day.outsideExamRange?p.faint:p.ink,700,dw-24);
-      blocks(item,dx+12,dy+39,dw-24,solid);
+      k.text(dateLabel(day.date),dx+pad,dy+30,23,solid?p.onAccent:day.outsideExamRange?p.faint:p.ink,700,dw-pad*2);
+      blocks(item,dx+pad,dy+39,dw-pad*2,solid);
     }
   }else if(l.mode==='agenda'||l.mode==='split-agenda'){
     for(const item of l.items){const {x:dx,y:dy,w:dw,h:dh}=item;

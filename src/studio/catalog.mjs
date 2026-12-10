@@ -9,7 +9,12 @@ export const families=[
 export const presets={desktop:['1920x1200','1920x1080','2560x1440','3440x1440','3840x2160'],tablet:['2048x1536','1536x2048','1920x1280','1080x1080'],'phone-lock':['1080x2340','1080x2400','1080x1920'],custom:['custom']};
 // Generic reference specimens intentionally share the existing Swiss renderer. Future art can use independent modules and IDs.
 const reference=[{id:'daylight',themeId:'swiss',variantId:'default',name:'Daylight',description:'Ivory and cobalt · Reference design',collectionIds:['essentials']},{id:'after-hours',themeId:'swiss',variantId:'night',name:'After Hours',description:'Deep navy and soft blue · Reference design',collectionIds:['essentials']}];
-export const specimens=families.flatMap(f=>reference.map(s=>({...s,id:f.id==='desktop'?s.id:f.id+'-'+s.id,deviceMode:f.id})));
+export const specimens=families.flatMap(f=>reference.map(s=>{
+ const phone=f.id==='phone-lock',layoutStyle=phone?(s.id==='daylight'?'calendar':'agenda'):'auto';
+ return {...s,id:f.id==='desktop'?s.id:f.id+'-'+s.id,deviceMode:f.id,layoutStyle,
+  name:phone?s.name+(layoutStyle==='calendar'?' · Calendar':' · Agenda'):s.name,
+  description:phone?s.description+(layoutStyle==='calendar'?' · Weekly grid':' · Exam list'):s.description};
+}));
 export const familyOf=id=>families.find(f=>f.id===id);
 export const specimensFor=id=>specimens.filter(s=>s.deviceMode===id);
 export const activeCollections=id=>collections.filter(c=>(id?specimensFor(id):specimens).some(s=>s.collectionIds.includes(c.id)));

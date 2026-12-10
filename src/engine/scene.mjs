@@ -5,6 +5,8 @@ const paint=s=>{if(!/^#[0-9a-f]{6}$/i.test(s))throw new Error('Invalid paint');r
 export function createScene(input,theme,measure){
   const r=resolve(input),layout=theme.plan?theme.plan(r,measure,plan):plan(r,measure),nodes=[],seen=new Set();
   assertUniformRows(layout);
+  if(r.exams.length&&r.preferences.layoutStyle!=='auto'&&layout.mode!==r.preferences.layoutStyle)throw new Error('Theme must honor its declared layout');
+  if(r.preferences.composition==='schedule-only'&&layout.header!==0)throw new Error('Schedule-only layout must release the heading space');
   const kit={
     rect(x,y,w,h,fill){if(w<0||h<0)throw new Error('Negative dimensions');nodes.push(`<rect x="${num(x)}" y="${num(y)}" width="${num(w)}" height="${num(h)}" fill="${paint(fill)}"/>`);},
     circle(x,y,rad,fill){if(rad<0)throw new Error('Negative radius');nodes.push(`<circle cx="${num(x)}" cy="${num(y)}" r="${num(rad)}" fill="${paint(fill)}"/>`);},
