@@ -15,11 +15,11 @@ const signature={
  geometry:r=>splitStage(r,{fraction:.34,align:'center'}),
  titleSize:62,
  frame(k,r,a,art,l){if(l.header){const x=a.x+a.w+4;for(let j=0;j<9;j++)k.path(`M ${x} ${j*r.H/9} l 1 -4 l 0 42 l -1 4 Z`,'#557685');}},
- slot(k,{x,y,w,h},active){
+ slot(k,{x,y,w,h},active,p,l,r){
   // Short angled streaks leave the whole-word text field unobstructed.
   const stroke=active?'#A5C0CC':'#405966';
-  k.path(`M ${x+2} ${y} l 1 0 l -2 31 l -1 0 Z`,stroke);
-  k.path(`M ${x+2} ${y+h-25} l 1 0 l -2 25 l -1 0 Z`,stroke);
+  const options=r?.preferences.studioAppearance??{},slant=Number.isFinite(options.rainAngle)?Math.max(-8,Math.min(8,options.rainAngle)):-2,count=Number.isFinite(options.rainDensity)?Math.max(1,Math.min(3,Math.round(options.rainDensity))):1;
+  for(let j=0;j<count;j++){const sx=x+2+j*1.6;k.path(`M ${sx} ${y} l 1 0 l ${slant} 31 l -1 0 Z`,stroke);k.path(`M ${sx} ${y+h-25} l 1 0 l ${slant} 25 l -1 0 Z`,stroke);}
   if(active)k.rect(x+5,y,w-5,1,'#6C8C9A');
  },
  heading(k,r,a,l){k.rect(a.x,a.y+l.header-15,Math.min(a.w*.15,118),1,'#A5C0CC');},

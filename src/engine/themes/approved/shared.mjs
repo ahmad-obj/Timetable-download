@@ -49,7 +49,7 @@ export function makeArtTheme(manifest,direction){
     for(const item of l.items){
      if(item.hiddenDay||item.day.outsideExamRange)continue;
      const {day,x,y,w,h}=item,active=day.exams.length>0;
-     direction.slot(k,item,active,p,l);
+     direction.slot(k,item,active,p,l,r);
      const ink=active?p.on:p.muted;
      fitLabel(k,measure,dateLabel(day.date),x+pad,y+29,23,ink,700,w-2*pad);
      let by=y+h-pad-item.blocks.reduce((sum,block)=>sum+block.h,0);

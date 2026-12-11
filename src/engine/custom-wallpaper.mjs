@@ -1,7 +1,8 @@
 import {listThemes,loadTheme} from './index.mjs';
 import {createScene} from './scene.mjs';
 import {assertRasterUri,rasterDataUri,MAX_ARTWORK_BYTES} from './artwork.mjs';
-import {LIMITS} from './layout.mjs';
+import {LIMITS,FONT} from './layout.mjs';
+import {reflowNative} from './studio-reflow.mjs';
 import {pixelText,pixelMeasure} from './themes/approved/pixel-glyphs.mjs';
 
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
@@ -13,32 +14,37 @@ export const inferDevice=(w,h)=>w/h<.65?'phone-lock':w/h<1.5?'tablet':'desktop';
 export function studioStyles(){return listThemes().flatMap(t=>t.variants.map(variant=>({key:t.id+':'+variant,themeId:t.id,variantId:variant,name:t.id==='swiss'?(variant==='night'?'After Hours':'Daylight'):t.name+(t.deviceMode==='phone-lock'?' · Phone':''),category:t.asset||t.art||t.id==='crimson-knight'?'Special editions':t.collection==='abstract'?'Abstract':'Editorial',layout:t.capabilities.layouts[0]==='auto'?'calendar':t.capabilities.layouts[0],description:t.description??'Classic Swiss calendar',device:t.deviceMode??'desktop'})));}
 // Render the actual original calendar drawing commands, dropping all artwork, fixed
 // decoration, full-canvas paint and silhouette masks. No image fetch is performed.
-export async function renderOverlay({styleKey,schedule,subtitle='',nameStyle='short',showTimes=true,showEmptyDays=true,heading=false,layout='native',surface=1,textColor='original'},measure){
+export async function renderOverlay({styleKey,schedule,subtitle='',nameStyle='short',showTimes=true,showEmptyDays=true,heading=false,layout='native',surface=1,textColor='original',frame=null,appearance={}},measure){
  const style=studioStyles().find(s=>s.key===styleKey);if(!style)throw Error('Unknown studio style');
  const native=await loadTheme(style.themeId);const isPhone=style.device==='phone-lock';
  const requested=style.themeId==='swiss'&&['calendar','agenda','split-agenda'].includes(layout)?layout:style.layout;
  const alpha=clamp(Number.isFinite(surface)?surface:1,0,1),override=textColor==='original'?null:color(textColor);let headingColor=null;
- const wrapped={...native,placementLocked:false,compose(r,l,k,m){let inside=false;const gated={...k};
+ const customFont=!native.pixelType?(appearance.font==='serif'?'Georgia, Times New Roman, serif':appearance.font==='sans'?FONT:undefined):undefined;
+ const wrapped={...native,...(customFont?{fontFamily:customFont}:{}),placementLocked:false,...(frame?{plan:(r,m)=>reflowNative(r,m,native,{...frame,heading},requested)}:{}),compose(r,l,k,m){let inside=false;const gated={...k};
  for(const key of ['rect','circle','path','gradientRect','image','text','exam','clip'])gated[key]=(...args)=>{if(!inside)return;if(key==='image')return;
-  if(key==='text'){headingColor??=args[4];if(override)args[4]=override;}
+  if(key==='text'){headingColor??=args[4];const value=args[0],isTime=l.items.some(i=>i.blocks?.some(b=>b.times.includes(value))),isSubject=l.items.some(i=>i.blocks?.some(b=>b.lines.includes(value)));const role=isTime?'time':isSubject?'subject':'date';if(appearance[role])args[4]=color(appearance[role]);else if(override)args[4]=override;}
+  if(key==='rect'&&appearance.accent&&args[2]>28&&args[3]>28)args[4]=color(appearance.accent);
+  if(key==='rect'&&(args[2]<=5||args[3]<=5)&&Number.isFinite(appearance.lineWeight)){const dim=args[2]<=args[3]?2:3;args[dim]*=clamp(appearance.lineWeight,.25,3);}
+  if(key==='rect'&&(args[2]<=5||args[3]<=5)&&appearance.rule)args[4]=color(appearance.rule);
+  if(key==='rect'&&(args[2]<=5||args[3]<=5)&&Number.isFinite(appearance.lineOpacity))args[5]=(args[5]??1)*clamp(appearance.lineOpacity,0,1);
   if(key==='rect'&&args[2]>28&&args[3]>28){const b=l.body;if(args[2]>=b.w-1&&args[3]>=b.h-1)return;args[5]=(args[5]??1)*alpha;}
   if(key==='path'){
    const glyph=native.pixelType&&/^M [\d.\-]+ [\d.\-]+ h [\d.]+ v [\d.]+ h -[\d.]+ Z/.test(args[0]);
-   if(glyph){headingColor??=args[1];if(override)args[1]=override;}else if(!native.pixelType)args[2]=(args[2]??1)*alpha;
+   if(glyph){headingColor??=args[1];if(appearance.pixelInk)args[1]=color(appearance.pixelInk);else if(override)args[1]=override;}else {if(appearance.accent&&!native.pixelType)args[1]=color(appearance.accent);args[2]=(args[2]??1)*alpha*(Number.isFinite(appearance.vectorOpacity)?clamp(appearance.vectorOpacity,0,1):1);}
   }
   return k[key](...args);
  };
  gated.calendar=draw=>k.calendar(()=>{inside=true;try{draw();}finally{inside=false;}});
- native.compose(r,l,gated,m,{hero:'studio-no-art'});
+ r.preferences.studioAppearance=appearance;native.compose(r,l,gated,m,{hero:'studio-no-art'});
  }};
  const candidates=isPhone?[[1080,2340],[1080,2400],[1080,1920]]:[[1920,1200],[2560,1440],[3440,1440]];
  let scene,error;
  for(const [width,height] of candidates){try{scene=createScene({themeId:style.themeId,variantId:style.variantId,schedule,dimensions:{width,height},deviceMode:style.device,preferences:{layoutStyle:requested,composition:'schedule-only',nameStyle,showTimes,showEmptyDays}},wrapped,measure);break;}catch(e){error=e;}}
  if(!scene)throw error;
  const b=scene.layout.body;const visible=scene.layout.items.filter(i=>!i.hiddenDay);const right=visible.length?Math.max(...visible.map(i=>i.x+i.w)):b.x+b.w;const bottom=visible.length?Math.max(...visible.map(i=>i.y+i.h)):b.y+65;
- const x=b.x-10,y=b.y-8-(heading?73:0),w=Math.max(right-b.x,scene.mode==='calendar'?b.w:0,200)+20,h=Math.max(bottom-b.y,65)+18+(heading?73:0);
+ const x=b.x-10,y=b.y-8-(heading?73:0),w=frame?frame.width:Math.max(right-b.x,scene.mode==='calendar'?b.w:0,200)+20,h=frame?frame.height:Math.max(bottom-b.y,65)+18+(heading?73:0);
  const headingInk=override??headingColor??'#FFFFFF';let head='';
- if(heading){const title='FINAL EXAMS',font=native.fontFamily??'Arial, Helvetica, sans-serif';if(native.pixelType){const paths=[];const k={path:(d,c)=>paths.push(`<path d="${d}" fill="${c}"/>`)};pixelText(k,title,b.x,b.y-38,32,headingInk);if(subtitle&&Number.isFinite(pixelMeasure(subtitle,15))&&pixelMeasure(subtitle,15)<w-20)pixelText(k,subtitle,b.x,b.y-14,15,headingInk);head=paths.join('');}else{const fs=Math.min(36,(w-20)/9);let sub=String(subtitle).slice(0,100);while(sub&&measure(sub,16,400,font)>w-20)sub=sub.slice(0,-1);if(sub!==String(subtitle))sub=sub.slice(0,-1)+'…';head=`<g font-family="${font}" fill="${headingInk}"><text x="${b.x}" y="${b.y-36}" font-size="${fs}" font-weight="700">${title}</text><text x="${b.x}" y="${b.y-13}" font-size="16">${escape(sub)}</text></g>`;}}
+ if(heading){const title='FINAL EXAMS',font=customFont??native.fontFamily??'Arial, Helvetica, sans-serif';if(native.pixelType){const paths=[];const k={path:(d,c)=>paths.push(`<path d="${d}" fill="${c}"/>`)};pixelText(k,title,b.x,b.y-38,32,headingInk);if(subtitle&&Number.isFinite(pixelMeasure(subtitle,15))&&pixelMeasure(subtitle,15)<w-20)pixelText(k,subtitle,b.x,b.y-14,15,headingInk);head=paths.join('');}else{const fs=Math.min(36,(w-20)/9);let sub=String(subtitle).slice(0,100);while(sub&&measure(sub,16,400,font)>w-20)sub=sub.slice(0,-1);if(sub!==String(subtitle))sub=sub.slice(0,-1)+'…';head=`<g font-family="${font}" fill="${headingInk}"><text x="${b.x}" y="${b.y-36}" font-size="${fs}" font-weight="700">${title}</text><text x="${b.x}" y="${b.y-13}" font-size="16">${escape(sub)}</text></g>`;}}
  const svg=scene.svg.replace(/<svg[^>]*>/,`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="${x} ${y} ${w} ${h}">`).replace('data-calendar-layer="true"','data-native-calendar="true"').replace('</svg>',head+'</svg>');
  return {svg,w,h,examIds:scene.examIds,adjustedNames:scene.adjustedNames,mode:scene.mode,style,headingInk};
 }
