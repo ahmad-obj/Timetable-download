@@ -61,3 +61,7 @@ The normal gallery discovers installed artwork automatically; no `?prototypes=1`
 ## Phase 7 — Arctic & Saffron
 
 Approved brand and shared dark/light tokens, dedicated home and timetable setup, concise collection and editor copy, and matching Creative Studio chrome. Wallpaper engine and data unchanged. See DESIGN.md for the current contract and verification limitations. Browser verification is required before release.
+
+## Minimal Essentials — Batch 1
+
+Five original vector themes with desktop, phone-lock and tablet editions. See [art direction and verification](docs/BATCH-ESSENTIALS.md).
