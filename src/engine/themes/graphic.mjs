@@ -4,6 +4,7 @@ const palettes={cobalt:{bg:'#243ACB',ink:'#FFFFFF',muted:'#CCD5FF',rule:'#1C2D9F
 export function makeGraphicTheme(manifest){
  if(['brutalism','modernist'].includes(manifest.base))return makePrintEdition(manifest);
  const type=manifest.base,p=palettes[type],phone=manifest.deviceMode==='phone-lock';
+ if(!p)throw Error('Unsupported graphic edition: '+manifest.id);
  function geometry(r){const a=r.area;if(type==='solar'&&!phone){const reserve=Math.min(r.W*.26,420);return {...a,w:a.w-reserve};}return a;}
  return {...manifest,
  plan(r,measure,defaultPlan){return defaultPlan({...r,area:geometry(r)},measure);},
