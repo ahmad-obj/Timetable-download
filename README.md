@@ -1,6 +1,6 @@
 # Timetable Download
 
-Working project name: **Finals.** (not a finalized brand)
+Project name: **Ab Toh Parh Le**
 
 An independent, fast, free-to-use exam wallpaper generator for FAST-NUCES students. Select an official schedule, verify subjects, choose a design and export a device-specific wallpaper. The core deliverable is a useful calendar that looks like professionally art-directed work.
 
@@ -30,4 +30,34 @@ The architectural proposal and acceptance criteria live in [docs/ARCHITECTURE.md
 
 ## Status
 
-Planning only. No application, dataset, deployment, or tests exist yet. Website brand and UI direction require Ahmad's approval; the technical proposal can evolve based on measured implementation evidence.
+Schedule intelligence and adaptive renderer are implemented on the phase branches; dataset review and broad browser testing remain pending. Ahmad approved Contact Sheet as the website direction on 10 December 2026. See [PRODUCT.md](PRODUCT.md), [DESIGN.md](DESIGN.md), and [gallery/studio brief](docs/surfaces/gallery-studio.md). The production UI, final brand, complete theme catalogue and deployment are not yet implemented.
+
+## Current studio refinement
+
+The supplied Islamabad Fall 2026 schedule is now built in (349 occurrences, review flags retained). The schedule-first experience defaults to regular subjects, supports abbreviation/typo search and manual exam additions, and removes file imports. Phone UI supports lock-screen only. A simple A4 print / PDF workflow is available independent of the wallpaper. The website uses an editorial brutalist Contact Sheet identity. See [Phase 4 refinement](docs/PHASE4-REFINEMENT.md). Custom artwork and public deployment remain pending.
+
+
+## Run the current working website locally
+
+The working application is on `phase7-brand-redesign`; the `main` branch still contains the initial project documentation. From an existing clone:
+
+```sh
+git fetch origin
+git switch phase7-brand-redesign
+git pull --ff-only origin phase7-brand-redesign
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open http://127.0.0.1:8000/ in a browser. Serve the repository root, not the `src` directory or a file:// URL. The official schedule is already committed at `src/data/islamabad-fall-2026.json`; no workbook import is needed. If the schedule fails to load, check that http://127.0.0.1:8000/src/data/islamabad-fall-2026.json returns JSON, and inspect the browser console and network errors. For the six local artwork prototypes, first run `python3 scripts/install-gotham-artwork.py /path/to/images` using the four supplied original JPEGs and open http://127.0.0.1:8000/?prototypes=1. Artwork is intentionally not redistributed in the public Git repository. See [Gotham collection instructions](docs/PHASE5-GOTHAM-COLLECTION.md).
+
+Subject fitting now retries at smaller sizes for indivisible words, with wrapping only at word boundaries and explicit capacity limits at the existing font-size floor. 59 unit tests and the Chromium studio walkthrough passed; actual HTTP hosting on the user's machine was not inspected.
+
+
+### Artwork availability update
+
+The normal gallery discovers installed artwork automatically; no `?prototypes=1` query parameter is required. See [Artwork credits](docs/ARTWORK-CREDITS.md). The four artwork filenames may now be tracked in Git; attribution is not a license.
+
+
+## Phase 7 — Arctic & Saffron
+
+Approved brand and shared dark/light tokens, dedicated home and timetable setup, concise collection and editor copy, and matching Creative Studio chrome. Wallpaper engine and data unchanged. See DESIGN.md for the current contract and verification limitations. Browser verification is required before release.

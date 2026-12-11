@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {spiderEditions} from '../src/engine/themes/approved/spider-manifests.mjs';
+import {makeLeap} from '../src/engine/themes/approved/leap-of-faith.mjs';
+import {makeWinter} from '../src/engine/themes/approved/winter-watch.mjs';
+import {makeSplitTheme} from '../src/engine/themes/approved/split-panels.mjs';
+import {createScene} from '../src/engine/scene.mjs';
+import {placeScene} from '../src/engine/placement.mjs';
+import {approvedSpecimens,specimens,specimenPresets,setApprovedAvailability} from '../src/studio/catalog.mjs';
+import {listThemes} from '../src/engine/index.mjs';
+const schedule=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url))).exams;
+const hero='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/WZkAAAAASUVORK5CYII=';
+const measure=(s,size)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*size,1);
+const makers=[makeLeap,makeWinter,makeSplitTheme,makeSplitTheme,makeLeap];
+for(const [i,e] of spiderEditions.entries())test(e.id+' all presets, name modes and compositions preserve schedule and artwork',()=>{const theme=makers[i](e),s=approvedSpecimens.find(s=>s.id===e.id);assert.ok(s);for(const preset of specimenPresets(s))for(const composition of ['full','schedule-only'])for(const nameStyle of ['full','short']){const [width,height]=preset.split('x').map(Number),input={schedule,dimensions:{width,height},deviceMode:e.deviceMode,label:'Final exams',subtitle:'BCS 3J',preferences:{composition,nameStyle,layoutStyle:e.layout}};const scene=createScene(input,theme,measure,{hero});assert.deepEqual(new Set(scene.examIds),new Set(schedule.map(x=>x.id)));assert.equal(scene.layout.mode,e.layout);assert.ok(scene.calendarBounds);assert.equal(scene.layout.header===0,composition==='schedule-only');assert.ok(scene.layout.items.filter(x=>!x.free).every(x=>x.h===scene.layout.rowHeight));for(const item of scene.layout.items)for(const block of item.blocks)assert.equal(block.lines.join(' '),block.label.replace(/\s+/g,' ').trim());if(e.layout==='split-agenda'){assert.ok(scene.layout.items.some(x=>x.column===0));assert.ok(scene.layout.items.some(x=>x.column===1));const days=scene.layout.items.filter(x=>!x.free);assert.deepEqual(days.map(x=>x.day.date),days.map(x=>x.day.date).sort());assert.ok(days.every(x=>x.blocks.reduce((sum,b)=>sum+b.h,0)<=x.h-34+.001));}if(e.id==='pixel-brooklyn'){assert.ok(scene.svg.includes('<path'));assert.ok(!scene.svg.includes('<text '));}const moved=placeScene(scene,{...scene.editBounds,scale:.8});assert.deepEqual(moved.examIds,scene.examIds);assert.equal(moved.svg.split('<image ')[1].split('/>')[0],scene.svg.split('<image ')[1].split('/>')[0]);for(const kind of ['lab','theory']){const only=createScene({...input,schedule:[{...schedule[0],kind}]},theme,measure,{hero});assert.equal(only.examIds.length,1);if(kind==='lab')input._lab=only.svg;else assert.equal(input._lab,only.svg);}}});
+test('batch two exact assets unlock only their corresponding registered editions',()=>{try{setApprovedAvailability(new Set(['pixel-brooklyn.jpg','leap-of-faith.jpg']));assert.ok(spiderEditions.every(e=>listThemes().some(x=>x.id===e.id)));assert.deepEqual(specimens.filter(s=>spiderEditions.some(e=>e.id===s.id)).map(s=>s.id),['leap-of-faith','pixel-brooklyn','leap-of-faith-phone']);}finally{setApprovedAvailability(new Set());}});

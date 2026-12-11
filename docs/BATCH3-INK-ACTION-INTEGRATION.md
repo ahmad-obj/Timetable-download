@@ -1,0 +1,12 @@
+# Batch 3 — Ink & Action, artwork integration
+
+The supplied originals are the only artwork used. `crimson-departure.jpg` is the 2048 × 857 Itachi image; `blade-outline.jpg` is the 2048 × 1151 Zoro image. All three Itachi editions are desktop-only fixed compositions; the optional calendar placement controls are hidden and engine transforms are rejected. Subjects, names, times, composition and supported resolution remain configurable. Zoro retains ordinary placement editing and has separate desktop and phone compositions. The shrine prototype remains asset-gated, with no substitute artwork.
+
+- Crimson Departure: left-side editorial grid, warm serif typography, translucent empty days.
+- Crow Cut: full-width grid with dark ink-shaped exam cells, feather silhouettes, and a normalized contour traced from the actual source JPEG. A second draw of the unchanged original is clipped to both the contour and unoccupied cell interiors. Occupied dates are excluded from the foreground clip, so the silhouette never hides exam text even when the cohort changes. If there is no overlap with empty cells, no foreground cut is visible. No hardcoded examination data.
+- Ritual Grid: elevated, lighter grid with individually cut ink panels and sky/landscape kept visible.
+- Blade Outline: full-size right-hand illustration, sword-edge rules, sampled black extension; portrait composition uses upper-right artwork and clock-safe calendar placement.
+
+Verification: 92/92 Chromium PNG exports using the exact supplied JPEGs, covering all supported presets and both composition/name modes. 22 dense combinations used disclosed shortened labels. Browser tests use data URL ES modules and a local raster fetch shim because normal HTTP navigation is restricted in the execution environment. No physical device or live deployment test is claimed. `tests/ink-batch.test.mjs` tests whole-word fitting, equal rows, every exam ID, lab/theory equality, and locked placement. The raster originals are distributed separately for local use; rights to redistribute the Itachi image are unverified and the Zoro listing specifies private personal use. Do not upload personal-use artwork to a public repository without permission.
+
+Install the authorized files using `python3 scripts/install-approved-batch-one.py /path/to/folder --batch 3 --partial` (name the files `crimson-departure.jpg` and `blade-outline.jpg`), or extract the local asset archive at the repository root. Refresh the gallery after installation.

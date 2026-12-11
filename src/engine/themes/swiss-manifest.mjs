@@ -1,0 +1,1 @@
+export const manifest={id:'swiss',name:'Swiss Modernism',version:2,variants:['default','night'],capabilities:{layouts:['auto','calendar','agenda','split-agenda'],compositions:['full','schedule-only']}};

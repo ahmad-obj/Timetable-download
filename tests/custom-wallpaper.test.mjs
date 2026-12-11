@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+import {studioStyles,renderOverlay,composeWallpaper,validDimensions} from '../src/engine/custom-wallpaper.mjs';import {listThemes} from '../src/engine/index.mjs';import {placeScene} from '../src/engine/placement.mjs';
+const schedule=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url))).exams;
+const measure=(s,size)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*size,1);
+const image={uri:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAO+/WZkAAAAASUVORK5CYII=',width:1920,height:1080};
+test('library covers every registered theme and variant without loading artwork',()=>assert.equal(studioStyles().length,listThemes().reduce((n,t)=>n+t.variants.length,0)));
+for(const s of studioStyles())test('portable '+s.key,async()=>{for(const nameStyle of ['short','full']){const overlay=await renderOverlay({styleKey:s.key,schedule,nameStyle,heading:true},measure);assert.deepEqual(new Set(overlay.examIds),new Set(schedule.map(x=>x.id)));assert.ok(!overlay.svg.includes('<image'));assert.ok(!overlay.svg.includes('data-calendar-layer'));for(const [device,width,height] of [['desktop',1920,1080],['tablet',2048,1536],['phone-lock',1080,2340]]){const scene=composeWallpaper({overlay,image,device,dimensions:{width,height}});assert.equal(scene.svg.match(/<image /g).length,1);assert.equal(scene.width,width);assert.equal(scene.height,height);assert.ok(scene.calendarBounds);assert.ok(placeScene(scene,{x:0,y:0,scale:.7}).svg.includes('transform="translate'));}}});
+test('dimensions guard',()=>assert.equal(validDimensions({width:7680,height:7680}),false));
