@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {cinemaEditions} from '../src/engine/themes/approved/cinema-manifests.mjs';
+import {makeCinema} from '../src/engine/themes/approved/cinema.mjs';
+import {createScene} from '../src/engine/scene.mjs';
+import {placeScene} from '../src/engine/placement.mjs';
+import {approvedSpecimens,specimens,specimenPresets,setApprovedAvailability} from '../src/studio/catalog.mjs';
+import {listThemes} from '../src/engine/index.mjs';
+const schedule=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url))).exams;
+const hero='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/WZkAAAAASUVORK5CYII=';
+const measure=(s,size)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*size,1);
+const inputFor=(e,dimensions,composition='full',nameStyle='full',exams=schedule)=>({schedule:exams,dimensions,deviceMode:e.deviceMode,label:'Final exams',subtitle:'BCS 3J',preferences:{composition,nameStyle,layoutStyle:e.layout??'calendar'}});
+for(const e of cinemaEditions)test(e.id+' preserves exams and uniform rows across presets',()=>{const theme=makeCinema(e),s=approvedSpecimens.find(s=>s.id===e.id);for(const p of specimenPresets(s))for(const composition of ['full','schedule-only'])for(const nameStyle of ['full','short']){const [width,height]=p.split('x').map(Number);const input=inputFor(e,{width,height},composition,nameStyle);const scene=createScene(input,theme,measure,{hero});assert.deepEqual(new Set(scene.examIds),new Set(schedule.map(x=>x.id)));assert.ok(scene.layout.items.filter(x=>!x.free).every(x=>x.h===scene.layout.rowHeight));assert.equal(scene.layout.header===0,composition==='schedule-only');assert.ok(scene.calendarBounds);for(const item of scene.layout.items)for(const b of item.blocks)assert.equal(b.lines.join(' '),b.label.replace(/\s+/g,' ').trim());const moved=placeScene(scene,{...scene.editBounds,scale:.8});assert.deepEqual(moved.examIds,scene.examIds);assert.equal(moved.svg.split('<image ')[1].split('/>')[0],scene.svg.split('<image ')[1].split('/>')[0]);assert.equal(createScene({...input,schedule:[{...schedule[0],kind:'lab'}]},theme,measure,{hero}).svg,createScene({...input,schedule:[{...schedule[0],kind:'theory'}]},theme,measure,{hero}).svg);}});
+test('Cinema gallery only displays installed artworks',()=>{try{setApprovedAvailability(new Set(['arrakis.jpg','event-horizon.jpg','orange-dystopia.jpg','neon-metropolis.jpg']));assert.ok(cinemaEditions.every(e=>listThemes().some(t=>t.id===e.id)));assert.ok(!specimens.some(s=>s.id==='imperial-vector'));assert.equal(specimens.filter(s=>cinemaEditions.some(e=>e.id===s.id)).length,5);}finally{setApprovedAvailability(new Set());}});
