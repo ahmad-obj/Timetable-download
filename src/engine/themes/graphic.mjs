@@ -1,6 +1,8 @@
+import {makePrintEdition} from './print-editions.mjs';
 import {dateLabel,wrap} from '../layout.mjs';
 const palettes={cobalt:{bg:'#243ACB',ink:'#FFFFFF',muted:'#CCD5FF',rule:'#1C2D9F',fill:'#FFFFFF',on:'#15255F',quiet:'#344785'},redline:{bg:'#F4ECDD',ink:'#161513',muted:'#5A5045',rule:'#BFB4A1',fill:'#161513',on:'#FFFFFF',quiet:'#E0D4C1'},solar:{bg:'#101D25',ink:'#F4DFB1',muted:'#ADBEBD',rule:'#34444A',fill:'#E5BA70',on:'#182529',quiet:'#394447'}};
 export function makeGraphicTheme(manifest){
+ if(['brutalism','modernist'].includes(manifest.base))return makePrintEdition(manifest);
  const type=manifest.base,p=palettes[type],phone=manifest.deviceMode==='phone-lock';
  function geometry(r){const a=r.area;if(type==='solar'&&!phone){const reserve=Math.min(r.W*.26,420);return {...a,w:a.w-reserve};}return a;}
  return {...manifest,

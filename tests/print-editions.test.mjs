@@ -1,0 +1,9 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {render,listThemes} from '../src/engine/index.mjs';
+import {specimensFor,specimenPresets} from '../src/studio/catalog.mjs';
+import {placeScene} from '../src/engine/placement.mjs';
+const schedule=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url))).exams;
+const measure=(s,size)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*size,1);
+for(const id of ['editorial-brutalism','swiss-modernist'])test(id+' native vector calendar, all desktop presets',async()=>{const specimen=specimensFor('desktop').find(s=>s.id===id);assert.ok(specimen);assert.ok(listThemes().some(t=>t.id===id));assert.ok(!specimensFor('phone-lock').some(s=>s.id===id));for(const preset of specimenPresets(specimen))for(const composition of ['full','schedule-only'])for(const nameStyle of ['full','short']){const [width,height]=preset.split('x').map(Number);const input={themeId:id,schedule,dimensions:{width,height},deviceMode:'desktop',label:'Final exams',subtitle:'BCS–3J / FALL 2026',preferences:{layoutStyle:'calendar',composition,nameStyle}};const s=await render(input,measure);assert.deepEqual(new Set(s.examIds),new Set(schedule.map(e=>e.id)));assert.ok(s.layout.items.every(i=>i.h===s.layout.rowHeight));assert.equal(s.layout.header===0,composition==='schedule-only');assert.ok(s.calendarBounds);assert.ok(!s.svg.includes('<image'));assert.ok(placeScene(s,{...s.editBounds,scale:.8}).svg.includes('transform="translate'));for(const item of s.layout.items)for(const block of item.blocks)assert.equal(block.lines.join(' '),block.label.replace(/\s+/g,' ').trim());const lab=await render({...input,schedule:[{...schedule[0],kind:'lab'}]},measure);const theory=await render({...input,schedule:[{...schedule[0],kind:'theory'}]},measure);assert.equal(lab.svg,theory.svg);}});
