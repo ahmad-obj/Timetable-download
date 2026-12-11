@@ -1,6 +1,6 @@
 # Timetable Download
 
-Working project name: **Finals.** (not a finalized brand)
+Project name: **Ab Toh Parh Le**
 
 An independent, fast, free-to-use exam wallpaper generator for FAST-NUCES students. Select an official schedule, verify subjects, choose a design and export a device-specific wallpaper. The core deliverable is a useful calendar that looks like professionally art-directed work.
 
@@ -39,12 +39,12 @@ The supplied Islamabad Fall 2026 schedule is now built in (349 occurrences, revi
 
 ## Run the current working website locally
 
-The working application is on `phase5-theme-ecosystem`; the `main` branch still contains the initial project documentation. From an existing clone:
+The working application is on `phase7-brand-redesign`; the `main` branch still contains the initial project documentation. From an existing clone:
 
 ```sh
 git fetch origin
-git switch phase5-theme-ecosystem
-git pull --ff-only origin phase5-theme-ecosystem
+git switch phase7-brand-redesign
+git pull --ff-only origin phase7-brand-redesign
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
@@ -56,3 +56,8 @@ Subject fitting now retries at smaller sizes for indivisible words, with wrappin
 ### Artwork availability update
 
 The normal gallery discovers installed artwork automatically; no `?prototypes=1` query parameter is required. See [Artwork credits](docs/ARTWORK-CREDITS.md). The four artwork filenames may now be tracked in Git; attribution is not a license.
+
+
+## Phase 7 — Arctic & Saffron
+
+Approved brand and shared dark/light tokens, dedicated home and timetable setup, concise collection and editor copy, and matching Creative Studio chrome. Wallpaper engine and data unchanged. See DESIGN.md for the current contract and verification limitations. Browser verification is required before release.
