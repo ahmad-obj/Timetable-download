@@ -1,4 +1,5 @@
 import {editions} from '../engine/themes/gotham-manifests.mjs';
+import {inkEditions} from '../engine/themes/approved/ink-manifests.mjs';
 import {spiderEditions} from '../engine/themes/approved/spider-manifests.mjs';
 import {approvedEditions} from '../engine/themes/approved-manifests.mjs';
 import {graphicEditions} from '../engine/themes/graphic-editions.mjs';
@@ -22,7 +23,7 @@ const references=families.flatMap(f=>reference.map(s=>{
 export const crimsonPrototype={id:'crimson-knight-desktop',themeId:'crimson-knight',variantId:'default',name:'Crimson Knight',description:'Desktop · private artwork prototype',collectionIds:['special'],deviceMode:'desktop',layoutStyle:'calendar',ratioRange:[1.6,2.5],presets:['1920x1200','1920x1080','2560x1440','3440x1440','3840x2160']};
 export const gothamPrototypes=editions.map(e=>({id:e.id+'-edition',themeId:e.id,variantId:'default',name:e.name,description:e.description,collectionIds:['special'],deviceMode:e.deviceMode,layoutStyle:'calendar',prototype:true,ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[0.4,0.57]}));
 export const graphicSpecimens=graphicEditions.map(e=>({id:e.id,themeId:e.id,variantId:'default',name:e.name,description:e.description,collectionIds:[e.collection],deviceMode:e.deviceMode,layoutStyle:'calendar',ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[.4,.57]}));
-const allApproved=[...approvedEditions,...spiderEditions];
+const allApproved=[...approvedEditions,...spiderEditions,...inkEditions];
 export const approvedSpecimens=allApproved.map(e=>({id:e.id,themeId:e.id,variantId:'default',name:e.name,description:e.description,collectionIds:['special'],deviceMode:e.deviceMode,layoutStyle:e.layout??'calendar',ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[.4,.57]}));
 export const specimens=[...references,...graphicSpecimens];
 let availableApproved=new Set(),availableGotham=new Set();

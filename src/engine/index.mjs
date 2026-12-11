@@ -4,6 +4,7 @@ import {assertThemeCapabilities,themePreferences} from './capabilities.mjs';
 import {manifest as swiss} from './themes/swiss-manifest.mjs';
 import {manifest as crimson} from './themes/crimson-manifest.mjs';
 import {editions} from './themes/gotham-manifests.mjs';
+import {inkEditions} from './themes/approved/ink-manifests.mjs';
 import {spiderEditions} from './themes/approved/spider-manifests.mjs';
 import {approvedEditions} from './themes/approved-manifests.mjs';
 import {graphicEditions} from './themes/graphic-editions.mjs';
@@ -11,6 +12,9 @@ const registry=new Map([[swiss.id,{manifest:swiss,load:()=>import('./themes/swis
 for(const edition of editions) registry.set(edition.id,{manifest:edition,load:async()=>({theme:(await import('./themes/gotham.mjs')).makeGothamTheme(edition)})});
 for(const edition of graphicEditions)registry.set(edition.id,{manifest:edition,load:async()=>({theme:(await import('./themes/graphic.mjs')).makeGraphicTheme(edition)})});
 const approvedLoaders={
+ 'malevolent-shrine':()=>import('./themes/approved/malevolent-shrine.mjs').then(m=>m.makeShrine),
+ 'crimson-departure':()=>import('./themes/approved/crimson-departure.mjs').then(m=>m.makeDeparture),
+ 'blade-outline':()=>import('./themes/approved/blade-outline.mjs').then(m=>m.makeBlade),
  'heavy-rain-original':()=>import('./themes/approved/heavy-rain.mjs').then(m=>m.makeHeavyRain),
  'heavy-rain-signature':()=>import('./themes/approved/heavy-rain.mjs').then(m=>m.makeHeavyRain),
  'red-ink':()=>import('./themes/approved/red-ink.mjs').then(m=>m.makeRedInk),
@@ -21,7 +25,7 @@ const approvedLoaders={
  'pixel-brooklyn':()=>import('./themes/approved/split-panels.mjs').then(m=>m.makeSplitTheme),
  'sentinel':()=>import('./themes/approved/sentinel.mjs').then(m=>m.makeSentinel),
 };
-for(const edition of [...approvedEditions,...spiderEditions]) registry.set(edition.id,{manifest:edition,load:async()=>({theme:(await approvedLoaders[edition.base??edition.id]())(edition)})});
+for(const edition of [...approvedEditions,...spiderEditions,...inkEditions]) registry.set(edition.id,{manifest:edition,load:async()=>({theme:(await approvedLoaders[edition.base??edition.id]())(edition)})});
 export function registerTheme(manifest,load){if(!manifest?.id||registry.has(manifest.id)||typeof load!=='function')throw new Error('Invalid or duplicate theme');assertThemeCapabilities(manifest);registry.set(manifest.id,{manifest,load});}
 export const listThemes=()=>[...registry.values()].map(x=>x.manifest);
 export async function render(input,measure){const entry=registry.get(input.themeId??'swiss');if(!entry)throw new Error('Unknown theme');const {theme}=await entry.load();if(theme?.id!==entry.manifest.id||typeof theme.compose!=='function')throw new Error('Theme contract mismatch');const assets=theme.loadAssets?await theme.loadAssets():{};return createScene({...input,preferences:themePreferences(entry.manifest,input.preferences)},theme,measure,assets);}

@@ -8,14 +8,14 @@ from pathlib import Path
 import argparse, shutil, tempfile
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('directory',type=Path,help='Folder containing authorized named originals with .jpg/.jpeg/.png/.webp extensions')
-p.add_argument('--batch',choices=['1','2'],default='1',help='Batch 1 or 2')
+p.add_argument('--batch',choices=['1','2','3'],default='1',help='Approved artwork batch')
 p.add_argument('--partial',action='store_true',help='Install only present originals; leave missing artwork disabled')
 a=p.parse_args()
 try:
  from PIL import Image, ImageOps
 except ImportError:
  p.error('Install Pillow first: python3 -m pip install Pillow')
-keys=['heavy-rain','red-ink','sketchbook','sentinel'] if a.batch=='1' else ['leap-of-faith','winter-watch','scarlet-shadow','pixel-brooklyn']
+keys={'1':['heavy-rain','red-ink','sketchbook','sentinel'],'2':['leap-of-faith','winter-watch','scarlet-shadow','pixel-brooklyn'],'3':['malevolent-shrine','crimson-departure','blade-outline']}[a.batch]
 files={}
 for key in keys:
  matches=[f for f in a.directory.glob(key+'.*') if f.suffix.lower() in ('.jpg','.jpeg','.png','.webp') and f.is_file()]
