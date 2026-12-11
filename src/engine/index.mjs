@@ -39,6 +39,7 @@ const approvedLoaders={
 };
 for(const edition of [...approvedEditions,...spiderEditions,...inkEditions,...mangaEditions,...cinemaEditions]) registry.set(edition.id,{manifest:edition,load:async()=>({theme:(await approvedLoaders[edition.base??edition.id]())(edition)})});
 export function registerTheme(manifest,load){if(!manifest?.id||registry.has(manifest.id)||typeof load!=='function')throw new Error('Invalid or duplicate theme');assertThemeCapabilities(manifest);registry.set(manifest.id,{manifest,load});}
+export async function loadTheme(themeId){const entry=registry.get(themeId);if(!entry)throw Error("Unknown theme");const {theme}=await entry.load();if(theme?.id!==entry.manifest.id||typeof theme.compose!=="function")throw Error("Theme contract mismatch");return theme;}
 export const listThemes=()=>[...registry.values()].map(x=>x.manifest);
 export async function render(input,measure){const entry=registry.get(input.themeId??'swiss');if(!entry)throw new Error('Unknown theme');const {theme}=await entry.load();if(theme?.id!==entry.manifest.id||typeof theme.compose!=='function')throw new Error('Theme contract mismatch');const assets=theme.loadAssets?await theme.loadAssets():{};return createScene({...input,preferences:themePreferences(entry.manifest,input.preferences)},theme,measure,assets);}
 export function browserMeasure(){const ctx=document.createElement('canvas').getContext('2d');if(!ctx)throw new Error('Canvas unavailable');return (text,size,weight,font=FONT)=>{ctx.font=weight+' '+size+'px '+font;return ctx.measureText(text).width+1;};}
