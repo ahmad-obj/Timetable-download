@@ -42,6 +42,7 @@ export function makeArtTheme(manifest,direction){
     direction.heading?.(k,r,a,l);
    }
    k.calendar(()=>{
+    direction.calendarFrame?.(k,r,l);
     if(l.mode==='empty'){fitLabel(k,measure,'Select your examinations',b.x,b.y+40,28,p.ink,700,b.w);return;}
     const cw=l.items[0].w,pad=l.cellInset,gap=l.columnGap;
     ['MON','TUE','WED','THU','FRI','SAT','SUN'].forEach((d,j)=>fitLabel(k,measure,d,b.x+j*(cw+gap)+pad,l.headerY+23,16,p.muted,700,cw-2*pad));
