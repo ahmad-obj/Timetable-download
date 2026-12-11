@@ -20,7 +20,7 @@ for(const edition of graphicEditions){
   ?(await import('./themes/print-editions.mjs')).makePrintEdition(edition)
   :(await import('./themes/graphic.mjs')).makeGraphicTheme(edition)})});
 }
-for(const edition of essentialEditions) registry.set(edition.id,{manifest:edition,load:async()=>({theme:(await import('./themes/essentials.mjs')).makeEssentialTheme(edition)})});
+for(const edition of essentialEditions) registry.set(edition.id,{manifest:edition,load:async()=>({theme:(await import('./themes/essentials.mjs?v=redesign-2')).makeEssentialTheme(edition)})});
 const approvedLoaders={
  ...Object.fromEntries(['arrakis','imperial-vector','event-horizon','orange-dystopia','neon-metropolis'].map(id=>[id,()=>import('./themes/approved/cinema.mjs').then(m=>m.makeCinema)])),
  ...Object.fromEntries(['solitude','joy-boy','dawn-of-freedom','city-of-tears','silksong'].map(id=>[id,()=>import('./themes/approved/manga.mjs').then(m=>m.makeManga)])),

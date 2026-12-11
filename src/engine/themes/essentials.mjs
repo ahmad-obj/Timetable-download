@@ -98,12 +98,14 @@ function matchaArt(k,r,p,l){
 function espressoArt(k,r,p,l){
  const {W,H}=r;k.rect(0,0,W,H,p.bg);
  if(l.poster){
-  const s=l.poster,x=s.x,y=s.y+s.h*.39,w=s.w,h=s.h*.53;
-  // An abstract arch cut from warm paper: one intentional editorial image.
-  k.path('M '+x+' '+(y+h)+' V '+(y+w*.37)+' Q '+x+' '+y+' '+(x+w/2)+' '+y+' Q '+(x+w)+' '+y+' '+(x+w)+' '+(y+w*.37)+' V '+(y+h)+' Z','#B58B62');
-  const i=w*.085;
-  k.path('M '+(x+i)+' '+(y+h)+' V '+(y+w*.37)+' Q '+(x+i)+' '+(y+i)+' '+(x+w/2)+' '+(y+i)+' Q '+(x+w-i)+' '+(y+i)+' '+(x+w-i)+' '+(y+w*.37)+' V '+(y+h)+' Z','#493027');
-  k.rect(x+w*.45,y+h*.60,w*.1,h*.4,'#D9B98D');
+  const s=l.poster,x=s.x,y=s.y+s.h*.40,w=s.w,h=s.h*.52;
+  // Interleaved warm ink fields, like an abstract two-colour print.
+  // The boundaries are one coherent curved composition, not an icon.
+  k.rect(x,y,w,h,'#493027');
+  k.path('M '+x+' '+(y+h)+' V '+(y+h*.47)+' C '+(x+w*.34)+' '+(y+h*.48)+' '+(x+w*.48)+' '+(y+h*.04)+' '+(x+w)+' '+(y+h*.09)+' V '+(y+h)+' Z','#A97954');
+  k.path('M '+x+' '+(y+h)+' V '+(y+h*.77)+' C '+(x+w*.54)+' '+(y+h*.79)+' '+(x+w*.48)+' '+(y+h*.33)+' '+(x+w)+' '+(y+h*.34)+' V '+(y+h)+' Z','#DFC29A');
+  k.path('M '+(x+w*.20)+' '+(y+h)+' C '+(x+w*.48)+' '+(y+h*.83)+' '+(x+w*.78)+' '+(y+h*.65)+' '+(x+w)+' '+(y+h*.63)+' V '+(y+h)+' Z','#C59D70');
+  k.rect(x,y+h+10,w,1,p.line);
  }else{
   k.rect(0,0,W,H*.015,'#B58B62');
   k.rect(W*.93,H*.86,W*.07,H*.14,'#B58B62');
@@ -123,8 +125,7 @@ function frostArt(k,r,p,l){
 function posterHeading(k,r,l,m,p,type){
  const s=l.poster,a=r.area,b=l.body;
  if(s){
-  const x=s.x,y=s.y,w=s.w,h=s.h;
-  const lines=r.label==='Final exams'?['Final','exams']:[r.label];
+  const x=s.x,y=s.y,w=s.w-16,h=s.h;
   // Actual label remains present as a single SVG text node for accessibility,
   // selection and the existing composition contract.
   if(type==='monochrome'){
@@ -207,26 +208,25 @@ function agenda(k,r,l,m,p,type){
   }
   let ink=p.ink,time=p.muted,di=p.accent;
   const dateX=x+12,subjectX=x+item.dateW+12,subjectW=w-item.dateW-36;
+  const used=item.blocks.reduce((sum,z)=>sum+z.h,0),by=y+Math.max(4,(h-used)/2),ds=Math.min(28,h*.38),dateY=y+Math.max(ds+5,Math.min(h-8,by-y+ds));
   // Each agenda speaks a different graphic language, not a universal card.
   if(type==='paper-ink'){
    k.rect(x,y,w,1,p.line);k.rect(x,y,3,h,p.accent);
    di=p.accent;
   }else if(type==='monochrome'){
    k.rect(x,y,w,1,p.line);
-   k.rect(x,y,item.dateW,h,p.fill);di=p.on;ink=p.ink;time=p.muted;
+   k.rect(x+3,dateY-ds-3,item.dateW-6,ds+8,p.fill);di=p.on;ink=p.ink;time=p.muted;
   }else if(type==='matcha'){
    k.rect(x,y,w,1,p.line);k.rect(x,y,item.dateW,h,p.fill);
    k.rect(x,y,3,h,p.accent);di=p.ink;
   }else if(type==='espresso'){
-   k.rect(x,y,w,1,p.line);k.rect(x,y,item.dateW,h,p.fill);di=p.on;
-   k.rect(x+item.dateW,y,1,h,p.line);
+   k.rect(x,y,w,1,p.line);di=p.accent;
+   k.rect(x+item.dateW,y+8,1,h-16,p.line);
   }else{
    k.rect(x,y,w,h,p.fill,.96);k.rect(x,y,w,1,'#FFFFFF');
    k.rect(x,y,3,h,p.accent);k.rect(x+item.dateW,y+8,1,h-16,p.line);
   }
-  const ds=Math.min(28,h*.38);
-  text(k,m,item.label,dateX,y+Math.max(ds+5,28),ds,di,item.dateW-16,700);
-  const used=item.blocks.reduce((sum,z)=>sum+z.h,0),by=y+Math.max(4,(h-used)/2);
+  text(k,m,item.label,dateX,dateY,ds,di,item.dateW-16,700);
   blocks(k,item,subjectX,by,subjectW,ink,time,p.line);
  }
 }
