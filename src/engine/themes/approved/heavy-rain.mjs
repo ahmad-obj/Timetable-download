@@ -1,3 +1,4 @@
+import {studioOption} from '../../studio-appearance.mjs';
 import {makeArtTheme,splitStage} from './shared.mjs';
 // Original: substantial but quiet matte panels, all exams treated equally.
 const original={
@@ -5,7 +6,7 @@ const original={
  geometry:r=>splitStage(r,{fraction:.36,align:'center'}),
  titleSize:68,
  frame(k,r,a){k.rect(a.x+a.w+4,0,2,r.H,'#415A68');},
- slot(k,{x,y,w,h},active){if(active){k.rect(x,y,w,h,'#1B3544');k.rect(x,y,w,2,'#8DAEBE');}else k.rect(x,y,w,1,'#38505D');},
+ slot(k,{x,y,w,h},active,p,l,r){if(active){k.rect(x,y,w,h,'#1B3544');k.rect(x,y,w,studioOption(r,'sunRule',2,0,6),'#8DAEBE');}else k.rect(x,y,w,1,'#38505D');},
  footer(k,r,a){k.rect(a.x,a.y+a.h-30,a.w,1,'#38505D');}
 };
 // Signature: rain-inspired slanted hairlines and no filled day boxes.

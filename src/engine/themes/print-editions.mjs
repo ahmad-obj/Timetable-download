@@ -1,3 +1,4 @@
+import {studioOption} from '../studio-appearance.mjs';
 import {dateLabel} from '../layout.mjs';
 const DAY=['MON','TUE','WED','THU','FRI','SAT','SUN'];
 const palettes={brutalism:{bg:'#F4F0E7',ink:'#1B1C19',active:'#F2553C',on:'#1B1C19',rule:'#242522',muted:'#74766E',faint:'#A4A69E'},modernist:{bg:'#F5F3EB',ink:'#202420',active:'#2447C6',on:'#FFFFFF',rule:'#D0D1C7',muted:'#71776D',faint:'#A4AA9F'}};
@@ -23,7 +24,7 @@ export function makePrintEdition(manifest){
    }
   }
   k.calendar(()=>{if(!l.items.length){text(k,m,'Select your examinations',b.x,b.y+40,28,p.ink,700,b.w);return;}
-   const pad=l.cellInset,gap=l.columnGap,cw=l.items[0].w,rule=brutal?1.4:1;
+   const pad=l.cellInset,gap=l.columnGap,cw=l.items[0].w,rule=studioOption(r,'printRule',brutal?1.4:1,.4,3);
    DAY.forEach((d,i)=>text(k,m,d,b.x+i*(cw+gap)+pad,l.headerY+23,18,p.ink,700,cw-2*pad));
    for(const item of l.items){const {x,y,w,h,day}=item;const col=(day.date?new Date(day.date+'T00:00:00Z').getUTCDay()+6:0)%7;const row=Math.round((y-b.y-38)/(h+gap));const active=day.exams.length>0;
     // Extend cell paint to the midpoint of the engine's gutters, yielding a continuous print grid.

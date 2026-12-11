@@ -1,3 +1,4 @@
+import {studioOption} from '../studio-appearance.mjs';
 import {dateLabel,wrap} from '../layout.mjs';
 import {manifest} from './swiss-manifest.mjs';
 const palettes={default:{bg:'#F4F1E7',ink:'#20252B',muted:'#686A67',faint:'#898B85',rule:'#D5D3CA',accent:'#2548C5',lab:'#D6E2F7',paper:'#FFFFFF',onAccent:'#FFFFFF'},night:{bg:'#171F30',ink:'#F1EFE7',muted:'#AAB8CE',faint:'#8191AD',rule:'#3B4B64',accent:'#ABC7FF',lab:'#304D73',paper:'#17243A',onAccent:'#171F30'}};
@@ -25,14 +26,14 @@ export const theme={...manifest,compose(r,l,k,measure){
   k.calendar(()=>{if(l.mode==='calendar'){
     const cw=l.items[0].w,pad=l.cellInset,gap=l.columnGap;['MON','TUE','WED','THU','FRI','SAT','SUN'].forEach((d,i)=>k.text(d,x+i*(cw+gap)+pad,l.headerY+23,18,p.muted,700,cw-pad*2));
     for(const item of l.items){if(item.hiddenDay)continue;const {day,x:dx,y:dy,w:dw,h:dh}=item;const solid=day.exams.length>0;
-      if(day.exams.length)k.rect(dx,dy,dw,dh,p.accent);else k.rect(dx,dy,dw,1,p.rule);
+      if(day.exams.length)k.rect(dx,dy,dw,dh,p.accent);else k.rect(dx,dy,dw,studioOption(r,'emptyRule',1,0,5),p.rule);
       const date=dateLabel(day.date);let ds=23;while(ds>14&&measure(date,ds,700)>dw-pad*2)ds--;
       k.text(date,dx+pad,dy+30,ds,solid?p.onAccent:day.outsideExamRange?p.faint:p.ink,700,dw-pad*2);
       blocks(item,dx+pad,dy+39,dw-pad*2,solid);
     }
   }else if(l.mode==='agenda'||l.mode==='split-agenda'){
     for(const item of l.items){const {x:dx,y:dy,w:dw,h:dh}=item;
-      if(item.free){k.text(item.label,dx+2,dy+21,17,p.muted,400,dw-4);k.rect(dx,dy+dh-1,dw,1,p.rule);continue;}
+      if(item.free){k.text(item.label,dx+2,dy+21,17,p.muted,400,dw-4);k.rect(dx,dy+dh-1,dw,studioOption(r,'emptyRule',1,0,5),p.rule);continue;}
       const solid=true;k.rect(dx,dy,dw,dh,p.accent);
       k.text(item.label,dx+12,dy+30,22,solid?p.onAccent:p.ink,700,item.dateW-16);
       blocks(item,dx+item.dateW+12,dy+4,dw-item.dateW-36,solid);

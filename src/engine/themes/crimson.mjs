@@ -1,3 +1,4 @@
+import {studioOption} from '../studio-appearance.mjs';
 import {manifest} from './crimson-manifest.mjs';
 import {loadRaster} from '../artwork.mjs';
 import {dateLabel,wrap} from '../layout.mjs';
@@ -23,7 +24,7 @@ export const theme={...manifest,
    const cw=l.items[0].w,p=l.cellInset,g=l.columnGap;
    ['MON','TUE','WED','THU','FRI','SAT','SUN'].forEach((d,i)=>k.text(d,b.x+i*(cw+g)+p,l.headerY+23,16,quiet,700,cw-2*p));
    for(const item of l.items){if(item.hiddenDay)continue;const {day,x,y,w,h}=item,active=day.exams.length>0;
-    k.rect(x,y,w,active?2:1,active?red:rule);
+    k.rect(x,y,w,active?studioOption(r,'sunRule',2,0,7):1,active?red:rule);
     let date=dateLabel(day.date);let size=23;while(size>16&&measure(date,size,700)>w-2*p)size--;
     k.text(date,x+p,y+29,size,active?red:quiet,700,w-2*p);
     let by=y+39;

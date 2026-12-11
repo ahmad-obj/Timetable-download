@@ -1,3 +1,4 @@
+import {studioOption} from '../studio-appearance.mjs';
 import {loadRaster} from '../artwork.mjs';
 import {dateLabel,wrap} from '../layout.mjs';
 // The original art remains a separate raster. All calendar marks are live SVG.
@@ -38,7 +39,7 @@ export function makeGothamTheme(manifest){
     for(const item of l.items){if(item.hiddenDay||item.day.outsideExamRange)continue;const {day,x,y,w,h}=item,active=day.exams.length>0;
      const filled=active&&(kind==='knight-signal'||kind==='gotham-eclipse');
      const fill=p.active,ink=filled?p.on:p.ink,quiet=filled?ink:p.muted;
-     if(filled)k.rect(x,y,w,h,fill);else if(active&&kind==='silent-descent'){k.rect(x,y,w,3,p.ink);k.rect(x+i,y+h-i,w-2*i,1,p.rule);}else if(active&&kind==='crimson-ledge'){k.rect(x,y,w,3,p.ink);k.rect(x,y,2,h,p.ink);}else k.rect(x,y,w,1,p.rule);
+     if(filled){k.rect(x,y,w,h,fill);const edge=studioOption(r,'signalBorder',0,0,5);if(edge){k.rect(x,y,w,edge,p.on);k.rect(x,y+h-edge,w,edge,p.on);}}else if(active&&kind==='silent-descent'){k.rect(x,y,w,studioOption(r,'gothamRule',3,1,8),p.ink);k.rect(x+i,y+h-i,w-2*i,1,p.rule);}else if(active&&kind==='crimson-ledge'){k.rect(x,y,w,studioOption(r,'gothamRule',3,1,8),p.ink);k.rect(x,y,2,h,p.ink);}else k.rect(x,y,w,1,p.rule);
      const date=dateLabel(day.date);let ds=23;while(ds>16&&measure(date,ds,700)>w-2*i)ds--;
      k.text(date,x+i,y+29,ds,active?ink:p.muted,700,w-2*i);
      const sum=item.blocks.reduce((v,z)=>v+z.h,0);let by=y+h-i-sum;

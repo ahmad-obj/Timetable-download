@@ -1,3 +1,4 @@
+import {studioOption} from '../studio-appearance.mjs';
 import {makePrintEdition} from './print-editions.mjs';
 import {dateLabel,wrap} from '../layout.mjs';
 const palettes={cobalt:{bg:'#243ACB',ink:'#FFFFFF',muted:'#CCD5FF',rule:'#1C2D9F',fill:'#FFFFFF',on:'#15255F',quiet:'#344785'},redline:{bg:'#F4ECDD',ink:'#161513',muted:'#5A5045',rule:'#BFB4A1',fill:'#161513',on:'#FFFFFF',quiet:'#E0D4C1'},solar:{bg:'#101D25',ink:'#F4DFB1',muted:'#ADBEBD',rule:'#34444A',fill:'#E5BA70',on:'#182529',quiet:'#394447'}};
@@ -25,9 +26,9 @@ export function makeGraphicTheme(manifest){
    const cw=l.items[0].w,pad=l.cellInset,gap=l.columnGap;
    ['MON','TUE','WED','THU','FRI','SAT','SUN'].forEach((d,i)=>k.text(d,b.x+i*(cw+gap)+pad,l.headerY+23,16,p.muted,700,cw-2*pad));
    for(const item of l.items){if(item.hiddenDay||item.day.outsideExamRange)continue;const {day,x,y,w,h}=item,active=day.exams.length>0,ink=active?p.on:p.muted;
-    if(type==='cobalt')k.rect(x,y,w,h,active?p.fill:p.rule);
-    if(type==='redline'){if(active){k.rect(x,y,w,h,p.fill);k.rect(x,y,w,4,'#B52722');}else k.rect(x,y,w,1,p.rule);}
-    if(type==='solar'){if(active)k.rect(x,y,w,h,p.fill);else {k.rect(x,y,w,1,p.rule);k.rect(x,y,1,h,p.rule);}}
+    if(type==='cobalt')k.rect(x,y,w,h,active?p.fill:p.rule,active?1:studioOption(r,'quietFill',1,0,1));
+    if(type==='redline'){if(active){k.rect(x,y,w,h,p.fill);k.rect(x,y,w,studioOption(r,'sunRule',4,0,8),'#B52722');}else k.rect(x,y,w,1,p.rule);}
+    if(type==='solar'){if(active)k.rect(x,y,w,h,p.fill);else {const rule=studioOption(r,'sunRule',1,0,5);k.rect(x,y,w,rule,p.rule);k.rect(x,y,rule,h,p.rule);}}
     const date=dateLabel(day.date);let ds=24;while(ds>14&&measure(date,ds,700)>w-2*pad)ds--;k.text(date,x+pad,y+29,ds,ink,700,w-2*pad);
     let by=y+h-pad-item.blocks.reduce((n,z)=>n+z.h,0);
     for(const [idx,block] of item.blocks.entries()){
