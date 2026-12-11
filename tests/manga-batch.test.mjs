@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {mangaEditions} from '../src/engine/themes/approved/manga-manifests.mjs';
+import {makeManga} from '../src/engine/themes/approved/manga.mjs';
+import {createScene} from '../src/engine/scene.mjs';
+import {placeScene} from '../src/engine/placement.mjs';
+import {approvedSpecimens,specimens,specimenPresets,setApprovedAvailability} from '../src/studio/catalog.mjs';
+import {listThemes} from '../src/engine/index.mjs';
+const schedule=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url))).exams;
+const hero='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/WZkAAAAASUVORK5CYII=';
+const measure=(s,size)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*size,1);
+for(const e of mangaEditions)test(e.id+' preserves exams and uniform rows across presets',()=>{const theme=makeManga(e),s=approvedSpecimens.find(s=>s.id===e.id);for(const p of specimenPresets(s))for(const composition of ['full','schedule-only'])for(const nameStyle of ['full','short']){const [width,height]=p.split('x').map(Number);const input={schedule,dimensions:{width,height},deviceMode:e.deviceMode,label:'Final exams',subtitle:'BCS 3J',preferences:{composition,nameStyle,layoutStyle:'calendar'}};const scene=createScene(input,theme,measure,{hero});assert.deepEqual(new Set(scene.examIds),new Set(schedule.map(x=>x.id)));assert.ok(scene.layout.items.every(x=>x.h===scene.layout.rowHeight));assert.equal(scene.layout.header===0,composition==='schedule-only');assert.ok(scene.calendarBounds);for(const item of scene.layout.items)for(const b of item.blocks)assert.equal(b.lines.join(' '),b.label.replace(/\s+/g,' ').trim());const moved=placeScene(scene,{...scene.editBounds,scale:.8});assert.deepEqual(moved.examIds,scene.examIds);assert.equal(createScene({...input,schedule:[{...schedule[0],kind:'lab'}]},theme,measure,{hero}).svg,createScene({...input,schedule:[{...schedule[0],kind:'theory'}]},theme,measure,{hero}).svg);}});
+test('Solitude uses translucent glass over raster',()=>{const e=mangaEditions[0];const scene=createScene({schedule,dimensions:{width:1920,height:1200},preferences:{layoutStyle:'calendar'}},makeManga(e),measure,{hero});assert.ok(scene.svg.includes('opacity="0.76"'));assert.ok(scene.svg.indexOf('<image')<scene.svg.indexOf('opacity="0.76"'));});
+test('Manga availability gates exact artwork',()=>{try{setApprovedAvailability(new Set(['silksong.jpg']));assert.ok(mangaEditions.every(e=>listThemes().some(t=>t.id===e.id)));assert.deepEqual(specimens.filter(s=>mangaEditions.some(e=>e.id===s.id)).map(s=>s.id),['silksong','silksong-phone']);}finally{setApprovedAvailability(new Set());}});
