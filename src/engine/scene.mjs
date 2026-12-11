@@ -4,16 +4,23 @@ const esc=v=>String(v).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,'\uFF
 const num=n=>{if(!Number.isFinite(n))throw new Error('Invalid coordinate');return Number(n.toFixed(3));};
 const paint=s=>{if(!/^#[0-9a-f]{6}$/i.test(s))throw new Error('Invalid paint');return s;};
 export function createScene(input,theme,measure,assets={}){
+  const font=theme.fontFamily??FONT,originalMeasure=measure;
+  if(![FONT,'Georgia, Times New Roman, serif'].includes(font))throw Error('Unsupported theme font');
+  measure=(value,size,weight)=>originalMeasure(value,size,weight,font);
   const r=resolve(input),layout=theme.plan?theme.plan(r,measure,plan):plan(r,measure),nodes=[],seen=new Set();
   assertUniformRows(layout);
   if(r.exams.length&&r.preferences.layoutStyle!=='auto'&&layout.mode!==r.preferences.layoutStyle)throw new Error('Theme must honor its declared layout');
   if(r.preferences.composition==='schedule-only'&&layout.header!==0)throw new Error('Schedule-only layout must release the heading space');
-  let grouped=false;
+  let grouped=false,clipId=0;
+  const validPath=d=>{if(!/^[MmLlHhVvCcSsQqTtAaZz0-9.,\s+\-]+$/.test(d))throw new Error('Invalid path');return esc(d);};
+  const alpha=o=>{if(!Number.isFinite(o)||o<0||o>1)throw new Error('Invalid opacity');return num(o);};
   const kit={
     calendar(draw){if(grouped)throw Error("Only one editable timetable group is allowed");grouped=true;nodes.push('<g data-calendar-layer="true">');draw();nodes.push('</g>');},
-    rect(x,y,w,h,fill){if(w<0||h<0)throw new Error('Negative dimensions');nodes.push(`<rect x="${num(x)}" y="${num(y)}" width="${num(w)}" height="${num(h)}" fill="${paint(fill)}"/>`);},
+    rect(x,y,w,h,fill,opacity=1){if(w<0||h<0)throw new Error('Negative dimensions');nodes.push(`<rect x="${num(x)}" y="${num(y)}" width="${num(w)}" height="${num(h)}" fill="${paint(fill)}"${opacity===1?'':` opacity="${alpha(opacity)}"`}/>`);},
     circle(x,y,rad,fill){if(rad<0)throw new Error('Negative radius');nodes.push(`<circle cx="${num(x)}" cy="${num(y)}" r="${num(rad)}" fill="${paint(fill)}"/>`);},
-    path(d,fill){if(!/^[MmLlHhVvCcSsQqTtAaZz0-9.,\s+\-]+$/.test(d))throw new Error('Invalid path');nodes.push(`<path d="${esc(d)}" fill="${paint(fill)}"/>`);},
+    path(d,fill,opacity=1){nodes.push(`<path d="${validPath(d)}" fill="${paint(fill)}"${opacity===1?'':` opacity="${alpha(opacity)}"`}/>`);},
+    gradientRect(x,y,w,h,top,bottom){const id='theme-gradient-'+(++clipId);if(w<=0||h<=0)throw Error('Invalid gradient dimensions');nodes.push(`<defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${paint(top)}"/><stop offset="1" stop-color="${paint(bottom)}"/></linearGradient></defs><rect x="${num(x)}" y="${num(y)}" width="${num(w)}" height="${num(h)}" fill="url(#${id})"/>`);},
+    clip(d,draw){const id='theme-clip-'+(++clipId);nodes.push(`<defs><clipPath id="${id}" clipPathUnits="userSpaceOnUse"><path d="${validPath(d)}"/></clipPath></defs><g clip-path="url(#${id})">`);draw();nodes.push('</g>');},
     image(uri,x,y,w,h,{fit='contain',align='center',opacity=1}={}){
       assertRasterUri(uri);if(![x,y,w,h,opacity].every(Number.isFinite)||w<=0||h<=0||opacity<0||opacity>1||!['cover','contain'].includes(fit)||!['left','center','right'].includes(align))throw new Error('Invalid image placement');
       const anchor={left:'xMinYMid',center:'xMidYMid',right:'xMaxYMid'}[align];
@@ -30,6 +37,6 @@ export function createScene(input,theme,measure,assets={}){
   const adjustedNames=layout.items.flatMap(item=>(item.blocks??[]).filter(b=>b.shortened).map(b=>({id:b.exam.id,code:b.exam.code,title:b.exam.title,label:b.label})));
   const description=[...(theme.pixelType?r.exams.map(e=>e.date+' '+e.start+'–'+e.end+' '+e.title):[]),...adjustedNames.map(e=>e.label+' = '+e.title)];
   const desc=description.length?`<desc>${esc(description.join('; '))}</desc>`:'';
-  const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${r.width}" height="${r.height}" viewBox="0 0 ${num(r.W)} ${num(r.H)}" role="img"><title>${esc(r.label)}</title>${desc}<g font-family="${FONT}">${nodes.join('')}</g></svg>`;
-  return {svg,width:r.width,height:r.height,mode:layout.mode,examIds:[...seen],layout,adjustedNames,calendarBounds:grouped?{...layout.body}:null,editBounds:{...r.area}};
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${r.width}" height="${r.height}" viewBox="0 0 ${num(r.W)} ${num(r.H)}" role="img"><title>${esc(r.label)}</title>${desc}<g font-family="${font}">${nodes.join('')}</g></svg>`;
+  return {svg,width:r.width,height:r.height,mode:layout.mode,examIds:[...seen],layout,adjustedNames,placementLocked:theme.placementLocked===true,calendarBounds:grouped&&!theme.placementLocked?{...layout.body}:null,editBounds:{...r.area}};
 }

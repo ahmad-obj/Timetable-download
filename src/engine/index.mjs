@@ -13,6 +13,8 @@ for(const edition of editions) registry.set(edition.id,{manifest:edition,load:as
 for(const edition of graphicEditions)registry.set(edition.id,{manifest:edition,load:async()=>({theme:(await import('./themes/graphic.mjs')).makeGraphicTheme(edition)})});
 const approvedLoaders={
  'malevolent-shrine':()=>import('./themes/approved/malevolent-shrine.mjs').then(m=>m.makeShrine),
+ 'crow-cut':()=>import('./themes/approved/crimson-departure.mjs').then(m=>m.makeDeparture),
+ 'ritual-grid':()=>import('./themes/approved/crimson-departure.mjs').then(m=>m.makeDeparture),
  'crimson-departure':()=>import('./themes/approved/crimson-departure.mjs').then(m=>m.makeDeparture),
  'blade-outline':()=>import('./themes/approved/blade-outline.mjs').then(m=>m.makeBlade),
  'heavy-rain-original':()=>import('./themes/approved/heavy-rain.mjs').then(m=>m.makeHeavyRain),
@@ -29,7 +31,7 @@ for(const edition of [...approvedEditions,...spiderEditions,...inkEditions]) reg
 export function registerTheme(manifest,load){if(!manifest?.id||registry.has(manifest.id)||typeof load!=='function')throw new Error('Invalid or duplicate theme');assertThemeCapabilities(manifest);registry.set(manifest.id,{manifest,load});}
 export const listThemes=()=>[...registry.values()].map(x=>x.manifest);
 export async function render(input,measure){const entry=registry.get(input.themeId??'swiss');if(!entry)throw new Error('Unknown theme');const {theme}=await entry.load();if(theme?.id!==entry.manifest.id||typeof theme.compose!=='function')throw new Error('Theme contract mismatch');const assets=theme.loadAssets?await theme.loadAssets():{};return createScene({...input,preferences:themePreferences(entry.manifest,input.preferences)},theme,measure,assets);}
-export function browserMeasure(){const ctx=document.createElement('canvas').getContext('2d');if(!ctx)throw new Error('Canvas unavailable');return (text,size,weight)=>{ctx.font=weight+' '+size+'px '+FONT;return ctx.measureText(text).width+1;};}
+export function browserMeasure(){const ctx=document.createElement('canvas').getContext('2d');if(!ctx)throw new Error('Canvas unavailable');return (text,size,weight,font=FONT)=>{ctx.font=weight+' '+size+'px '+font;return ctx.measureText(text).width+1;};}
 export const svgBlob=scene=>new Blob([scene.svg],{type:'image/svg+xml;charset=utf-8'});
 export async function pngBlob(scene){
   const url=URL.createObjectURL(svgBlob(scene));const canvas=document.createElement('canvas');
