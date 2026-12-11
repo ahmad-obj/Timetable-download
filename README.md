@@ -65,3 +65,5 @@ Approved brand and shared dark/light tokens, dedicated home and timetable setup,
 ## Minimal Essentials — Batch 1
 
 Five original vector themes with desktop, phone-lock and tablet editions. See [art direction and verification](docs/BATCH-ESSENTIALS.md).
+
+To review this batch, switch to `phase8-minimal-essentials` after fetching and serve the root as above. The preceding branding branch is preserved.
