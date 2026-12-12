@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {render} from '../src/engine/index.mjs';
+import {renderOverlay} from '../src/engine/custom-wallpaper.mjs';
+import {assertUniformRows,CapacityError} from '../src/engine/layout.mjs';
+import {specimensFor} from '../src/studio/catalog.mjs';
+const schedule=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url),'utf8')).exams;
+const m=(s,z)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*z,1);
+const input={themeId:'interval',deviceMode:'desktop',dimensions:{width:1920,height:1080},schedule,label:'Final exams',subtitle:'BSCS–3J',preferences:{layoutStyle:'agenda',nameStyle:'compact',composition:'full'}};
+test('distinct solid geometric artwork, every exam and schedule-only layout',async()=>{const a=await render(input,m),b=await render({...input,preferences:{...input.preferences,composition:'schedule-only'}},m);assert.deepEqual(new Set(a.examIds),new Set(schedule.map(e=>e.id)));assert.deepEqual(a.examIds,b.examIds);assert.equal((a.svg.match(/<circle /g)||[]).length,3);assert.ok(a.svg.indexOf('<circle')<a.svg.indexOf('data-calendar-layer'));assert.ok(!b.svg.includes('<circle'));assert.ok(b.layout.body.w>a.layout.body.w);assertUniformRows(a.layout);assert.ok(specimensFor('desktop').some(s=>s.id==='interval'));assert.ok(!specimensFor('phone-lock').some(s=>s.id==='interval'));});
+test('all supported desktop sizes, compositions, names and time preferences',async()=>{for(const dimensions of [{width:960,height:600},{width:1920,height:1080},{width:1920,height:1200},{width:2560,height:1440},{width:3840,height:2160}])for(const nameStyle of ['short','compact','full'])for(const composition of ['full','schedule-only'])for(const showTimes of [true,false]){const s=await render({...input,dimensions,preferences:{...input.preferences,nameStyle,composition,showTimes}},m);assert.equal(s.examIds.length,8);assert.equal(s.layout.header===0,composition==='schedule-only');assert.equal(s.svg.includes('1:30–4:30 PM'),showTimes);assertUniformRows(s.layout);}});
+test('Studio native agenda and time role',async()=>{for(const frame of [null,{width:1300,height:740},{width:1100,height:850},{width:850,height:950}]){const s=await renderOverlay({styleKey:'interval:default',schedule,frame,heading:true,nameStyle:'full',appearance:{time:'#12AB34'}},m);assert.equal(s.examIds.length,8);assert.ok(!s.svg.includes('<circle'));assert.ok(s.svg.includes('fill="#12AB34">1:30–4:30 PM'));if(frame){assert.equal(s.w,frame.width);assert.equal(s.h,frame.height);}}});
+test('capacity failure never omits exams',async()=>{await assert.rejects(render({...input,schedule:Array.from({length:200},(_,i)=>({...schedule[0],id:'dense'+i}))},m),CapacityError);});

@@ -46,18 +46,18 @@ export const theme={...manifest,includeBodyHeight:true,plan:nativePlan,
    // Nonconcentric masses, deliberately cropped at the outer page edge.
    // The reserved right-hand zone is never shared with exam information.
    const x=b.x+b.w+l.gap, w=r.W-x, h=r.H;
-   const rad=Math.min(w*.63,h*.43),cx=x+w*.74,cy=h*.17;
+   const rad=Math.min(w*.63,h*.40),cx=x+w*.76,cy=h*.11;
    const d='M '+x+' 0 H '+r.W+' V '+h+' H '+x+' Z';
    k.clip(d,()=>{
     k.circle(cx,cy,rad,P.ink);
-    k.circle(x+w*.29,h*.68,rad*.49,P.ink);
-    k.circle(x+w*.78,h*.88,rad*.19,P.ink);
+    k.circle(x+w*.32,h*.70,rad*.56,P.ink);
+    k.circle(x+w*.80,h*.88,rad*.22,P.ink);
    });
   }
   if(l.header){
-   text(k,m,r.label,b.x,a.y+55,b.w,49,P.ink,700);
-   if(r.subtitle)text(k,m,r.subtitle,b.x,a.y+85,b.w,17,P.muted,700);
-   if(r.exams.length){const first=month(r.exams[0].date),last=month(r.exams.at(-1).date);text(k,m,first===last?first:first+' — '+last,b.x,a.y+109,b.w,15,P.muted,400);}
+   text(k,m,r.label,b.x,a.y+65,b.w,60,P.ink,700);
+   if(r.subtitle)text(k,m,r.subtitle,b.x,a.y+91,b.w,17,P.muted,700);
+   if(r.exams.length){const first=month(r.exams[0].date),last=month(r.exams.at(-1).date);text(k,m,first===last?first:first+' — '+last,b.x,a.y+114,b.w,15,P.muted,400);}
   }
   k.calendar(()=>{
    if(!l.items.length){text(k,m,'Select your examinations',b.x,b.y+38,b.w,26,P.ink,700);return;}
