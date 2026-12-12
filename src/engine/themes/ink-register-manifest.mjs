@@ -1,0 +1,1 @@
+export const manifest={id:'ink-register',name:'Ink Register',deviceMode:'desktop',collection:'editorial',description:'Two-ink newsprint composition',version:1,variants:['default'],capabilities:{layouts:['split-agenda'],compositions:['full','schedule-only']},preparationDays:false,defaultNameStyle:'compact'};
