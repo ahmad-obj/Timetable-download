@@ -1,63 +1,83 @@
-# Timetable Download
+<div align="center">
+  <img src="assets/atpl.svg" alt="Ab Toh Parh Le mark" width="56">
 
-Project name: **Ab Toh Parh Le**
+  <h1>ab toh parh le.</h1>
 
-An independent, fast, free-to-use exam wallpaper generator for FAST-NUCES students. Select an official schedule, verify subjects, choose a design and export a device-specific wallpaper. The core deliverable is a useful calendar that looks like professionally art-directed work.
+  <p>Finals aa gaye hain. Timetable hi acha bana lete hain.</p>
 
-## Product contract
+  <p>A little side project that makes exam schedules look a lot less depressing.</p>
 
-- Initial dataset: FAST-NUCES Islamabad, Fall 2026, official final schedule issued 8 December 2026 (School of Computing, Management and Engineering). Import and audit the actual workbook before claiming coverage; other campuses and terms remain unavailable until verified.
-- Select campus, academic term, degree program, admission batch and section. Recommend matching exams, then require a clear review; support electives, retakes, cross-section exams and manual additions. Never assume ambiguous Quran/religion course entries are both registered.
-- Show dates, local start/end times, course names/codes, and theory/lab distinctions where the source supports them. Preserve empty preparation dates and multiple exams on one day. Detect and visibly flag overlaps, uncertain records and missing times.
-- Live preview, curated themes, landscape/portrait/tablet/square/ultrawide presets and bounded custom pixel dimensions; support mobile home and lock-screen layouts. Export exact-size PNG and self-contained SVG where supported.
-- No account, payment, AI inference, or compulsory personal-data collection for the initial release. Do not claim university affiliation or official endorsement. Show source version and remind users to verify their registration.
-- The interface should be a lightweight creative studio, not an institutional portal or generic AI dashboard. The wallpaper is the visual hero; selection and export should be discoverable immediately.
+  <p><strong><a href="https://ab-toh-parh-le.com/">Visit the website ↗</a></strong> &nbsp; · &nbsp; <a href="https://ab-toh-parh-le.com/studio/">Creative Studio</a></p>
 
-## Engineering direction
+  <sub>FAST-NUCES Islamabad · Fall 2026 · Free to use</sub>
+</div>
 
-Separate verified schedule data, student selections, responsive layout, typography/graphics, theme modules and export. A theme must be addable without modifying the core layout engine, importer or UI. Preview and download must use the same composition model. Use original vector artwork and licensed assets; no dependence on copyrighted character imagery.
+<br>
 
-The architectural proposal and acceptance criteria live in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Agent working agreements live in [AGENTS.md](AGENTS.md).
+## A few favourites
 
-## Development sequence
+<table>
+  <tr>
+    <td width="50%"><a href="docs/showcase/editorial-brutalism.svg"><img src="docs/showcase/editorial-brutalism.svg" alt="Editorial Brutalism: ivory and vermilion exam calendar" width="100%"></a><br><strong>Editorial Brutalism</strong></td>
+    <td width="50%"><a href="docs/showcase/playbill.svg"><img src="docs/showcase/playbill.svg" alt="Playbill: yellow and black theatrical exam schedule" width="100%"></a><br><strong>Playbill</strong></td>
+  </tr>
+  <tr>
+    <td><a href="docs/showcase/negative-days.svg"><img src="docs/showcase/negative-days.svg" alt="Negative Days: halftone landscape in the free days of a calendar" width="100%"></a><br><strong>Negative Days</strong></td>
+    <td><a href="docs/showcase/axon.svg"><img src="docs/showcase/axon.svg" alt="Axon: colourful three-dimensional exam date numerals" width="100%"></a><br><strong>Axon</strong></td>
+  </tr>
+</table>
 
-1. Establish product and architecture contracts (this phase).
-2. Import and audit the source data; implement pure date/time, selection and conflict logic.
-3. Build the renderer and export pipeline with one reference theme; exercise portrait, landscape and extreme ratios before theme expansion.
-4. Agree the website visual direction with Ahmad; build the responsive studio using real schedule data.
-5. Add independently art-directed themes and a contributor workflow.
-6. Verify data, accessibility, rendering, download behavior and performance; then deploy.
+<sub>Actual renderer-generated wallpapers using the BCS-3J example schedule. Your own wallpaper will reflect your selected subjects.</sub>
 
-## Status
+## What is this?
 
-Schedule intelligence and adaptive renderer are implemented on the phase branches; dataset review and broad browser testing remain pending. Ahmad approved Contact Sheet as the website direction on 10 December 2026. See [PRODUCT.md](PRODUCT.md), [DESIGN.md](DESIGN.md), and [gallery/studio brief](docs/surfaces/gallery-studio.md). The production UI, final brand, complete theme catalogue and deployment are not yet implemented.
+I wanted a nice exam timetable wallpaper. Then I got a little carried away.
 
-## Current studio refinement
+Ab Toh Parh Le turns your exam schedule into a wallpaper for your desktop, tablet or phone. Pick one of the existing designs or bring your own background into Creative Studio and make something completely different.
 
-The supplied Islamabad Fall 2026 schedule is now built in (349 occurrences, review flags retained). The schedule-first experience defaults to regular subjects, supports abbreviation/typo search and manual exam additions, and removes file imports. Phone UI supports lock-screen only. A simple A4 print / PDF workflow is available independent of the wallpaper. The website uses an editorial brutalist Contact Sheet identity. See [Phase 4 refinement](docs/PHASE4-REFINEMENT.md). Custom artwork and public deployment remain pending.
+- Select your program, batch and section, then confirm your subjects.
+- Choose a design and customize the names, layout and resolution where supported.
+- Make your own wallpaper in Creative Studio.
+- Export a PNG or SVG, or use the print-friendly timetable.
 
+No account needed. No AI inference at runtime. Just a browser and some graphics.
 
-## Run the current working website locally
+**[Make your own wallpaper →](https://ab-toh-parh-le.com/)**
 
-The working application is on `phase7-brand-redesign`; the `main` branch still contains the initial project documentation. From an existing clone:
+## Behind the designs
+
+The wallpapers are not fixed timetable screenshots. Each theme uses the same schedule data with its own layout, typography and artwork, rendered as SVG. The browser exports that composition as a PNG at the selected resolution.
+
+The project is built with HTML, CSS and JavaScript modules, with a separate schedule domain, adaptive rendering engine and theme catalogue.
+
+| Directory | What lives there |
+| --- | --- |
+| `src/data/` | Exam schedule data |
+| `src/domain/` | Subject selection, dates and conflict logic |
+| `src/engine/` | Layout, themes and export |
+| `src/studio/` | Gallery, editor and Creative Studio |
+| `tests/` | Rendering and schedule regression tests |
+
+## Run locally
 
 ```sh
-git fetch origin
-git switch phase7-brand-redesign
-git pull --ff-only origin phase7-brand-redesign
+git clone https://github.com/ahmad-obj/Timetable-download.git
+cd Timetable-download
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open http://127.0.0.1:8000/ in a browser. Serve the repository root, not the `src` directory or a file:// URL. The official schedule is already committed at `src/data/islamabad-fall-2026.json`; no workbook import is needed. If the schedule fails to load, check that http://127.0.0.1:8000/src/data/islamabad-fall-2026.json returns JSON, and inspect the browser console and network errors. For the six local artwork prototypes, first run `python3 scripts/install-gotham-artwork.py /path/to/images` using the four supplied original JPEGs and open http://127.0.0.1:8000/?prototypes=1. Artwork is intentionally not redistributed in the public Git repository. See [Gotham collection instructions](docs/PHASE5-GOTHAM-COLLECTION.md).
+Open [localhost:8000](http://localhost:8000/). No build step or API key is required. Run the unit tests with `npm test` (Node.js 20+).
 
-Subject fitting now retries at smaller sizes for indivisible words, with wrapping only at word boundaries and explicit capacity limits at the existing font-size floor. 59 unit tests and the Chromium studio walkthrough passed; actual HTTP hosting on the user's machine was not inspected.
+For more detail: [Architecture](docs/ARCHITECTURE.md) · [Design studies](docs/REFERENCE-DESIGN-STUDIES.md) · [Artwork credits](docs/ARTWORK-CREDITS.md).
 
+## A small note
 
-### Artwork availability update
+This is an independent student project, not an official FAST-NUCES service. The included schedule is based on the Islamabad Fall 2026 final timetable issued on 8 December 2026; always confirm your actual registered courses and exam timings against the official schedule.
 
-The normal gallery discovers installed artwork automatically; no `?prototypes=1` query parameter is required. See [Artwork credits](docs/ARTWORK-CREDITS.md). The four artwork filenames may now be tracked in Git; attribution is not a license.
+Some themes use third-party illustrations. Their characters and artwork belong to their respective rights holders. See the [artwork credits and reuse limitations](docs/ARTWORK-CREDITS.md).
 
+---
 
-## Phase 7 — Arctic & Saffron
-
-Approved brand and shared dark/light tokens, dedicated home and timetable setup, concise collection and editor copy, and matching Creative Studio chrome. Wallpaper engine and data unchanged. See DESIGN.md for the current contract and verification limitations. Browser verification is required before release.
+<div align="center">
+  <strong>Khair, ab toh parh le.</strong>
+</div>
