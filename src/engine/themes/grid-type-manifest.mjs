@@ -1,0 +1,1 @@
+export const manifest={id:'grid-type',name:'Grid Type',deviceMode:'desktop',collection:'editorial',description:'Modular calendar typography',version:1,variants:['default'],capabilities:{layouts:['calendar'],compositions:['full','schedule-only']},defaultNameStyle:'compact'};
