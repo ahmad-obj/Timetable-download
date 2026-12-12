@@ -1,0 +1,5757 @@
+{
+  "manifest": {
+    "id": "lahore-fall-2026-final",
+    "campus": "Lahore",
+    "term": "Fall 2026",
+    "timezone": "Asia/Karachi",
+    "sourceFile": "downloadfile (3).pdf",
+    "reviewState": "source-extracted",
+    "selectionMode": "manual",
+    "counts": {
+      "All": 282
+    }
+  },
+  "exams": [
+    {
+      "id": "lhr-2026-12-14-ss1012-0",
+      "code": "SS1012",
+      "title": "Functional English",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS1012"
+      },
+      "raw": "SS1012                     Functional English"
+    },
+    {
+      "id": "lhr-2026-12-14-sl1012-1",
+      "code": "SL1012",
+      "title": "Functional English - Lab",
+      "kind": "lab",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SL1012"
+      },
+      "raw": "SL1012                          Functional English - Lab"
+    },
+    {
+      "id": "lhr-2026-12-14-ss1016-0",
+      "code": "SS1016",
+      "title": "English - I",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS1016"
+      },
+      "raw": "SS1016                         English - I"
+    },
+    {
+      "id": "lhr-2026-12-14-sl1016-1",
+      "code": "SL1016",
+      "title": "English - I - Lab",
+      "kind": "lab",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SL1016"
+      },
+      "raw": "SL1016                              English - I - Lab"
+    },
+    {
+      "id": "lhr-2026-12-14-ss2031-0",
+      "code": "SS2031",
+      "title": "French Language",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS2031"
+      },
+      "raw": "SS2031                      French Language"
+    },
+    {
+      "id": "lhr-2026-12-14-sl1001-1",
+      "code": "SL1001",
+      "title": "English-I - Lab",
+      "kind": "lab",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SL1001"
+      },
+      "raw": "SL1001                              English-I - Lab"
+    },
+    {
+      "id": "lhr-2026-12-14-ds2001-0",
+      "code": "DS2001",
+      "title": "Introduction to Data Science",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "DS2001"
+      },
+      "raw": "DS2001                Introduction to Data Science"
+    },
+    {
+      "id": "lhr-2026-12-14-dl2001-1",
+      "code": "DL2001",
+      "title": "Introduction to Data Science - Lab",
+      "kind": "lab",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "DL2001"
+      },
+      "raw": "DL2001                    Introduction to Data Science - Lab"
+    },
+    {
+      "id": "lhr-2026-12-14-af2001-1",
+      "code": "AF2001",
+      "title": "Corporate Accounting – I",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF2001"
+      },
+      "raw": "AF2001                         Corporate Accounting – I"
+    },
+    {
+      "id": "lhr-2026-12-14-cs6009-1",
+      "code": "CS6009",
+      "title": "Tools and Techniques For Data Science",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS6009"
+      },
+      "raw": "CS6009                 Tools and Techniques For Data Science"
+    },
+    {
+      "id": "lhr-2026-12-14-mg4006-1",
+      "code": "MG4006",
+      "title": "Management and Org. Behaviour",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG4006"
+      },
+      "raw": "MG4006                    Management and Org. Behaviour"
+    },
+    {
+      "id": "lhr-2026-12-14-ds5002-1",
+      "code": "DS5002",
+      "title": "Data Science Tools and Techniques",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "DS5002"
+      },
+      "raw": "DS5002                   Data Science Tools and Techniques"
+    },
+    {
+      "id": "lhr-2026-12-14-cv4008-1",
+      "code": "CV4008",
+      "title": "Fundamentals of Dynamics and its Applications",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV4008"
+      },
+      "raw": "CV4008              Fundamentals of Dynamics and its Applications"
+    },
+    {
+      "id": "lhr-2026-12-14-mt5004-1",
+      "code": "MT5004",
+      "title": "Advanced Functional Analysis",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT5004"
+      },
+      "raw": "MT5004                      Advanced Functional Analysis"
+    },
+    {
+      "id": "lhr-2026-12-14-ss5010-1",
+      "code": "SS5010",
+      "title": "Computer Assisted Language Learning",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS5010"
+      },
+      "raw": "SS5010                  Computer Assisted Language Learning"
+    },
+    {
+      "id": "lhr-2026-12-14-mg5101-1",
+      "code": "MG5101",
+      "title": "Financial Modeling and Simulation",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG5101"
+      },
+      "raw": "MG5101                   Financial Modeling and Simulation"
+    },
+    {
+      "id": "lhr-2026-12-14-mg6006-1",
+      "code": "MG6006",
+      "title": "Seminar in Organizational Behavior",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG6006"
+      },
+      "raw": "MG6006                   Seminar in Organizational Behavior"
+    },
+    {
+      "id": "lhr-2026-12-14-cs5007-1",
+      "code": "CS5007",
+      "title": "Advanced Theory of Computations",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS5007"
+      },
+      "raw": "CS5007                   Advanced Theory of Computations"
+    },
+    {
+      "id": "lhr-2026-12-15-mg4060-0",
+      "code": "MG4060",
+      "title": "E-Commerce and IoT",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG4060"
+      },
+      "raw": "MG4060                   E-Commerce and IoT"
+    },
+    {
+      "id": "lhr-2026-12-15-ss6002-1",
+      "code": "SS6002",
+      "title": "Translation Studies",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS6002"
+      },
+      "raw": "SS6002                          Translation Studies"
+    },
+    {
+      "id": "lhr-2026-12-15-ee5014-0",
+      "code": "EE5014",
+      "title": "Linear Systems",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE5014"
+      },
+      "raw": "EE5014                      Linear Systems"
+    },
+    {
+      "id": "lhr-2026-12-15-ss2007-1",
+      "code": "SS2007",
+      "title": "Technical and Business Writing",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS2007"
+      },
+      "raw": "SS2007                     Technical and Business Writing"
+    },
+    {
+      "id": "lhr-2026-12-15-ee6006-0",
+      "code": "EE6006",
+      "title": "Linear Systems",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE6006"
+      },
+      "raw": "EE6006                      Linear Systems"
+    },
+    {
+      "id": "lhr-2026-12-15-ss2012-1",
+      "code": "SS2012",
+      "title": "Technical and Business Writing",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS2012"
+      },
+      "raw": "SS2012                     Technical and Business Writing"
+    },
+    {
+      "id": "lhr-2026-12-15-ss1005-0",
+      "code": "SS1005",
+      "title": "English Language",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS1005"
+      },
+      "raw": "SS1005                     English Language"
+    },
+    {
+      "id": "lhr-2026-12-15-ss2011-1",
+      "code": "SS2011",
+      "title": "Technical Communication Skills",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS2011"
+      },
+      "raw": "SS2011                     Technical Communication Skills"
+    },
+    {
+      "id": "lhr-2026-12-15-cs4063-0",
+      "code": "CS4063",
+      "title": "Natural Language Processing",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4063"
+      },
+      "raw": "CS4063                Natural Language Processing"
+    },
+    {
+      "id": "lhr-2026-12-15-mg3012-1",
+      "code": "MG3012",
+      "title": "Blockchain Technology for Business",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG3012"
+      },
+      "raw": "MG3012                   Blockchain Technology for Business"
+    },
+    {
+      "id": "lhr-2026-12-16-mg2009-0",
+      "code": "MG2009",
+      "title": "Data Analysis for Business II",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG2009"
+      },
+      "raw": "MG2009                 Data Analysis for Business II"
+    },
+    {
+      "id": "lhr-2026-12-16-lg2009-1",
+      "code": "LG2009",
+      "title": "Data Analysis for Business II - Lab",
+      "kind": "lab",
+      "date": "2026-12-16",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "LG2009"
+      },
+      "raw": "LG2009                     Data Analysis for Business II - Lab"
+    },
+    {
+      "id": "lhr-2026-12-16-cs4001-0",
+      "code": "CS4001",
+      "title": "Professional Practices in IT",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4001"
+      },
+      "raw": "CS4001                 Professional Practices in IT"
+    },
+    {
+      "id": "lhr-2026-12-16-mt1004-1",
+      "code": "MT1004",
+      "title": "Linear Algebra",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT1004"
+      },
+      "raw": "MT1004                               Linear Algebra"
+    },
+    {
+      "id": "lhr-2026-12-16-cl1000-1",
+      "code": "CL1000",
+      "title": "Introduction to Information and Communication Technology",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CL1000"
+      },
+      "raw": "CL1000       Introduction to Information and Communication Technology"
+    },
+    {
+      "id": "lhr-2026-12-16-mg5017-1",
+      "code": "MG5017",
+      "title": "Strategic Marketing",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG5017"
+      },
+      "raw": "MG5017                            Strategic Marketing"
+    },
+    {
+      "id": "lhr-2026-12-16-ss2013-1",
+      "code": "SS2013",
+      "title": "Entrepreneurship",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS2013"
+      },
+      "raw": "SS2013                             Entrepreneurship"
+    },
+    {
+      "id": "lhr-2026-12-16-ss5011-1",
+      "code": "SS5011",
+      "title": "Fundamentals of Language and Linguistics",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS5011"
+      },
+      "raw": "SS5011                Fundamentals of Language and Linguistics"
+    },
+    {
+      "id": "lhr-2026-12-16-ss6001-1",
+      "code": "SS6001",
+      "title": "Advanced Research Methods",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS6001"
+      },
+      "raw": "SS6001                       Advanced Research Methods"
+    },
+    {
+      "id": "lhr-2026-12-17-ai4003-0",
+      "code": "AI4003",
+      "title": "Applied Machine Learning",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AI4003"
+      },
+      "raw": "AI4003                 Applied Machine Learning"
+    },
+    {
+      "id": "lhr-2026-12-17-mg4001-1",
+      "code": "MG4001",
+      "title": "Economy of Pakistan",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG4001"
+      },
+      "raw": "MG4001                         Economy of Pakistan"
+    },
+    {
+      "id": "lhr-2026-12-17-ss2006-0",
+      "code": "SS2006",
+      "title": "Macro Economics",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS2006"
+      },
+      "raw": "SS2006                     Macro Economics"
+    },
+    {
+      "id": "lhr-2026-12-17-ds5007-1",
+      "code": "DS5007",
+      "title": "Natural Language Processing",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "DS5007"
+      },
+      "raw": "DS5007                     Natural Language Processing"
+    },
+    {
+      "id": "lhr-2026-12-17-cy5008-0",
+      "code": "CY5008",
+      "title": "Offensive Security",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CY5008"
+      },
+      "raw": "CY5008                     Offensive Security"
+    },
+    {
+      "id": "lhr-2026-12-17-cs5144-1",
+      "code": "CS5144",
+      "title": "Mathematics for Computational Intelligence",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS5144"
+      },
+      "raw": "CS5144               Mathematics for Computational Intelligence"
+    },
+    {
+      "id": "lhr-2026-12-17-cs6051-0",
+      "code": "CS6051",
+      "title": "Recent Advances in Offensive Security",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS6051"
+      },
+      "raw": "CS6051            Recent Advances in Offensive Security"
+    },
+    {
+      "id": "lhr-2026-12-17-cs6003-1",
+      "code": "CS6003",
+      "title": "Advanced Topics in NLP",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS6003"
+      },
+      "raw": "CS6003                       Advanced Topics in NLP"
+    },
+    {
+      "id": "lhr-2026-12-17-mt4031-1",
+      "code": "MT4031",
+      "title": "Operations Research",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT4031"
+      },
+      "raw": "MT4031                         Operations Research"
+    },
+    {
+      "id": "lhr-2026-12-17-mg1002-1",
+      "code": "MG1002",
+      "title": "Marketing Management",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG1002"
+      },
+      "raw": "MG1002                       Marketing Management"
+    },
+    {
+      "id": "lhr-2026-12-17-cs5015-1",
+      "code": "CS5015",
+      "title": "Software Project Management",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS5015"
+      },
+      "raw": "CS5015                    Software Project Management"
+    },
+    {
+      "id": "lhr-2026-12-18-mg6003-0",
+      "code": "MG6003",
+      "title": "Research and Theory in Management",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG6003"
+      },
+      "raw": "MG6003            Research and Theory in Management"
+    },
+    {
+      "id": "lhr-2026-12-18-cv3002-1",
+      "code": "CV3002",
+      "title": "Plain and Reinforced Concrete-I",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "CV3002"
+      },
+      "raw": "CV3002            Plain and Reinforced Concrete-I (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2026-12-18-ds3004-0",
+      "code": "DS3004",
+      "title": "Data Warehousing and Business Intellligence",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "DS3004"
+      },
+      "raw": "DS3004         Data Warehousing and Business Intellligence"
+    },
+    {
+      "id": "lhr-2026-12-18-dl3004-1",
+      "code": "DL3004",
+      "title": "Data Warehousing and Business Intellligence - Lab",
+      "kind": "lab",
+      "date": "2026-12-18",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "DL3004"
+      },
+      "raw": "DL3004    Data Warehousing and Business Intellligence - Lab (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2026-12-18-ds3003-0",
+      "code": "DS3003",
+      "title": "Data Warehousing and Business Intellligence",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "DS3003"
+      },
+      "raw": "DS3003         Data Warehousing and Business Intellligence"
+    },
+    {
+      "id": "lhr-2026-12-18-cl1002-1",
+      "code": "CL1002",
+      "title": "Programming Fundamentals - Lab (DS, CY,SE)",
+      "kind": "lab",
+      "date": "2026-12-18",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [
+        {
+          "program": "BS(DS)",
+          "batch": null,
+          "section": null,
+          "group": null
+        },
+        {
+          "program": "BS(CY)",
+          "batch": null,
+          "section": null,
+          "group": null
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null
+        }
+      ],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "CL1002*"
+      },
+      "raw": "CL1002*     Programming Fundamentals - Lab (DS, CY,SE) (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2026-12-18-cv4003-0",
+      "code": "CV4003",
+      "title": "Plain and Reinforced Concrete-II",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV4003"
+      },
+      "raw": "CV4003              Plain and Reinforced Concrete-II"
+    },
+    {
+      "id": "lhr-2026-12-18-cs5059-1",
+      "code": "CS5059",
+      "title": "Database System",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "CS5059"
+      },
+      "raw": "CS5059                    Database System (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2026-12-18-mg2001-0",
+      "code": "MG2001",
+      "title": "Organizational Behaviour",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG2001"
+      },
+      "raw": "MG2001                 Organizational Behaviour"
+    },
+    {
+      "id": "lhr-2026-12-18-ss3031-1",
+      "code": "SS3031",
+      "title": "Applied Linguistics Critical Reflection",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "SS3031"
+      },
+      "raw": "SS3031          Applied Linguistics Critical Reflection (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2026-12-18-cs2021-0",
+      "code": "CS2021",
+      "title": "Object Oriented Data Structures",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS2021"
+      },
+      "raw": "CS2021              Object Oriented Data Structures"
+    },
+    {
+      "id": "lhr-2026-12-18-mg1001-1",
+      "code": "MG1001",
+      "title": "Fundamentals of Management",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "MG1001"
+      },
+      "raw": "MG1001            Fundamentals of Management (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2026-12-18-cl2006-1",
+      "code": "CL2006",
+      "title": "Operating Systems - Lab",
+      "kind": "lab",
+      "date": "2026-12-18",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "CL2006"
+      },
+      "raw": "CL2006                Operating Systems - Lab (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2026-12-18-cl2005-1",
+      "code": "CL2005",
+      "title": "Database Systems - Lab",
+      "kind": "lab",
+      "date": "2026-12-18",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "CL2005"
+      },
+      "raw": "CL2005                Database Systems - Lab (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2026-12-19-cs1002-0",
+      "code": "CS1002",
+      "title": "Programming Fundamentals",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS1002"
+      },
+      "raw": "CS1002                 Programming Fundamentals"
+    },
+    {
+      "id": "lhr-2026-12-19-cl1002-1",
+      "code": "CL1002",
+      "title": "Programming Fundamentals - Lab (CS, AI)",
+      "kind": "lab",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null
+        },
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null
+        }
+      ],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CL1002"
+      },
+      "raw": "CL1002               Programming Fundamentals - Lab (CS, AI)"
+    },
+    {
+      "id": "lhr-2026-12-19-cs1009-0",
+      "code": "CS1009",
+      "title": "Applications of Information Communication Technologies",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS1009"
+      },
+      "raw": "CS1009   Applications of Information Communication Technologies"
+    },
+    {
+      "id": "lhr-2026-12-19-cs4055-1",
+      "code": "CS4055",
+      "title": "Digital Image Processing",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4055"
+      },
+      "raw": "CS4055                        Digital Image Processing"
+    },
+    {
+      "id": "lhr-2026-12-19-af4006-0",
+      "code": "AF4006",
+      "title": "Investment Anal. and Mgmt.",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF4006"
+      },
+      "raw": "AF4006                 Investment Anal. and Mgmt."
+    },
+    {
+      "id": "lhr-2026-12-19-cs5035-1",
+      "code": "CS5035",
+      "title": "Applied Image Processing",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS5035"
+      },
+      "raw": "CS5035                        Applied Image Processing"
+    },
+    {
+      "id": "lhr-2026-12-19-ba4002-0",
+      "code": "BA4002",
+      "title": "Predictive Analytics",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "BA4002"
+      },
+      "raw": "BA4002                       Predictive Analytics"
+    },
+    {
+      "id": "lhr-2026-12-19-mg2010-1",
+      "code": "MG2010",
+      "title": "Business Communication",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG2010"
+      },
+      "raw": "MG2010                        Business Communication"
+    },
+    {
+      "id": "lhr-2026-12-19-cs4037-0",
+      "code": "CS4037",
+      "title": "Introduction to Cloud Computing",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4037"
+      },
+      "raw": "CS4037               Introduction to Cloud Computing"
+    },
+    {
+      "id": "lhr-2026-12-19-ee3002-1",
+      "code": "EE3002",
+      "title": "µP Interfacing and Programming",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE3002"
+      },
+      "raw": "EE3002                    µP Interfacing and Programming"
+    },
+    {
+      "id": "lhr-2026-12-19-cv2005-0",
+      "code": "CV2005",
+      "title": "Mechanics of Solids-I",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV2005"
+      },
+      "raw": "CV2005                      Mechanics of Solids-I"
+    },
+    {
+      "id": "lhr-2026-12-19-ee3012-1",
+      "code": "EE3012",
+      "title": "µP Interfacing and Programming",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE3012"
+      },
+      "raw": "EE3012                    µP Interfacing and Programming"
+    },
+    {
+      "id": "lhr-2026-12-19-mg2003-0",
+      "code": "MG2003",
+      "title": "Consumer Behaviour",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG2003"
+      },
+      "raw": "MG2003                      Consumer Behaviour"
+    },
+    {
+      "id": "lhr-2026-12-19-mg4003-1",
+      "code": "MG4003",
+      "title": "Strategic Management",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG4003"
+      },
+      "raw": "MG4003                         Strategic Management"
+    },
+    {
+      "id": "lhr-2026-12-19-ee3009-1",
+      "code": "EE3009",
+      "title": "Computer Architecture",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE3009"
+      },
+      "raw": "EE3009                         Computer Architecture"
+    },
+    {
+      "id": "lhr-2026-12-19-ss5014-1",
+      "code": "SS5014",
+      "title": "Understanding of Holy Quran I/Comparative Study of Religions I &II",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS5014"
+      },
+      "raw": "SS5014    Understanding of Holy Quran I/Comparative Study of Religions I &II"
+    },
+    {
+      "id": "lhr-2026-12-19-ss6007-1",
+      "code": "SS6007",
+      "title": "Understanding of Holy Quran I/Philosophy of Religions I & II",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS6007"
+      },
+      "raw": "SS6007       Understanding of Holy Quran I/Philosophy of Religions I & II"
+    },
+    {
+      "id": "lhr-2026-12-21-mg5043-0",
+      "code": "MG5043",
+      "title": "Human Resource Management",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG5043"
+      },
+      "raw": "MG5043             Human Resource Management"
+    },
+    {
+      "id": "lhr-2026-12-21-mg4525-1",
+      "code": "MG4525",
+      "title": "Franchising Methods and Management",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG4525"
+      },
+      "raw": "MG4525                Franchising Methods and Management"
+    },
+    {
+      "id": "lhr-2026-12-21-mg5050-0",
+      "code": "MG5050",
+      "title": "Econometrics",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG5050"
+      },
+      "raw": "MG5050                      Econometrics"
+    },
+    {
+      "id": "lhr-2026-12-21-ss1025-1",
+      "code": "SS1025",
+      "title": "Anthropology",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS1025"
+      },
+      "raw": "SS1025                             Anthropology"
+    },
+    {
+      "id": "lhr-2026-12-21-af5001-0",
+      "code": "AF5001",
+      "title": "Applied Corporate Finance",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF5001"
+      },
+      "raw": "AF5001                Applied Corporate Finance"
+    },
+    {
+      "id": "lhr-2026-12-21-cv5016-1",
+      "code": "CV5016",
+      "title": "Geotechnical Engineering of Embankment Dams",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV5016"
+      },
+      "raw": "CV5016           Geotechnical Engineering of Embankment Dams"
+    },
+    {
+      "id": "lhr-2026-12-21-cs4032-0",
+      "code": "CS4032",
+      "title": "Web Programming",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4032"
+      },
+      "raw": "CS4032                   Web Programming"
+    },
+    {
+      "id": "lhr-2026-12-21-mg2012-1",
+      "code": "MG2012",
+      "title": "Business Economics",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG2012"
+      },
+      "raw": "MG2012                          Business Economics"
+    },
+    {
+      "id": "lhr-2026-12-21-ee2003-0",
+      "code": "EE2003",
+      "title": "Computer Organization and Assembly Language",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE2003"
+      },
+      "raw": "EE2003       Computer Organization and Assembly Language"
+    },
+    {
+      "id": "lhr-2026-12-21-el2003-1",
+      "code": "EL2003",
+      "title": "Computer Organization and Assembly Language - Lab (CS, AI)",
+      "kind": "lab",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null
+        },
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null
+        }
+      ],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EL2003"
+      },
+      "raw": "EL2003       Computer Organization and Assembly Language - Lab (CS, AI)"
+    },
+    {
+      "id": "lhr-2026-12-21-cv3001-0",
+      "code": "CV3001",
+      "title": "Advanced Fluid Mechanics",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV3001"
+      },
+      "raw": "CV3001                Advanced Fluid Mechanics"
+    },
+    {
+      "id": "lhr-2026-12-21-mg4004-1",
+      "code": "MG4004",
+      "title": "Applied Statistics for Business",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG4004"
+      },
+      "raw": "MG4004                    Applied Statistics for Business"
+    },
+    {
+      "id": "lhr-2026-12-21-ss6010-1",
+      "code": "SS6010",
+      "title": "Corpus Driven Linguistics",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS6010"
+      },
+      "raw": "SS6010                       Corpus Driven Linguistics"
+    },
+    {
+      "id": "lhr-2026-12-21-ss5012-1",
+      "code": "SS5012",
+      "title": "Corpus Linguistics",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS5012"
+      },
+      "raw": "SS5012                           Corpus Linguistics"
+    },
+    {
+      "id": "lhr-2026-12-21-mt1001-1",
+      "code": "MT1001",
+      "title": "Applied Calculus",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT1001"
+      },
+      "raw": "MT1001                            Applied Calculus"
+    },
+    {
+      "id": "lhr-2026-12-22-ss2019-0",
+      "code": "SS2019",
+      "title": "Psychology",
+      "kind": "theory",
+      "date": "2026-12-22",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS2019"
+      },
+      "raw": "SS2019                         Psychology"
+    },
+    {
+      "id": "lhr-2026-12-22-mg3014-1",
+      "code": "MG3014",
+      "title": "Advanced Business Communications",
+      "kind": "theory",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG3014"
+      },
+      "raw": "MG3014                 Advanced Business Communications"
+    },
+    {
+      "id": "lhr-2026-12-22-cv5049-0",
+      "code": "CV5049",
+      "title": "Innovative Civil Engineering Material",
+      "kind": "theory",
+      "date": "2026-12-22",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV5049"
+      },
+      "raw": "CV5049            Innovative Civil Engineering Material"
+    },
+    {
+      "id": "lhr-2026-12-22-cs6102-1",
+      "code": "CS6102",
+      "title": "Advanced Topics in Machine Learning Operations",
+      "kind": "theory",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS6102"
+      },
+      "raw": "CS6102           Advanced Topics in Machine Learning Operations"
+    },
+    {
+      "id": "lhr-2026-12-22-cs4085-1",
+      "code": "CS4085",
+      "title": "MLOps",
+      "kind": "theory",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4085"
+      },
+      "raw": "CS4085                               MLOps"
+    },
+    {
+      "id": "lhr-2026-12-22-ai5009-1",
+      "code": "AI5009",
+      "title": "MLOps for Cloud-Native Applications",
+      "kind": "theory",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AI5009"
+      },
+      "raw": "AI5009                MLOps for Cloud-Native Applications"
+    },
+    {
+      "id": "lhr-2026-12-22-mt5007-1",
+      "code": "MT5007",
+      "title": "Advanced Num. Solutions of ODEs",
+      "kind": "theory",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT5007"
+      },
+      "raw": "MT5007                  Advanced Num. Solutions of ODEs"
+    },
+    {
+      "id": "lhr-2026-12-22-el2003-1",
+      "code": "EL2003",
+      "title": "Computer Organization and Assembly Language - Lab (DS, CY,SE)",
+      "kind": "lab",
+      "date": "2026-12-22",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [
+        {
+          "program": "BS(DS)",
+          "batch": null,
+          "section": null,
+          "group": null
+        },
+        {
+          "program": "BS(CY)",
+          "batch": null,
+          "section": null,
+          "group": null
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null
+        }
+      ],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EL2003*"
+      },
+      "raw": "EL2003*    Computer Organization and Assembly Language - Lab (DS, CY,SE)"
+    },
+    {
+      "id": "lhr-2026-12-23-cs1004-0",
+      "code": "CS1004",
+      "title": "Object Oriented Programming",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS1004"
+      },
+      "raw": "CS1004               Object Oriented Programming"
+    },
+    {
+      "id": "lhr-2026-12-23-cl1004-1",
+      "code": "CL1004",
+      "title": "Object Oriented Programming - Lab",
+      "kind": "lab",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CL1004"
+      },
+      "raw": "CL1004                   Object Oriented Programming - Lab"
+    },
+    {
+      "id": "lhr-2026-12-23-mg4011-0",
+      "code": "MG4011",
+      "title": "Entrepreneurship",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG4011"
+      },
+      "raw": "MG4011                      Entrepreneurship"
+    },
+    {
+      "id": "lhr-2026-12-23-mg6014-1",
+      "code": "MG6014",
+      "title": "Advanced Econometrics",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG6014"
+      },
+      "raw": "MG6014                        Advanced Econometrics"
+    },
+    {
+      "id": "lhr-2026-12-23-cv1001-0",
+      "code": "CV1001",
+      "title": "Civil Engineering Materials",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV1001"
+      },
+      "raw": "CV1001                Civil Engineering Materials"
+    },
+    {
+      "id": "lhr-2026-12-23-af2005-1",
+      "code": "AF2005",
+      "title": "Cost and Management Accounting",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF2005"
+      },
+      "raw": "AF2005                   Cost and Management Accounting"
+    },
+    {
+      "id": "lhr-2026-12-23-cv4001-0",
+      "code": "CV4001",
+      "title": "Environmental Engineering-II",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV4001"
+      },
+      "raw": "CV4001               Environmental Engineering-II"
+    },
+    {
+      "id": "lhr-2026-12-23-mg5063-1",
+      "code": "MG5063",
+      "title": "Strategic Supply Chain Management",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG5063"
+      },
+      "raw": "MG5063                      Strategic Supply Chain Management"
+    },
+    {
+      "id": "lhr-2026-12-23-ee3003-0",
+      "code": "EE3003",
+      "title": "Analogue and Digital Communication",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE3003"
+      },
+      "raw": "EE3003            Analogue and Digital Communication"
+    },
+    {
+      "id": "lhr-2026-12-23-cs2009-1",
+      "code": "CS2009",
+      "title": "Design and Analysis of Algorithms",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS2009"
+      },
+      "raw": "CS2009                        Design and Analysis of Algorithms"
+    },
+    {
+      "id": "lhr-2026-12-23-ee3010-0",
+      "code": "EE3010",
+      "title": "Analogue and Digital Communication",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE3010"
+      },
+      "raw": "EE3010            Analogue and Digital Communication"
+    },
+    {
+      "id": "lhr-2026-12-23-mg2005-1",
+      "code": "MG2005",
+      "title": "Cost and Management Accounting",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG2005"
+      },
+      "raw": "MG2005                        Cost and Management Accounting"
+    },
+    {
+      "id": "lhr-2026-12-23-ds5003-1",
+      "code": "DS5003",
+      "title": "Statistical and Mathematical Methods for DS",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "DS5003"
+      },
+      "raw": "DS5003                  Statistical and Mathematical Methods for DS"
+    },
+    {
+      "id": "lhr-2026-12-23-cs6033-1",
+      "code": "CS6033",
+      "title": "Statistical and Mathematical Methods for DS",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS6033"
+      },
+      "raw": "CS6033                  Statistical and Mathematical Methods for DS"
+    },
+    {
+      "id": "lhr-2026-12-23-cs5009-1",
+      "code": "CS5009",
+      "title": "Advanced Operating Systems",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS5009"
+      },
+      "raw": "CS5009                           Advanced Operating Systems"
+    },
+    {
+      "id": "lhr-2026-12-24-ss2032-0",
+      "code": "SS2032",
+      "title": "Chinese Language",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS2032"
+      },
+      "raw": "SS2032                    Chinese Language"
+    },
+    {
+      "id": "lhr-2026-12-24-cs4031-1",
+      "code": "CS4031",
+      "title": "Compiler Construction",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4031"
+      },
+      "raw": "CS4031                            Compiler Construction"
+    },
+    {
+      "id": "lhr-2026-12-24-cv2001-0",
+      "code": "CV2001",
+      "title": "Advanced Engg. Surveying",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV2001"
+      },
+      "raw": "CV2001                 Advanced Engg. Surveying"
+    },
+    {
+      "id": "lhr-2026-12-24-ba5005-1",
+      "code": "BA5005",
+      "title": "Applied Calculus for Business",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "BA5005"
+      },
+      "raw": "BA5005                         Applied Calculus for Business"
+    },
+    {
+      "id": "lhr-2026-12-24-af1002-0",
+      "code": "AF1002",
+      "title": "Financial Accounting",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF1002"
+      },
+      "raw": "AF1002                   Financial Accounting"
+    },
+    {
+      "id": "lhr-2026-12-24-fl1002-1",
+      "code": "FL1002",
+      "title": "Financial Accounting - Lab",
+      "kind": "lab",
+      "date": "2026-12-24",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "FL1002"
+      },
+      "raw": "FL1002                          Financial Accounting - Lab"
+    },
+    {
+      "id": "lhr-2026-12-24-af1001-0",
+      "code": "AF1001",
+      "title": "Fundamentals of Accounting",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF1001"
+      },
+      "raw": "AF1001                Fundamentals of Accounting"
+    },
+    {
+      "id": "lhr-2026-12-24-ee5011-1",
+      "code": "EE5011",
+      "title": "Research Methodology",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE5011"
+      },
+      "raw": "EE5011                            Research Methodology"
+    },
+    {
+      "id": "lhr-2026-12-24-af2003-0",
+      "code": "AF2003",
+      "title": "Management Accounting",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF2003"
+      },
+      "raw": "AF2003                 Management Accounting"
+    },
+    {
+      "id": "lhr-2026-12-24-ee3034-1",
+      "code": "EE3034",
+      "title": "VLSI",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE3034"
+      },
+      "raw": "EE3034                                     VLSI"
+    },
+    {
+      "id": "lhr-2026-12-24-ee1005-0",
+      "code": "EE1005",
+      "title": "Digital Logic Design",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE1005"
+      },
+      "raw": "EE1005                    Digital Logic Design"
+    },
+    {
+      "id": "lhr-2026-12-24-mg5031-1",
+      "code": "MG5031",
+      "title": "Business Processes using SAP",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG5031"
+      },
+      "raw": "MG5031                         Business Processes using SAP"
+    },
+    {
+      "id": "lhr-2026-12-26-cs3003-0",
+      "code": "CS3003",
+      "title": "Management Information Systems",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS3003"
+      },
+      "raw": "CS3003             Management Information Systems"
+    },
+    {
+      "id": "lhr-2026-12-26-cl3003-1",
+      "code": "CL3003",
+      "title": "Management Information Systems - Lab",
+      "kind": "lab",
+      "date": "2026-12-26",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CL3003"
+      },
+      "raw": "CL3003                    Management Information Systems - Lab"
+    },
+    {
+      "id": "lhr-2026-12-26-mt1003-0",
+      "code": "MT1003",
+      "title": "Calculus and Analytical Geometry",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT1003"
+      },
+      "raw": "MT1003             Calculus and Analytical Geometry"
+    },
+    {
+      "id": "lhr-2026-12-26-cs5001-1",
+      "code": "CS5001",
+      "title": "Research Methodology",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS5001"
+      },
+      "raw": "CS5001                           Research Methodology"
+    },
+    {
+      "id": "lhr-2026-12-26-ns1002-0",
+      "code": "NS1002",
+      "title": "Physics for Engineers",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "NS1002"
+      },
+      "raw": "NS1002                    Physics for Engineers"
+    },
+    {
+      "id": "lhr-2026-12-26-mg4061-1",
+      "code": "MG4061",
+      "title": "UI/UX Design for Analytics",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG4061"
+      },
+      "raw": "MG4061                          UI/UX Design for Analytics"
+    },
+    {
+      "id": "lhr-2026-12-26-ee2004-0",
+      "code": "EE2004",
+      "title": "Electrical Network Analysis",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE2004"
+      },
+      "raw": "EE2004                 Electrical Network Analysis"
+    },
+    {
+      "id": "lhr-2026-12-26-af4010-1",
+      "code": "AF4010",
+      "title": "Accounting and Finance for Managers",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF4010"
+      },
+      "raw": "AF4010                     Accounting and Finance for Managers"
+    },
+    {
+      "id": "lhr-2026-12-26-ns1007-0",
+      "code": "NS1007",
+      "title": "Applied Physics",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "NS1007"
+      },
+      "raw": "NS1007                       Applied Physics"
+    },
+    {
+      "id": "lhr-2026-12-26-af4001-1",
+      "code": "AF4001",
+      "title": "Accounting for Managers",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF4001"
+      },
+      "raw": "AF4001                          Accounting for Managers"
+    },
+    {
+      "id": "lhr-2026-12-26-ds3001-0",
+      "code": "DS3001",
+      "title": "Data Analysis and Visualization",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "DS3001"
+      },
+      "raw": "DS3001              Data Analysis and Visualization"
+    },
+    {
+      "id": "lhr-2026-12-26-dl3001-1",
+      "code": "DL3001",
+      "title": "Data Analysis and Visualization - Lab",
+      "kind": "lab",
+      "date": "2026-12-26",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "DL3001"
+      },
+      "raw": "DL3001                     Data Analysis and Visualization - Lab"
+    },
+    {
+      "id": "lhr-2026-12-26-cv4004-0",
+      "code": "CV4004",
+      "title": "Highway and Traffic Engineering",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV4004"
+      },
+      "raw": "CV4004              Highway and Traffic Engineering"
+    },
+    {
+      "id": "lhr-2026-12-26-mt1002-1",
+      "code": "MT1002",
+      "title": "Business Math – I",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT1002"
+      },
+      "raw": "MT1002                              Business Math – I"
+    },
+    {
+      "id": "lhr-2026-12-26-cv1002-0",
+      "code": "CV1002",
+      "title": "Engineering Drawing",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV1002"
+      },
+      "raw": "CV1002                    Engineering Drawing"
+    },
+    {
+      "id": "lhr-2026-12-26-cs6053-1",
+      "code": "CS6053",
+      "title": "Research Methodology",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS6053"
+      },
+      "raw": "CS6053                           Research Methodology"
+    },
+    {
+      "id": "lhr-2026-12-28-cs3001-0",
+      "code": "CS3001",
+      "title": "Computer Networks",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS3001"
+      },
+      "raw": "CS3001                   Computer Networks"
+    },
+    {
+      "id": "lhr-2026-12-28-cl3001-1",
+      "code": "CL3001",
+      "title": "Computer Networks - Lab",
+      "kind": "lab",
+      "date": "2026-12-28",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CL3001"
+      },
+      "raw": "CL3001                           Computer Networks - Lab"
+    },
+    {
+      "id": "lhr-2026-12-28-cs4067-0",
+      "code": "CS4067",
+      "title": "DevOps",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4067"
+      },
+      "raw": "CS4067                         DevOps"
+    },
+    {
+      "id": "lhr-2026-12-28-cv4002-1",
+      "code": "CV4002",
+      "title": "Architecture and Town Planning",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV4002"
+      },
+      "raw": "CV4002                       Architecture and Town Planning"
+    },
+    {
+      "id": "lhr-2026-12-28-cv5056-0",
+      "code": "CV5056",
+      "title": "Advanced Open Channel Hydraulics",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV5056"
+      },
+      "raw": "CV5056            Advanced Open Channel Hydraulics"
+    },
+    {
+      "id": "lhr-2026-12-28-ss2005-1",
+      "code": "SS2005",
+      "title": "Sociology",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS2005"
+      },
+      "raw": "SS2005                                  Sociology"
+    },
+    {
+      "id": "lhr-2026-12-28-cs5029-0",
+      "code": "CS5029",
+      "title": "Programming for AI (Python)",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS5029"
+      },
+      "raw": "CS5029               Programming for AI (Python)"
+    },
+    {
+      "id": "lhr-2026-12-28-ba5008-1",
+      "code": "BA5008",
+      "title": "Marketing Analytics and Customer Insights",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "BA5008"
+      },
+      "raw": "BA5008                   Marketing Analytics and Customer Insights"
+    },
+    {
+      "id": "lhr-2026-12-28-mg1011-0",
+      "code": "MG1011",
+      "title": "Business Mathematics",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG1011"
+      },
+      "raw": "MG1011                  Business Mathematics"
+    },
+    {
+      "id": "lhr-2026-12-28-mg3004-1",
+      "code": "MG3004",
+      "title": "Human Resource Mgmt.",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG3004"
+      },
+      "raw": "MG3004                            Human Resource Mgmt."
+    },
+    {
+      "id": "lhr-2026-12-28-ss2018-1",
+      "code": "SS2018",
+      "title": "Sociology",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS2018"
+      },
+      "raw": "SS2018                                  Sociology"
+    },
+    {
+      "id": "lhr-2026-12-29-ai2002-0",
+      "code": "AI2002",
+      "title": "Artificial Intelligence",
+      "kind": "theory",
+      "date": "2026-12-29",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AI2002"
+      },
+      "raw": "AI2002                   Artificial Intelligence"
+    },
+    {
+      "id": "lhr-2026-12-29-al2002-1",
+      "code": "AL2002",
+      "title": "Artificial Intelligence - Lab",
+      "kind": "lab",
+      "date": "2026-12-29",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AL2002"
+      },
+      "raw": "AL2002                           Artificial Intelligence - Lab"
+    },
+    {
+      "id": "lhr-2026-12-29-af3006-0",
+      "code": "AF3006",
+      "title": "Financing New Ventures",
+      "kind": "theory",
+      "date": "2026-12-29",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF3006"
+      },
+      "raw": "AF3006                 Financing New Ventures"
+    },
+    {
+      "id": "lhr-2026-12-29-cs4048-1",
+      "code": "CS4048",
+      "title": "Data Science",
+      "kind": "theory",
+      "date": "2026-12-29",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4048"
+      },
+      "raw": "CS4048                                   Data Science"
+    },
+    {
+      "id": "lhr-2026-12-29-mg2011-0",
+      "code": "MG2011",
+      "title": "Environmental Science and Sustainability for Business",
+      "kind": "theory",
+      "date": "2026-12-29",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG2011"
+      },
+      "raw": "MG2011    Environmental Science and Sustainability for Business"
+    },
+    {
+      "id": "lhr-2026-12-29-cs3011-1",
+      "code": "CS3011",
+      "title": "Enterprise Information System",
+      "kind": "theory",
+      "date": "2026-12-29",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS3011"
+      },
+      "raw": "CS3011                         Enterprise Information System"
+    },
+    {
+      "id": "lhr-2026-12-29-cs4095-1",
+      "code": "CS4095",
+      "title": "Embedded Control of Robotics",
+      "kind": "theory",
+      "date": "2026-12-29",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4095"
+      },
+      "raw": "CS4095                         Embedded Control of Robotics"
+    },
+    {
+      "id": "lhr-2026-12-29-ss1007-1",
+      "code": "SS1007",
+      "title": "Islamic Studies/Ethics",
+      "kind": "theory",
+      "date": "2026-12-29",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS1007"
+      },
+      "raw": "SS1007                             Islamic Studies/Ethics"
+    },
+    {
+      "id": "lhr-2026-12-29-cs3017-1",
+      "code": "CS3017",
+      "title": "Enterprise Systems and Applications",
+      "kind": "theory",
+      "date": "2026-12-29",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS3017"
+      },
+      "raw": "CS3017                      Enterprise Systems and Applications"
+    },
+    {
+      "id": "lhr-2026-12-29-cs2008-1",
+      "code": "CS2008",
+      "title": "Numerical Computing",
+      "kind": "theory",
+      "date": "2026-12-29",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS2008"
+      },
+      "raw": "CS2008                             Numerical Computing"
+    },
+    {
+      "id": "lhr-2026-12-29-mg4015-1",
+      "code": "MG4015",
+      "title": "Engineering Management",
+      "kind": "theory",
+      "date": "2026-12-29",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG4015"
+      },
+      "raw": "MG4015                           Engineering Management"
+    },
+    {
+      "id": "lhr-2026-12-29-ai4009-1",
+      "code": "AI4009",
+      "title": "Generative AI",
+      "kind": "theory",
+      "date": "2026-12-29",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AI4009"
+      },
+      "raw": "AI4009                                  Generative AI"
+    },
+    {
+      "id": "lhr-2026-12-29-cs6055-1",
+      "code": "CS6055",
+      "title": "Research Topics in Generative AI",
+      "kind": "theory",
+      "date": "2026-12-29",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS6055"
+      },
+      "raw": "CS6055                        Research Topics in Generative AI"
+    },
+    {
+      "id": "lhr-2026-12-29-ai5004-1",
+      "code": "AI5004",
+      "title": "Advanced Topics in Generative AI",
+      "kind": "theory",
+      "date": "2026-12-29",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AI5004"
+      },
+      "raw": "AI5004                       Advanced Topics in Generative AI"
+    },
+    {
+      "id": "lhr-2026-12-30-ai2001-0",
+      "code": "AI2001",
+      "title": "Programming for AI",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AI2001"
+      },
+      "raw": "AI2001                  Programming for AI"
+    },
+    {
+      "id": "lhr-2026-12-30-al2001-1",
+      "code": "AL2001",
+      "title": "Programming for AI - Lab",
+      "kind": "lab",
+      "date": "2026-12-30",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AL2001"
+      },
+      "raw": "AL2001                          Programming for AI - Lab"
+    },
+    {
+      "id": "lhr-2026-12-30-ss2042-0",
+      "code": "SS2042",
+      "title": "Community Service",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS2042"
+      },
+      "raw": "SS2042                   Community Service"
+    },
+    {
+      "id": "lhr-2026-12-30-me2001-1",
+      "code": "ME2001",
+      "title": "Basic Mechanical Engineering",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "ME2001"
+      },
+      "raw": "ME2001                        Basic Mechanical Engineering"
+    },
+    {
+      "id": "lhr-2026-12-30-cy2004-0",
+      "code": "CY2004",
+      "title": "Cyber Security",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CY2004"
+      },
+      "raw": "CY2004                     Cyber Security"
+    },
+    {
+      "id": "lhr-2026-12-30-cs1003-1",
+      "code": "CS1003",
+      "title": "Computer Programming",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS1003"
+      },
+      "raw": "CS1003                           Computer Programming"
+    },
+    {
+      "id": "lhr-2026-12-30-ss1013-0",
+      "code": "SS1013",
+      "title": "Ideology and Constitution of Pakistan",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS1013"
+      },
+      "raw": "SS1013          Ideology and Constitution of Pakistan"
+    },
+    {
+      "id": "lhr-2026-12-30-mg4010-1",
+      "code": "MG4010",
+      "title": "Marketing",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG4010"
+      },
+      "raw": "MG4010                                 Marketing"
+    },
+    {
+      "id": "lhr-2026-12-30-cs4044-0",
+      "code": "CS4044",
+      "title": "Fundamentals of Software Project Management",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4044"
+      },
+      "raw": "CS4044      Fundamentals of Software Project Management"
+    },
+    {
+      "id": "lhr-2026-12-30-cs1010-1",
+      "code": "CS1010",
+      "title": "Computer Programming",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS1010"
+      },
+      "raw": "CS1010                           Computer Programming"
+    },
+    {
+      "id": "lhr-2026-12-30-se4002-0",
+      "code": "SE4002",
+      "title": "Fundamentals of Software Project Management",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SE4002"
+      },
+      "raw": "SE4002      Fundamentals of Software Project Management"
+    },
+    {
+      "id": "lhr-2026-12-30-cs5145-1",
+      "code": "CS5145",
+      "title": "Database and Operating Systems",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS5145"
+      },
+      "raw": "CS5145                       Database and Operating Systems"
+    },
+    {
+      "id": "lhr-2026-12-31-cv5061-0",
+      "code": "CV5061",
+      "title": "Construction Contracts Administration and Management",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV5061"
+      },
+      "raw": "CV5061   Construction Contracts Administration and Management"
+    },
+    {
+      "id": "lhr-2026-12-31-cs4002-1",
+      "code": "CS4002",
+      "title": "Applied Programming",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4002"
+      },
+      "raw": "CS4002                             Applied Programming"
+    },
+    {
+      "id": "lhr-2026-12-31-af1003-0",
+      "code": "AF1003",
+      "title": "Introduction to Financial Accounting",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF1003"
+      },
+      "raw": "AF1003             Introduction to Financial Accounting"
+    },
+    {
+      "id": "lhr-2026-12-31-fl1003-1",
+      "code": "FL1003",
+      "title": "Introduction to Financial Accounting Lab",
+      "kind": "lab",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "FL1003"
+      },
+      "raw": "FL1003                    Introduction to Financial Accounting Lab"
+    },
+    {
+      "id": "lhr-2026-12-31-ba3002-0",
+      "code": "BA3002",
+      "title": "Business Data and Text Mining",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "BA3002"
+      },
+      "raw": "BA3002                Business Data and Text Mining"
+    },
+    {
+      "id": "lhr-2026-12-31-mg4051-1",
+      "code": "MG4051",
+      "title": "Supply Chain Operations",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG4051"
+      },
+      "raw": "MG4051                            Supply Chain Operations"
+    },
+    {
+      "id": "lhr-2026-12-31-af4011-0",
+      "code": "AF4011",
+      "title": "Investment and Portfolio Analytics",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF4011"
+      },
+      "raw": "AF4011              Investment and Portfolio Analytics"
+    },
+    {
+      "id": "lhr-2026-12-31-cs2007-1",
+      "code": "CS2007",
+      "title": "Human Computer Interaction",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS2007"
+      },
+      "raw": "CS2007                         Human Computer Interaction"
+    },
+    {
+      "id": "lhr-2026-12-31-cv3009-0",
+      "code": "CV3009",
+      "title": "Hydrology and Water Management",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV3009"
+      },
+      "raw": "CV3009              Hydrology and Water Management"
+    },
+    {
+      "id": "lhr-2026-12-31-cs5148-1",
+      "code": "CS5148",
+      "title": "Data Structure and Algorithms",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS5148"
+      },
+      "raw": "CS5148                         Data Structure and Algorithms"
+    },
+    {
+      "id": "lhr-2026-12-31-me2002-0",
+      "code": "ME2002",
+      "title": "Applied Thermodynamics",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "ME2002"
+      },
+      "raw": "ME2002                   Applied Thermodynamics"
+    },
+    {
+      "id": "lhr-2026-12-31-cs3014-1",
+      "code": "CS3014",
+      "title": "Applied Human Computer Interaction",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS3014"
+      },
+      "raw": "CS3014                      Applied Human Computer Interaction"
+    },
+    {
+      "id": "lhr-2026-12-31-se3002-0",
+      "code": "SE3002",
+      "title": "Software Quality Engineering",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SE3002"
+      },
+      "raw": "SE3002                 Software Quality Engineering"
+    },
+    {
+      "id": "lhr-2027-01-01-cs4089-0",
+      "code": "CS4089",
+      "title": "Programming for Business Applications",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4089"
+      },
+      "raw": "CS4089           Programming for Business Applications"
+    },
+    {
+      "id": "lhr-2027-01-01-ss2043-1",
+      "code": "SS2043",
+      "title": "Civics and Community Engagement",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "SS2043"
+      },
+      "raw": "SS2043             Civics and Community Engagement (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2027-01-01-cs3006-0",
+      "code": "CS3006",
+      "title": "Parallel and Distributed Computing",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS3006"
+      },
+      "raw": "CS3006             Parallel and Distributed Computing"
+    },
+    {
+      "id": "lhr-2027-01-01-io3031-1",
+      "code": "IO3031",
+      "title": "Introduction to Internet of Things",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "IO3031"
+      },
+      "raw": "IO3031              Introduction to Internet of Things (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2027-01-01-mg3003-0",
+      "code": "MG3003",
+      "title": "Basic Econometrics",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG3003"
+      },
+      "raw": "MG3003                      Basic Econometrics"
+    },
+    {
+      "id": "lhr-2027-01-01-lg3003-1",
+      "code": "LG3003",
+      "title": "Basic Econometrics - Lab",
+      "kind": "lab",
+      "date": "2027-01-01",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "LG3003"
+      },
+      "raw": "LG3003                   Basic Econometrics - Lab (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2027-01-01-cv2002-0",
+      "code": "CV2002",
+      "title": "Fluid Mechanics",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV2002"
+      },
+      "raw": "CV2002                       Fluid Mechanics"
+    },
+    {
+      "id": "lhr-2027-01-01-cs2011-1",
+      "code": "CS2011",
+      "title": "Fundamentals of Databases",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "CS2011"
+      },
+      "raw": "CS2011                 Fundamentals of Databases (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2027-01-01-cv2011-0",
+      "code": "CV2011",
+      "title": "Fluid Mechanics",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV2011"
+      },
+      "raw": "CV2011                       Fluid Mechanics"
+    },
+    {
+      "id": "lhr-2027-01-01-ss5005-1",
+      "code": "SS5005",
+      "title": "Research Methodology",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "SS5005"
+      },
+      "raw": "SS5005                    Research Methodology (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2027-01-01-mg1008-0",
+      "code": "MG1008",
+      "title": "Occupational Health and Safety",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG1008"
+      },
+      "raw": "MG1008              Occupational Health and Safety"
+    },
+    {
+      "id": "lhr-2027-01-01-cl2001-1",
+      "code": "CL2001",
+      "title": "Data Structures - Lab (SE, DS, AI, CY)",
+      "kind": "lab",
+      "date": "2027-01-01",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null
+        },
+        {
+          "program": "BS(DS)",
+          "batch": null,
+          "section": null,
+          "group": null
+        },
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null
+        },
+        {
+          "program": "BS(CY)",
+          "batch": null,
+          "section": null,
+          "group": null
+        }
+      ],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "CL2001*"
+      },
+      "raw": "CL2001*            Data Structures - Lab (SE, DS, AI, CY) (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2027-01-02-cs5006-0",
+      "code": "CS5006",
+      "title": "Theory of Programming Languages",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS5006"
+      },
+      "raw": "CS5006            Theory of Programming Languages"
+    },
+    {
+      "id": "lhr-2027-01-02-mt4032-1",
+      "code": "MT4032",
+      "title": "Stochastic Processes",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT4032"
+      },
+      "raw": "MT4032                             Stochastic Processes"
+    },
+    {
+      "id": "lhr-2027-01-02-cy5006-0",
+      "code": "CY5006",
+      "title": "Advanced Network Security",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CY5006"
+      },
+      "raw": "CY5006               Advanced Network Security"
+    },
+    {
+      "id": "lhr-2027-01-02-cs4113-1",
+      "code": "CS4113",
+      "title": "Applied Probability in Computing",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4113"
+      },
+      "raw": "CS4113                       Applied Probability in Computing"
+    },
+    {
+      "id": "lhr-2027-01-02-cs2001-0",
+      "code": "CS2001",
+      "title": "Data Structures",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS2001"
+      },
+      "raw": "CS2001                     Data Structures"
+    },
+    {
+      "id": "lhr-2027-01-02-cl2001-1",
+      "code": "CL2001",
+      "title": "Data Structures - Lab (CS)",
+      "kind": "lab",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null
+        }
+      ],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CL2001"
+      },
+      "raw": "CL2001                           Data Structures - Lab (CS)"
+    },
+    {
+      "id": "lhr-2027-01-02-cv5007-0",
+      "code": "CV5007",
+      "title": "Drainage Engineering",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV5007"
+      },
+      "raw": "CV5007                  Drainage Engineering"
+    },
+    {
+      "id": "lhr-2027-01-02-cl1008-1",
+      "code": "CL1008",
+      "title": "Computer Science in Business Problems - Lab",
+      "kind": "lab",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CL1008"
+      },
+      "raw": "CL1008                  Computer Science in Business Problems - Lab"
+    },
+    {
+      "id": "lhr-2027-01-02-cv5044-0",
+      "code": "CV5044",
+      "title": "Advanced Design of Steel Structures",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV5044"
+      },
+      "raw": "CV5044            Advanced Design of Steel Structures"
+    },
+    {
+      "id": "lhr-2027-01-02-cs5012-1",
+      "code": "CS5012",
+      "title": "Advanced Computer Networks",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS5012"
+      },
+      "raw": "CS5012                        Advanced Computer Networks"
+    },
+    {
+      "id": "lhr-2027-01-02-mg5011-0",
+      "code": "MG5011",
+      "title": "Advanced Research Methods",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG5011"
+      },
+      "raw": "MG5011               Advanced Research Methods"
+    },
+    {
+      "id": "lhr-2027-01-02-cs6013-1",
+      "code": "CS6013",
+      "title": "Recent Advances in Computer Networks",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS6013"
+      },
+      "raw": "CS6013                    Recent Advances in Computer Networks"
+    },
+    {
+      "id": "lhr-2027-01-04-ee3005-0",
+      "code": "EE3005",
+      "title": "Electromagnetic Theory",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE3005"
+      },
+      "raw": "EE3005                  Electromagnetic Theory"
+    },
+    {
+      "id": "lhr-2027-01-04-mg6001-1",
+      "code": "MG6001",
+      "title": "Philosophy of Management Science",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG6001"
+      },
+      "raw": "MG6001                      Philosophy of Management Science"
+    },
+    {
+      "id": "lhr-2027-01-04-ba5003-0",
+      "code": "BA5003",
+      "title": "Predictive Modelling",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "BA5003"
+      },
+      "raw": "BA5003                     Predictive Modelling"
+    },
+    {
+      "id": "lhr-2027-01-04-ss1021-1",
+      "code": "SS1021",
+      "title": "Understanding of Holy Quran I/Introduction to Major World Religions I 7 II",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS1021"
+      },
+      "raw": "SS1021 Understanding of Holy Quran I/Introduction to Major World Religions I 7 II"
+    },
+    {
+      "id": "lhr-2027-01-04-af3001-0",
+      "code": "AF3001",
+      "title": "Financial Management",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF3001"
+      },
+      "raw": "AF3001                   Financial Management"
+    },
+    {
+      "id": "lhr-2027-01-04-se4001-1",
+      "code": "SE4001",
+      "title": "Software Re-Engineering",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SE4001"
+      },
+      "raw": "SE4001                         Software Re-Engineering"
+    },
+    {
+      "id": "lhr-2027-01-04-cs4054-0",
+      "code": "CS4054",
+      "title": "Bioinformatics",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4054"
+      },
+      "raw": "CS4054                        Bioinformatics"
+    },
+    {
+      "id": "lhr-2027-01-04-mg4009-1",
+      "code": "MG4009",
+      "title": "Managerial Economics",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG4009"
+      },
+      "raw": "MG4009                          Managerial Economics"
+    },
+    {
+      "id": "lhr-2027-01-04-ns1001-0",
+      "code": "NS1001",
+      "title": "Applied Physics",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "NS1001"
+      },
+      "raw": "NS1001                       Applied Physics"
+    },
+    {
+      "id": "lhr-2027-01-04-cs4118-1",
+      "code": "CS4118",
+      "title": "Software Evolution and Reengineering",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4118"
+      },
+      "raw": "CS4118                  Software Evolution and Reengineering"
+    },
+    {
+      "id": "lhr-2027-01-04-cs3004-0",
+      "code": "CS3004",
+      "title": "Software Design and Analysis",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS3004"
+      },
+      "raw": "CS3004               Software Design and Analysis"
+    },
+    {
+      "id": "lhr-2027-01-04-cv2003-1",
+      "code": "CV2003",
+      "title": "Soil Mechanics",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV2003"
+      },
+      "raw": "CV2003                              Soil Mechanics"
+    },
+    {
+      "id": "lhr-2027-01-04-ee1011-0",
+      "code": "EE1011",
+      "title": "Applied Physics and Electro-Mechanical Fundamentals",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE1011"
+      },
+      "raw": "EE1011    Applied Physics and Electro-Mechanical Fundamentals"
+    },
+    {
+      "id": "lhr-2027-01-04-ee5035-1",
+      "code": "EE5035",
+      "title": "Engineering Optimization",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE5035"
+      },
+      "raw": "EE5035                         Engineering Optimization"
+    },
+    {
+      "id": "lhr-2027-01-04-af2004-0",
+      "code": "AF2004",
+      "title": "Business Finance",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF2004"
+      },
+      "raw": "AF2004                       Business Finance"
+    },
+    {
+      "id": "lhr-2027-01-04-fl3001-1",
+      "code": "FL3001",
+      "title": "Financial Management - Lab",
+      "kind": "lab",
+      "date": "2027-01-04",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "FL3001"
+      },
+      "raw": "FL3001                       Financial Management - Lab"
+    },
+    {
+      "id": "lhr-2027-01-04-ee6011-1",
+      "code": "EE6011",
+      "title": "Advanced Engineering Optimization",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE6011"
+      },
+      "raw": "EE6011                   Advanced Engineering Optimization"
+    },
+    {
+      "id": "lhr-2027-01-04-mt5037-1",
+      "code": "MT5037",
+      "title": "Methods of Mathematical Physics",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT5037"
+      },
+      "raw": "MT5037           Methods of Mathematical Physics"
+    },
+    {
+      "id": "lhr-2027-01-05-ai5003-0",
+      "code": "AI5003",
+      "title": "Advanced Machine Learning",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AI5003"
+      },
+      "raw": "AI5003           Advanced Machine Learning"
+    },
+    {
+      "id": "lhr-2027-01-05-cs3002-1",
+      "code": "CS3002",
+      "title": "Information Security",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS3002"
+      },
+      "raw": "CS3002                  Information Security"
+    },
+    {
+      "id": "lhr-2027-01-05-ee6007-0",
+      "code": "EE6007",
+      "title": "Advanced Machine Learning",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE6007"
+      },
+      "raw": "EE6007           Advanced Machine Learning"
+    },
+    {
+      "id": "lhr-2027-01-05-mg4528-1",
+      "code": "MG4528",
+      "title": "Business Decision Models",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG4528"
+      },
+      "raw": "MG4528               Business Decision Models"
+    },
+    {
+      "id": "lhr-2027-01-05-cv5038-0",
+      "code": "CV5038",
+      "title": "Transportation Planning",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CV5038"
+      },
+      "raw": "CV5038             Transportation Planning"
+    },
+    {
+      "id": "lhr-2027-01-05-se1001-1",
+      "code": "SE1001",
+      "title": "Introduction to Software Engineering",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SE1001"
+      },
+      "raw": "SE1001         Introduction to Software Engineering"
+    },
+    {
+      "id": "lhr-2027-01-05-cs1001-0",
+      "code": "CS1001",
+      "title": "IT in Business",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS1001"
+      },
+      "raw": "CS1001                  IT in Business"
+    },
+    {
+      "id": "lhr-2027-01-05-cl1001-1",
+      "code": "CL1001",
+      "title": "IT in Business - Lab",
+      "kind": "lab",
+      "date": "2027-01-05",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CL1001"
+      },
+      "raw": "CL1001                   IT in Business - Lab"
+    },
+    {
+      "id": "lhr-2027-01-05-cs1005-1",
+      "code": "CS1005",
+      "title": "Discrete Structures",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS1005"
+      },
+      "raw": "CS1005                   Discrete Structures"
+    },
+    {
+      "id": "lhr-2027-01-05-mg5015-1",
+      "code": "MG5015",
+      "title": "Strategic HR and Leadership",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG5015"
+      },
+      "raw": "MG5015              Strategic HR and Leadership"
+    },
+    {
+      "id": "lhr-2027-01-05-ba4001-1",
+      "code": "BA4001",
+      "title": "Decision Science for Business",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "BA4001"
+      },
+      "raw": "BA4001             Decision Science for Business"
+    },
+    {
+      "id": "lhr-2027-01-05-mt2003-1",
+      "code": "MT2003",
+      "title": "Complex Variables and Transforms",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT2003"
+      },
+      "raw": "MT2003          Complex Variables and Transforms"
+    },
+    {
+      "id": "lhr-2027-01-05-mt2011-1",
+      "code": "MT2011",
+      "title": "Complex Variables and Transforms",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT2011"
+      },
+      "raw": "MT2011          Complex Variables and Transforms"
+    },
+    {
+      "id": "lhr-2027-01-05-mt2013-1",
+      "code": "MT2013",
+      "title": "Complex Variables and Transforms",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT2013"
+      },
+      "raw": "MT2013          Complex Variables and Transforms"
+    },
+    {
+      "id": "lhr-2027-01-05-cs3009-1",
+      "code": "CS3009",
+      "title": "Software Engineering",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS3009"
+      },
+      "raw": "CS3009                 Software Engineering"
+    },
+    {
+      "id": "lhr-2027-01-06-cs2012-0",
+      "code": "CS2012",
+      "title": "Introduction to Object-Oriented Programming",
+      "kind": "theory",
+      "date": "2027-01-06",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS2012"
+      },
+      "raw": "CS2012   Introduction to Object-Oriented Programming"
+    },
+    {
+      "id": "lhr-2027-01-06-cl2012-1",
+      "code": "CL2012",
+      "title": "Introduction to Object-Oriented Programming -Lab",
+      "kind": "lab",
+      "date": "2027-01-06",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CL2012"
+      },
+      "raw": "CL2012   Introduction to Object-Oriented Programming -Lab"
+    },
+    {
+      "id": "lhr-2027-01-06-mg5060-0",
+      "code": "MG5060",
+      "title": "Management and Organizational Behavior",
+      "kind": "theory",
+      "date": "2027-01-06",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG5060"
+      },
+      "raw": "MG5060     Management and Organizational Behavior"
+    },
+    {
+      "id": "lhr-2027-01-06-cs5102-1",
+      "code": "CS5102",
+      "title": "Deep Learning",
+      "kind": "theory",
+      "date": "2027-01-06",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS5102"
+      },
+      "raw": "CS5102                     Deep Learning"
+    },
+    {
+      "id": "lhr-2027-01-06-cs2016-0",
+      "code": "CS2016",
+      "title": "Programming for Business",
+      "kind": "theory",
+      "date": "2027-01-06",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS2016"
+      },
+      "raw": "CS2016             Programming for Business"
+    },
+    {
+      "id": "lhr-2027-01-06-cl2016-1",
+      "code": "CL2016",
+      "title": "Programming for Business - Lab",
+      "kind": "lab",
+      "date": "2027-01-06",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CL2016"
+      },
+      "raw": "CL2016             Programming for Business - Lab"
+    },
+    {
+      "id": "lhr-2027-01-06-se3001-0",
+      "code": "SE3001",
+      "title": "Software Construction and Development",
+      "kind": "theory",
+      "date": "2027-01-06",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SE3001"
+      },
+      "raw": "SE3001      Software Construction and Development"
+    },
+    {
+      "id": "lhr-2027-01-06-sl3001-1",
+      "code": "SL3001",
+      "title": "Software Construction and Development - Lab",
+      "kind": "lab",
+      "date": "2027-01-06",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SL3001"
+      },
+      "raw": "SL3001      Software Construction and Development - Lab"
+    },
+    {
+      "id": "lhr-2027-01-06-se3005-0",
+      "code": "SE3005",
+      "title": "Software Construction and Development",
+      "kind": "theory",
+      "date": "2027-01-06",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SE3005"
+      },
+      "raw": "SE3005      Software Construction and Development"
+    },
+    {
+      "id": "lhr-2027-01-06-mt2005-1",
+      "code": "MT2005",
+      "title": "Probability and Statistics",
+      "kind": "theory",
+      "date": "2027-01-06",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT2005"
+      },
+      "raw": "MT2005                Probability and Statistics"
+    },
+    {
+      "id": "lhr-2027-01-06-ss2041-0",
+      "code": "SS2041",
+      "title": "Critical Thinking",
+      "kind": "theory",
+      "date": "2027-01-06",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "SS2041"
+      },
+      "raw": "SS2041                  Critical Thinking"
+    },
+    {
+      "id": "lhr-2027-01-06-mt2006-1",
+      "code": "MT2006",
+      "title": "Probability and Statistics",
+      "kind": "theory",
+      "date": "2027-01-06",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MT2006"
+      },
+      "raw": "MT2006                Probability and Statistics"
+    },
+    {
+      "id": "lhr-2027-01-06-cs4039-1",
+      "code": "CS4039",
+      "title": "Software for Mobile Devices",
+      "kind": "theory",
+      "date": "2027-01-06",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4039"
+      },
+      "raw": "CS4039              Software for Mobile Devices"
+    },
+    {
+      "id": "lhr-2027-01-06-cs6018-1",
+      "code": "CS6018",
+      "title": "Recent Advances in Deep Learning",
+      "kind": "theory",
+      "date": "2027-01-06",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS6018"
+      },
+      "raw": "CS6018           Recent Advances in Deep Learning"
+    },
+    {
+      "id": "lhr-2027-01-07-cs2003-0",
+      "code": "CS2003",
+      "title": "Data Structures and Business Applications",
+      "kind": "theory",
+      "date": "2027-01-07",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS2003"
+      },
+      "raw": "CS2003    Data Structures and Business Applications"
+    },
+    {
+      "id": "lhr-2027-01-07-cs6048-1",
+      "code": "CS6048",
+      "title": "Advanced Topics in Information Security",
+      "kind": "theory",
+      "date": "2027-01-07",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS6048"
+      },
+      "raw": "CS6048       Advanced Topics in Information Security"
+    },
+    {
+      "id": "lhr-2027-01-07-mg3006-0",
+      "code": "MG3006",
+      "title": "Operations Management",
+      "kind": "theory",
+      "date": "2027-01-07",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG3006"
+      },
+      "raw": "MG3006            Operations Management"
+    },
+    {
+      "id": "lhr-2027-01-07-cl2003-1",
+      "code": "CL2003",
+      "title": "Data Structures and Business Applications - Lab",
+      "kind": "lab",
+      "date": "2027-01-07",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CL2003"
+      },
+      "raw": "CL2003    Data Structures and Business Applications - Lab"
+    },
+    {
+      "id": "lhr-2027-01-07-af4005-0",
+      "code": "AF4005",
+      "title": "Audit and Assurance",
+      "kind": "theory",
+      "date": "2027-01-07",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "AF4005"
+      },
+      "raw": "AF4005              Audit and Assurance"
+    },
+    {
+      "id": "lhr-2027-01-07-mg5055-1",
+      "code": "MG5055",
+      "title": "Ethics in Business Analytics",
+      "kind": "theory",
+      "date": "2027-01-07",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG5055"
+      },
+      "raw": "MG5055              Ethics in Business Analytics"
+    },
+    {
+      "id": "lhr-2027-01-07-cs4112-0",
+      "code": "CS4112",
+      "title": "Deep Learning",
+      "kind": "theory",
+      "date": "2027-01-07",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4112"
+      },
+      "raw": "CS4112                 Deep Learning"
+    },
+    {
+      "id": "lhr-2027-01-07-cy5005-1",
+      "code": "CY5005",
+      "title": "Applied Information Security",
+      "kind": "theory",
+      "date": "2027-01-07",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CY5005"
+      },
+      "raw": "CY5005             Applied Information Security"
+    },
+    {
+      "id": "lhr-2027-01-07-cs4045-0",
+      "code": "CS4045",
+      "title": "Deep Learning for Perception",
+      "kind": "theory",
+      "date": "2027-01-07",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "CS4045"
+      },
+      "raw": "CS4045          Deep Learning for Perception"
+    },
+    {
+      "id": "lhr-2027-01-07-ee2007-1",
+      "code": "EE2007",
+      "title": "Data Communication and Networks",
+      "kind": "theory",
+      "date": "2027-01-07",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE2007"
+      },
+      "raw": "EE2007         Data Communication and Networks"
+    },
+    {
+      "id": "lhr-2027-01-07-ba5006-1",
+      "code": "BA5006",
+      "title": "Advanced Data Analysis",
+      "kind": "theory",
+      "date": "2027-01-07",
+      "start": "13:00",
+      "end": "16:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "BA5006"
+      },
+      "raw": "BA5006               Advanced Data Analysis"
+    },
+    {
+      "id": "lhr-2027-01-08-mg3002-0",
+      "code": "MG3002",
+      "title": "Business Law",
+      "kind": "theory",
+      "date": "2027-01-08",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "MG3002"
+      },
+      "raw": "MG3002                   Business Law"
+    },
+    {
+      "id": "lhr-2027-01-08-ss1015-1",
+      "code": "SS1015",
+      "title": "Pakistan Studies",
+      "kind": "theory",
+      "date": "2027-01-08",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "SS1015"
+      },
+      "raw": "SS1015          Pakistan Studies (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2027-01-08-ee2001-0",
+      "code": "EE2001",
+      "title": "Electronic Circuit Design",
+      "kind": "theory",
+      "date": "2027-01-08",
+      "start": "09:00",
+      "end": "12:00",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "sourceCode": "EE2001"
+      },
+      "raw": "EE2001             Electronic Circuit Design"
+    },
+    {
+      "id": "lhr-2027-01-08-mt2004-1",
+      "code": "MT2004",
+      "title": "Business Math – II",
+      "kind": "theory",
+      "date": "2027-01-08",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "MT2004"
+      },
+      "raw": "MT2004         Business Math – II (2:30pm -5:30pm)"
+    },
+    {
+      "id": "lhr-2027-01-08-cs3005-1",
+      "code": "CS3005",
+      "title": "Theory of Automata",
+      "kind": "theory",
+      "date": "2027-01-08",
+      "start": "14:30",
+      "end": "17:30",
+      "cohorts": [],
+      "flags": [
+        "registration_confirmation"
+      ],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "explicit_override",
+        "sourceCode": "CS3005"
+      },
+      "raw": "CS3005        Theory of Automata (2:30pm -5:30pm)"
+    }
+  ],
+  "audit": {
+    "notes": [],
+    "unparsedCells": [],
+    "flaggedCount": 282
+  }
+}
