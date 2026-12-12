@@ -46,7 +46,7 @@ export const theme={...manifest,includeBodyHeight:true,accentPaint:P.active,plan
  reflow(r,m,frame){const heading=frame.heading?73:0,body={x:48,y:80+heading,w:frame.width-20,h:frame.height-18-heading};if(body.w<602||body.h<140)throw new CapacityError();const l=nativePlan({...r,area:body,preferences:{...r.preferences,composition:'schedule-only'}},m);r.area={x:body.x,y:80,w:body.w,h:body.h+heading+42};r.W=Math.max(r.W,r.area.x+r.area.w+48);r.H=Math.max(r.H,r.area.y+r.area.h+48);return l;},
  compose(r,l,k,m){
   const a=r.area,b=l.body;k.rect(0,0,r.W,r.H,P.blue);
-  if(l.art)exposure(k,{x:a.x,y:a.y,w:l.side,h:a.h});
+  if(l.art)k.clip('M '+a.x+' '+a.y+' h '+l.side+' v '+a.h+' h -'+l.side+' Z',()=>exposure(k,{x:a.x,y:a.y,w:l.side,h:a.h}));
   if(l.header){
    text(k,m,r.label,b.x,a.y+43,b.w*.64,40,P.paper,700);
    if(r.subtitle)text(k,m,r.subtitle,b.x+b.w*.64,a.y+43,b.w*.36,17,P.light,700,'right');
