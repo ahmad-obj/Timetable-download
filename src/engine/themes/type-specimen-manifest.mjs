@@ -1,0 +1,1 @@
+export const manifest={id:'type-specimen',name:'Type Specimen',deviceMode:'desktop',collection:'editorial',description:'Contrasting numeral letterforms',version:1,variants:['default'],capabilities:{layouts:['date-modules'],compositions:['full','schedule-only']},preparationDays:false,defaultNameStyle:'compact'};
