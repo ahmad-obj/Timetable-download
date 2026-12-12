@@ -1,0 +1,1 @@
+export const manifest={id:'playbill',name:'Playbill',deviceMode:'desktop',collection:'editorial',description:'Broadside typography',version:1,variants:['default'],capabilities:{layouts:['broadside'],compositions:['full','schedule-only']},preparationDays:false,defaultNameStyle:'compact'};
