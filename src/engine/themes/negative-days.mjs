@@ -27,7 +27,8 @@ function decorate(r,l,m,extra){
   const blocks=original.map((e,i)=>{
    const b=item.blocks[i];if(!flags(e))return b;
    const req=displayName(e,r.preferences.nameStyle),short=displayName(e,'short'),suffix=' · '+e.code;
-   for(const label of [...new Set([req.includes(e.code)?req:req+suffix,short.includes(e.code)?short:short+suffix,e.code])]){
+   const preferred=r.preferences.nameStyle==='compact'?short:req;
+   for(const label of [...new Set([preferred.includes(e.code)?preferred:preferred+suffix,short.includes(e.code)?short:short+suffix,e.code])]){
     const fit=fitExamBlock(e,available,per,b.size,r,m,{label,floors:{title:12,time:10},spacing:4});
     if(fit)return fit;
    }
@@ -67,7 +68,7 @@ export const theme={...manifest,fontFamily:'Georgia, Times New Roman, serif',
    if(!l.items.length){text(k,m,'Select your examinations',b.x,b.y+36,b.w,28,P.ink);return;}
    const pad=l.cellInset,cw=l.items[0].w,gap=l.columnGap;
    const first=cellGeometry(l,0),last=cellGeometry(l,l.items.length-1),field={x:first.x,y:first.y,w:last.x+last.w-first.x,h:last.y+last.h-first.y};
-   const step=Math.max(5.5,Math.sqrt(field.w*field.h/38000));
+   const step=Math.max(6.2,Math.sqrt(field.w*field.h/30000));
    DAYS.forEach((d,i)=>text(k,m,d,b.x+i*(cw+gap)+pad,l.headerY+26,cw-pad*2,15,P.ink,700));
    for(const [idx,item] of l.items.entries()){
     const {day,x,y,w,h,blocks}=item;if(item.hiddenDay)continue;

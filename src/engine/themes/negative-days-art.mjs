@@ -46,7 +46,7 @@ export function coastalScreen(cell,field,knockout,step=6){
   for(let i=startX;i<=endX;i++){
    const px=field.x+i*step+offset;
    const u=(px-field.x)/field.w,v=(py-field.y)/field.h;
-   const shade=coast(u,v),rad=step*.48*Math.sqrt(shade);
+   const shade=coast(u,v),rad=step*.55*Math.sqrt(shade);
    if(px-rad<x+1||px+rad>x+w-1||py-rad<y+1||py+rad>y+h-1)continue;
    if(px+rad>knockout.x&&px-rad<knockout.x+knockout.w&&py+rad>knockout.y&&py-rad<knockout.y+knockout.h)continue;
    // A circular mark with 2 arc segments, batched into one safe SVG path.

@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {render} from '../src/engine/index.mjs';
+import {renderOverlay} from '../src/engine/custom-wallpaper.mjs';
+import {assertUniformRows} from '../src/engine/layout.mjs';
+import {specimensFor} from '../src/studio/catalog.mjs';
+const schedule=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url),'utf8')).exams;
+const measure=(s,z)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*z,1);
+const input={themeId:'negative-days',deviceMode:'desktop',dimensions:{width:1920,height:1080},schedule,label:'Final exams',subtitle:'BSCS–3J',preferences:{layoutStyle:'calendar',nameStyle:'compact',composition:'full'}};
+const art=s=>[...s.svg.matchAll(/fill="#273D34" fill-rule="evenodd"/g)].length;
+test('Negative Days has a true weekly grid and only unoccupied in-range dates reveal artwork',async()=>{const s=await render(input,measure);assertUniformRows(s.layout);assert.deepEqual(new Set(s.examIds),new Set(schedule.map(e=>e.id)));assert.equal(s.layout.items.length,28);assert.equal(art(s),15);assert.equal(s.svg.includes('<image'),false);assert.ok(s.svg.includes('SS1021')&&s.svg.includes('SS1022'));assert.ok(specimensFor('desktop').some(x=>x.id==='negative-days'));assert.ok(!specimensFor('phone-lock').some(x=>x.id==='negative-days'));const hidden=await render({...input,preferences:{...input.preferences,showEmptyDays:false}},measure);assert.equal(art(hidden),0);assert.equal(hidden.layout.items.filter(i=>i.hiddenDay).length,21);const changed=await render({...input,schedule:schedule.filter(e=>e.date!=='2026-12-16')},measure);assert.equal(art(changed),16);});
+test('five supported sizes, name styles, composition, time and preparation-day preferences',async()=>{for(const dimensions of [{width:960,height:600},{width:1920,height:1080},{width:1920,height:1200},{width:2560,height:1440},{width:3840,height:2160}])for(const nameStyle of ['short','compact','full'])for(const composition of ['full','schedule-only'])for(const showTimes of [true,false])for(const showEmptyDays of [true,false]){const s=await render({...input,dimensions,preferences:{...input.preferences,nameStyle,composition,showTimes,showEmptyDays}},measure);assert.equal(s.examIds.length,8);assert.equal(art(s),showEmptyDays?15:0);assert.equal(s.layout.header===0,composition==='schedule-only');assertUniformRows(s.layout);}});
+test('Studio native reflow retains the artwork',async()=>{for(const frame of [null,{width:1300,height:740},{width:1100,height:850},{width:850,height:950}]){const s=await renderOverlay({styleKey:'negative-days:default',schedule,frame,heading:true,nameStyle:'compact'},measure);assert.equal(s.examIds.length,8);assert.equal(art(s),15);if(frame){assert.equal(s.w,frame.width);assert.equal(s.h,frame.height);}}});
