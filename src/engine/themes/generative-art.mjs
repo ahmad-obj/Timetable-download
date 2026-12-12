@@ -29,11 +29,11 @@ export function topography(k,b){
  });
 }
 export function orbit(k,b){
- const {x,y,w,h}=b,cx=x+w*.51,cy=y+h*.52,u=Math.min(w,h);k.rect(x,y,w,h,'#101D35');
+ const {x,y,w,h}=b,cx=x+w*.60,cy=y+h*.52,u=Math.min(w,h);k.rect(x,y,w,h,'#101D35');
  clipBox(k,b,()=>{
   // Kepler-style elliptical trajectories with a shared focus; controlled rotated planes.
   for(let j=0;j<7;j++){
-   const angle=-.68+j*.225,major=u*(.26+j*.032),minor=major*(.42+j*.043),focus=Math.sqrt(major*major-minor*minor)*.32;
+   const angle=-.68+j*.225,major=u*(.20+j*.027),minor=major*(.42+j*.043),focus=Math.sqrt(major*major-minor*minor);
    const point=t=>{const a=t*TAU,xx=major*Math.cos(a)-focus,yy=minor*Math.sin(a);return [cx+xx*Math.cos(angle)-yy*Math.sin(angle),cy+xx*Math.sin(angle)+yy*Math.cos(angle)];};
    stroke(k,Array.from({length:96},(_,i)=>point(i/96)),j===3?2.3:1.1,j===3?'#E6B876':'#AABDD6',.93,true);
    if(j%2===0){const [px,py]=point(.10+j*.113);k.circle(px,py,j===4?6:3.8,j===4?'#E6B876':'#E8E7D7');}

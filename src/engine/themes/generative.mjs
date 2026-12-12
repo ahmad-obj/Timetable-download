@@ -1,5 +1,5 @@
 import {dateLabel,CapacityError} from '../layout.mjs';
-import {artwork} from './generative-art.mjs?v=batch2-2';
+import {artwork} from './generative-art.mjs?v=batch2-3';
 const palette={
  topography:{bg:'#F2E6CE',ink:'#342D23',muted:'#675941',line:'#AA9977',accent:'#925432',fill:'#E4D2AD',on:'#342D23',side:'right',fraction:.36,mode:'calendar'},
  orbit:{bg:'#101D35',ink:'#F0EFE2',muted:'#AABDD6',line:'#4E6380',accent:'#E6B876',fill:'#243852',on:'#F0EFE2',side:'left',fraction:.40,mode:'agenda'},
@@ -29,7 +29,8 @@ function layout(r,m,plan,p,type){
  // Narrow canvas: allocate a compact art band in the header, without spending clock-safe area.
  for(const extra of (type==='frequency'&&wide?[132,88,44,0]:[36,18,0]))try{
   const area={...a,y:a.y+extra,h:a.h-extra};
-  const l=plan({...r,area},m);return {...l,header:l.header+extra};
+  const rr=type==='frequency'&&wide&&mode==='auto'&&extra>0?{...r,area,preferences:{...r.preferences,layoutStyle:'calendar'}}:{...r,area};
+  const l=plan(rr,m);return {...l,header:l.header+extra};
  }catch(e){if(!(e instanceof CapacityError)||extra===0)throw e;}
 }
 function artAndHeading(k,r,l,m,p,type){
