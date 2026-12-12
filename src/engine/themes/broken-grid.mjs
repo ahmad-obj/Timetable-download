@@ -43,7 +43,7 @@ function masthead(r,l,k,m){
  const a=r.area,h=l.header,w=a.w*.62,first=r.exams[0].date,last=r.exams.at(-1).date,yr=first.slice(0,4)===last.slice(0,4)?first.slice(0,4):first.slice(2,4)+'/'+last.slice(2,4);
  const art={x:a.x,y:a.y,w,h:h-28};
  // One continuous year silhouette, broken into three offset film strips.
- const g=displayOutline(yr,1,0),s=Math.min(art.w*1.16/(g.right-g.left),art.h*1.48/(g.bottom-g.top)),fh=(g.bottom-g.top)*s,fit={g,scale:s};
+ const g=displayOutline(yr,1,0),s=Math.min(art.w*.99/(g.right-g.left),art.h*1.38/(g.bottom-g.top)),fh=(g.bottom-g.top)*s,fit={g,scale:s};
  const strips=[{y:0,h:.38,dx:-.035,ink:P.ink,bg:P.paper},{y:.38,h:.25,dx:.065,ink:P.paper,bg:P.ink},{y:.63,h:.37,dx:-.016,ink:P.ink,bg:P.paper}];
  for(const z of strips){const sy=art.y+art.h*z.y,sh=art.h*z.h;
   k.rect(art.x,sy,art.w,sh,z.bg);
@@ -71,8 +71,8 @@ export const theme={...manifest,includeBodyHeight:true,plan:planNative,
     const {x,y,w,h,day,blocks,rail,sw,ds,ms}=i;
     k.rect(x,y,w,i.row===0?3:1,P.ink);
     text(k,m,day.date.slice(-2),x,y+ds+7,rail-8,ds,P.ink,700);
-    text(k,m,month(day.date),x,y+ds+ms+14,rail-8,ms,P.ink,700);
-    if(h>=105)text(k,m,week(day.date),x,y+ds+ms*2+20,rail-8,ms,P.muted);
+    text(k,m,month(day.date),x,y+ds+ms+21,rail-8,ms,P.ink,700);
+    if(h>=112)text(k,m,week(day.date),x,y+ds+ms*2+28,rail-8,ms,P.muted);
     let yy=y+Math.max(7,(h-blocks.reduce((n,z)=>n+z.h,0))/2);
     for(const z of blocks){for(const v of z.lines){yy+=z.size;k.text(v,x+rail,yy,z.size,P.ink,700,sw);yy+=z.size*.23;}
      for(const v of z.times){yy+=z.timeSize;k.text(v,x+rail,yy,z.timeSize,P.muted,400,sw);yy+=z.timeSize*.25;}

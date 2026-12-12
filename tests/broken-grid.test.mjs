@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {render} from '../src/engine/index.mjs';
+import {renderOverlay} from '../src/engine/custom-wallpaper.mjs';
+import {assertUniformRows,CapacityError} from '../src/engine/layout.mjs';
+import {specimensFor} from '../src/studio/catalog.mjs';
+const schedule=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url),'utf8')).exams;
+const m=(s,z)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*z,1);
+const input={themeId:'broken-grid',deviceMode:'desktop',dimensions:{width:1920,height:1080},schedule,label:'Final exams',subtitle:'BSCS–3J',preferences:{layoutStyle:'split-agenda',nameStyle:'compact',composition:'full'}};
+test('fragmented artwork stays outside editable chronological programme',async()=>{const a=await render(input,m),b=await render({...input,preferences:{...input.preferences,composition:'schedule-only'}},m);assert.equal(a.layout.items.length,7);assert.equal(a.layout.items.find(i=>i.day.date==='2026-12-19').blocks.length,2);assert.ok(a.layout.stagger>0);assert.deepEqual(new Set(a.examIds),new Set(schedule.map(e=>e.id)));assert.deepEqual(a.examIds,b.examIds);assert.ok(a.svg.includes('theme-clip-3'));assert.ok(!b.svg.includes('theme-clip-'));assert.ok(a.svg.indexOf('theme-clip-3')<a.svg.indexOf('data-calendar-layer'));assertUniformRows(a.layout);assert.ok(specimensFor('desktop').some(s=>s.id==='broken-grid'));assert.ok(!specimensFor('phone-lock').some(s=>s.id==='broken-grid'));});
+test('supported sizes, modes, names and time visibility',async()=>{for(const dimensions of [{width:960,height:600},{width:1920,height:1080},{width:1920,height:1200},{width:2560,height:1440},{width:3840,height:2160}])for(const nameStyle of ['short','compact','full'])for(const composition of ['full','schedule-only'])for(const showTimes of [true,false]){const s=await render({...input,dimensions,preferences:{...input.preferences,nameStyle,composition,showTimes}},m);assert.equal(s.examIds.length,8);assert.equal(s.layout.header===0,composition==='schedule-only');assert.equal(s.svg.includes('1:30–4:30 PM'),showTimes);assertUniformRows(s.layout);}});
+test('Studio native clean programme, time color and resized frame',async()=>{for(const frame of [null,{width:1300,height:740},{width:1100,height:850},{width:850,height:950}]){const s=await renderOverlay({styleKey:'broken-grid:default',schedule,frame,heading:true,nameStyle:'full',appearance:{time:'#12AB34'}},m);assert.equal(s.examIds.length,8);assert.ok(s.svg.includes('fill="#12AB34">1:30–4:30 PM'));assert.ok(!s.svg.includes('theme-clip-'));if(frame){assert.equal(s.w,frame.width);assert.equal(s.h,frame.height);}}});
+test('capacity failure does not omit exams',async()=>{await assert.rejects(render({...input,schedule:Array.from({length:200},(_,i)=>({...schedule[0],id:'dense'+i}))},m),CapacityError);});
