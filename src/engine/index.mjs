@@ -42,7 +42,7 @@ registry.set(brokenGrid.id,{manifest:brokenGrid,load:()=>import('./themes/broken
 registry.set(timeFold.id,{manifest:timeFold,load:()=>import('./themes/time-fold.mjs?v=2')});
 registry.set(inkRegister.id,{manifest:inkRegister,load:()=>import('./themes/ink-register.mjs?v=2')});
 registry.set(blueprintOfTime.id,{manifest:blueprintOfTime,load:()=>import('./themes/blueprint-of-time.mjs?v=2')});
-registry.set(interval.id,{manifest:interval,load:()=>import('./themes/interval.mjs?v=2')});
+registry.set(interval.id,{manifest:interval,load:()=>import('./themes/interval.mjs?v=3')});
 const approvedLoaders={
  ...Object.fromEntries(['arrakis','imperial-vector','event-horizon','orange-dystopia','neon-metropolis'].map(id=>[id,()=>import('./themes/approved/cinema.mjs').then(m=>m.makeCinema)])),
  ...Object.fromEntries(['solitude','joy-boy','dawn-of-freedom','city-of-tears','silksong'].map(id=>[id,()=>import('./themes/approved/manga.mjs').then(m=>m.makeManga)])),

@@ -55,7 +55,7 @@ export const theme={...manifest,includeBodyHeight:true,plan:nativePlan,
    });
   }
   if(l.header){
-   text(k,m,r.label,b.x,a.y+65,b.w,60,P.ink,700);
+   text(k,m,r.label,b.x,a.y+60,b.w,54,P.ink,700);
    if(r.subtitle)text(k,m,r.subtitle,b.x,a.y+91,b.w,17,P.muted,700);
    if(r.exams.length){const first=month(r.exams[0].date),last=month(r.exams.at(-1).date);text(k,m,first===last?first:first+' — '+last,b.x,a.y+114,b.w,15,P.muted,400);}
   }
