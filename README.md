@@ -61,13 +61,3 @@ The normal gallery discovers installed artwork automatically; no `?prototypes=1`
 ## Phase 7 — Arctic & Saffron
 
 Approved brand and shared dark/light tokens, dedicated home and timetable setup, concise collection and editor copy, and matching Creative Studio chrome. Wallpaper engine and data unchanged. See DESIGN.md for the current contract and verification limitations. Browser verification is required before release.
-
-## Minimal Essentials — Batch 1
-
-Five original vector themes with desktop, phone-lock and tablet editions. See [art direction and verification](docs/BATCH-ESSENTIALS.md).
-
-To review this batch, switch to `phase8-minimal-essentials` after fetching and serve the root as above. The preceding branding branch is preserved.
-
-## Batch 2 — Geometric & Mathematical
-
-Topography, Orbit, Wireframe, Voronoi and Frequency, with original procedural SVG artwork and native desktop, phone and tablet editions. See [design notes](docs/BATCH-GENERATIVE.md).
