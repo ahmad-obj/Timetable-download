@@ -11,6 +11,7 @@ import {manifest as negativeDays} from '../engine/themes/negative-days-manifest.
 import {manifest as monument} from '../engine/themes/monument-manifest.mjs';
 import {manifest as typeSpecimen} from '../engine/themes/type-specimen-manifest.mjs';
 import {manifest as gridType} from '../engine/themes/grid-type-manifest.mjs';
+import {manifest as numberField} from '../engine/themes/number-field-manifest.mjs';
 // Collection and specimen metadata: renderer modules remain independent of gallery organization.
 export const collections=[{id:'essentials',name:'Essentials',description:'Simple, clear, made for every day.'},{id:'abstract',name:'Abstract & Generative',description:'Geometry, color and computation.'},{id:'editorial',name:'Editorial & Typography',description:'Type-led compositions.'},{id:'special',name:'Special Editions',description:'Original, individually directed artwork.'}];
 // A device family is an art-direction boundary, not a resize setting.
@@ -37,14 +38,15 @@ const negativeDaysSpecimen={id:negativeDays.id,themeId:negativeDays.id,variantId
 const monumentSpecimen={id:monument.id,themeId:monument.id,variantId:'default',name:monument.name,description:monument.description,collectionIds:['essentials'],deviceMode:'desktop',layoutStyle:'date-modules',ratioRange:[1.6,1.8],presets:['1920x1080','1920x1200','2560x1440','3840x2160'],preparationDays:false,defaultNameStyle:'compact'};
 const typeSpecimenSpecimen={id:typeSpecimen.id,themeId:typeSpecimen.id,variantId:'default',name:typeSpecimen.name,description:typeSpecimen.description,collectionIds:['editorial'],deviceMode:'desktop',layoutStyle:'date-modules',ratioRange:[1.6,1.8],presets:['1920x1080','1920x1200','2560x1440','3840x2160'],preparationDays:false,defaultNameStyle:'compact'};
 const gridTypeSpecimen={id:gridType.id,themeId:gridType.id,variantId:'default',name:gridType.name,description:gridType.description,collectionIds:['editorial'],deviceMode:'desktop',layoutStyle:'calendar',ratioRange:[1.6,1.8],presets:['1920x1080','1920x1200','2560x1440','3840x2160'],defaultNameStyle:'compact'};
+const numberFieldSpecimen={id:numberField.id,themeId:numberField.id,variantId:'default',name:numberField.name,description:numberField.description,collectionIds:['abstract'],deviceMode:'desktop',layoutStyle:'agenda',ratioRange:[1.6,1.8],presets:['1920x1080','1920x1200','2560x1440','3840x2160'],preparationDays:false,defaultNameStyle:'compact'};
 const allApproved=[...approvedEditions,...spiderEditions,...inkEditions,...mangaEditions,...cinemaEditions];
 export const approvedSpecimens=allApproved.map(e=>({id:e.id,themeId:e.id,variantId:'default',name:e.name,description:e.description,collectionIds:['special'],deviceMode:e.deviceMode,layoutStyle:e.layout??'calendar',ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[.4,.57]}));
-export const specimens=[...references,...graphicSpecimens,axonSpecimen,playbillSpecimen,negativeDaysSpecimen,monumentSpecimen,typeSpecimenSpecimen,gridTypeSpecimen];
+export const specimens=[...references,...graphicSpecimens,axonSpecimen,playbillSpecimen,negativeDaysSpecimen,monumentSpecimen,typeSpecimenSpecimen,gridTypeSpecimen,numberFieldSpecimen];
 let availableApproved=new Set(),availableGotham=new Set();
 function refreshAvailable(){
  const gotham=gothamPrototypes.filter(s=>availableGotham.has(editions.find(e=>e.id===s.themeId).art));
  const approved=approvedSpecimens.filter(s=>availableApproved.has(allApproved.find(e=>e.id===s.themeId).asset));
- specimens.splice(0,specimens.length,...references,...graphicSpecimens,axonSpecimen,playbillSpecimen,negativeDaysSpecimen,monumentSpecimen,typeSpecimenSpecimen,gridTypeSpecimen,...gotham,...approved);
+ specimens.splice(0,specimens.length,...references,...graphicSpecimens,axonSpecimen,playbillSpecimen,negativeDaysSpecimen,monumentSpecimen,typeSpecimenSpecimen,gridTypeSpecimen,numberFieldSpecimen,...gotham,...approved);
 }
 export function setApprovedAvailability(available){availableApproved=new Set(available);refreshAvailable();}
 export async function detectApprovedAssets(fetchAsset=fetch){

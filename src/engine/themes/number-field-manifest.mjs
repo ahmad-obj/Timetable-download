@@ -1,0 +1,1 @@
+export const manifest={id:'number-field',name:'Number Field',deviceMode:'desktop',collection:'abstract',description:'Numerical print composition',version:1,variants:['default'],capabilities:{layouts:['agenda'],compositions:['full','schedule-only']},preparationDays:false,defaultNameStyle:'compact'};
