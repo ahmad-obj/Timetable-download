@@ -5750,7 +5750,11 @@
     }
   ],
   "audit": {
-    "notes": [],
+    "notes": [
+      {
+        "text": "The source supplies no comprehensive cohort eligibility. Choose registered subjects manually; the three split lab courses retain their separate dates and program restrictions. The asterisk is preserved in sourceCode and raw."
+      }
+    ],
     "unparsedCells": [],
     "flaggedCount": 282
   }

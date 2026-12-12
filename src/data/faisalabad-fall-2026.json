@@ -5908,7 +5908,11 @@
     }
   ],
   "audit": {
-    "notes": [],
+    "notes": [
+      {
+        "text": "All 19 daily paper counts (91 AM, 95 PM) match the official exam-statistics table. Some printed student totals differ from the sum of the individual row student counts; preserve each source row and its printed count. No exam dates or slots were inferred from the student totals."
+      }
+    ],
     "unparsedCells": [],
     "flaggedCount": 0
   }
