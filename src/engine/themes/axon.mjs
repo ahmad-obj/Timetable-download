@@ -72,9 +72,9 @@ export const theme={...manifest,plan:nativePlan,
   const a=r.area,b=l.body;k.rect(0,0,r.W,r.H,P.paper);
   if(l.header){
    line(k,m,r.label,b.x,a.y+45,b.w*.65,44,P.ink,700);
-   if(r.subtitle)line(k,m,r.subtitle.toUpperCase(),b.x,a.y+67,b.w*.65,15,P.muted,700);
+   if(r.subtitle)line(k,m,r.subtitle.toUpperCase(),b.x,a.y+75,b.w*.65,15,P.muted,700);
    if(r.exams.length){const first=month(r.exams[0].date),last=month(r.exams.at(-1).date);line(k,m,first===last?first:first+' / '+last,b.x+b.w*.65,a.y+45,b.w*.35,20,P.purple,700,'right');}
-   k.rect(b.x,a.y+78,b.w,1,P.rule);
+   k.rect(b.x,a.y+84,b.w,1,P.rule);
   }
   k.calendar(()=>{
    if(!l.items.length){line(k,m,'Select your examinations',b.x,b.y+42,b.w,26,P.ink,700,'center');return;}
