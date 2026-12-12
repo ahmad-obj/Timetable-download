@@ -13,6 +13,7 @@ import {graphicEditions} from './themes/graphic-editions.mjs';
 import {manifest as axon} from './themes/axon-manifest.mjs';
 import {manifest as playbill} from './themes/playbill-manifest.mjs';
 import {manifest as negativeDays} from './themes/negative-days-manifest.mjs';
+import {manifest as monument} from './themes/monument-manifest.mjs';
 const registry=new Map([[swiss.id,{manifest:swiss,load:()=>import('./themes/swiss.mjs')}],[crimson.id,{manifest:crimson,load:()=>import('./themes/crimson.mjs')}] ]);
 for(const edition of editions) registry.set(edition.id,{manifest:edition,load:async()=>({theme:(await import('./themes/gotham.mjs')).makeGothamTheme(edition)})});
 // Print editions have a dedicated loader: never send their bases to the legacy palette renderer.
@@ -25,6 +26,7 @@ for(const edition of graphicEditions){
 registry.set(axon.id,{manifest:axon,load:()=>import('./themes/axon.mjs?v=2')});
 registry.set(playbill.id,{manifest:playbill,load:()=>import('./themes/playbill.mjs')});
 registry.set(negativeDays.id,{manifest:negativeDays,load:()=>import('./themes/negative-days.mjs?v=2')});
+registry.set(monument.id,{manifest:monument,load:()=>import('./themes/monument.mjs')});
 const approvedLoaders={
  ...Object.fromEntries(['arrakis','imperial-vector','event-horizon','orange-dystopia','neon-metropolis'].map(id=>[id,()=>import('./themes/approved/cinema.mjs').then(m=>m.makeCinema)])),
  ...Object.fromEntries(['solitude','joy-boy','dawn-of-freedom','city-of-tears','silksong'].map(id=>[id,()=>import('./themes/approved/manga.mjs').then(m=>m.makeManga)])),

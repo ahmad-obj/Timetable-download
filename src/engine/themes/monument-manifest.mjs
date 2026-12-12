@@ -1,0 +1,1 @@
+export const manifest={id:'monument',name:'Monument',deviceMode:'desktop',collection:'essentials',description:'Oversized monochrome numerals',version:1,variants:['default'],capabilities:{layouts:['date-modules'],compositions:['full','schedule-only']},preparationDays:false,defaultNameStyle:'compact'};
