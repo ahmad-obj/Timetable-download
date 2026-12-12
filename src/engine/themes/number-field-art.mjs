@@ -23,7 +23,7 @@ export function fieldRecipe(count,dates,box){
  const value=String(count).padStart(2,'0'),g=displayOutline(value,1,0);
  const s=Math.min(box.w/(g.right-g.left),box.h/(g.bottom-g.top));
  const w=(g.right-g.left)*s,h=(g.bottom-g.top)*s,x=box.x+(box.w-w)/2,y=box.y+(box.h-h)/2;
- const rings=flatten(g,s),step=Math.max(8,Math.min(w,h)/39,Math.sqrt(w*h/2800)),micro=step*.72;
+ const rings=flatten(g,s),step=Math.max(8,Math.min(w,h)/39,Math.sqrt(w*h/2800)),micro=step*.79;
  const pool=[...dates.map(d=>d.slice(-2)).join('')],rows=[];
  for(let row=0;row<Math.floor(h/step);row++){
   let str='';const cy=(row+.5)*step;
@@ -32,7 +32,7 @@ export function fieldRecipe(count,dates,box){
    const samples=[[0,0],[-.29,-.32],[.29,-.32],[-.29,.32],[.29,.32]];
    const n=samples.filter(([a,b])=>inside(rings,cx+a*step,cy+b*step)).length;
    if(n<2||cx+micro*.5>w){str+=' ';continue;}
-   const digit=pool[(row*37+col*19+(row*col)%17)%pool.length];str+=n>=4?digit:String.fromCharCode(65+Number(digit));
+   let seed=Math.imul(row+1,0x9e3779b1)^Math.imul(col+1,0x85ebca6b);seed=Math.imul(seed^(seed>>>16),0x7feb352d);seed=Math.imul(seed^(seed>>>15),0x846ca68b);const digit=pool[((seed^(seed>>>16))>>>0)%pool.length];str+=n>=4?digit:String.fromCharCode(65+Number(digit));
   }
   rows.push(str);
  }

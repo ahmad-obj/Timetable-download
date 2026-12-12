@@ -1,5 +1,5 @@
 import {manifest} from './number-field-manifest.mjs';
-import {fieldRecipe,fieldPaths} from './number-field-art.mjs';
+import {fieldRecipe,fieldPaths} from './number-field-art.mjs?v=2';
 import {CapacityError,fitExamBlock,timeLabel} from '../layout.mjs';
 import {displayName} from '../names.mjs';
 const P={paper:'#F5F0E6',red:'#D72E24',ink:'#1D1B18',muted:'#625C55',rule:'#C9BFB1',edge:'#F0A69A'};
@@ -10,7 +10,8 @@ const note=r=>[r.exams.some(flag)?'* Confirm registration':null,r.exams.some(war
 function fit(e,r,m,w,h,rescue,stacked){
  const requested=displayName(e,r.preferences.nameStyle),short=displayName(e,'short'),preferred=r.preferences.nameStyle==='compact'&&flag(e)?short:requested;
  for(const v of [...new Set(rescue?[preferred,short,...(e.code&&e.code!=='MANUAL'?[e.code]:[])]:[preferred])]){
-  const label=v+(flag(e)&&!v.includes(e.code)?' · '+e.code:'')+(flag(e)?' *':'')+(warn(e)?' †':'');
+  const clean=r.preferences.nameStyle==='compact'?v.replace(/\s+-\s+(lab)\b/gi,' $1'):v;
+  const label=clean+(flag(e)&&!v.includes(e.code)?' · '+e.code:'')+(flag(e)?' *':'')+(warn(e)?' †':'');
   const z=fitExamBlock(e,w,h,27,{...r,preferences:{...r.preferences,showTimes:stacked&&r.preferences.showTimes}},m,{label,floors:{title:16,time:12},spacing:5});
   if(z)return {...z,shortened:v!==requested};
  }
@@ -63,7 +64,7 @@ export const theme={...manifest,includeBodyHeight:true,plan:nativePlan,
     k.rect(x,y,w,1,P.rule);
     text(k,m,e.date.slice(-2),x,y+dateSize+4,rail-12,dateSize,P.red,700);
     const meta=month(e.date);
-    text(k,m,meta,x,y+dateSize+metaSize+8,rail-12,metaSize,P.muted,700);
+    text(k,m,meta,x,y+dateSize+metaSize+14,rail-12,metaSize,P.muted,700);
     let yy=y+Math.max(5,(h-z.h)/2),sx=x+rail;
     for(const v of z.lines){yy+=z.size;k.text(v,sx,yy,z.size,P.ink,700,subjectW);yy+=z.size*.23;}
     for(const v of stacked?z.times:[]){yy+=z.timeSize;k.text(v,sx,yy,z.timeSize,P.muted,400,subjectW);yy+=z.timeSize*.25;}
