@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {render} from '../src/engine/index.mjs';
+import {renderOverlay} from '../src/engine/custom-wallpaper.mjs';
+import {assertUniformRows,CapacityError} from '../src/engine/layout.mjs';
+import {specimensFor} from '../src/studio/catalog.mjs';
+import {numeralFit} from '../src/engine/themes/specimen-digits.mjs';
+const schedule=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url),'utf8')).exams;
+const m=(s,z)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*z,1);
+const input={themeId:'type-specimen',deviceMode:'desktop',dimensions:{width:1920,height:1080},schedule,label:'Final exams',subtitle:'BSCS–3J',preferences:{layoutStyle:'date-modules',nameStyle:'compact',composition:'full'}};
+test('all 30 digit-role combinations have bounded geometry',()=>{for(let role=0;role<3;role++)for(let d=0;d<10;d++){const {g,scale}=numeralFit(String(d),role,200,180);assert.ok(scale>0&&(g.right-g.left)*scale<=200.001&&(g.bottom-g.top)*scale<=180.001);}});
+test('editorial layout preserves every exam, all seven dates and same-day feature',async()=>{const s=await render(input,m);assertUniformRows(s.layout);assert.deepEqual(new Set(s.examIds),new Set(schedule.map(e=>e.id)));assert.equal(s.layout.items.length,7);assert.equal(s.layout.items.find(i=>i.day.date==='2026-12-19').blocks.length,2);assert.ok(s.layout.items.find(i=>i.day.date==='2026-12-19').feature);assert.equal(new Set(s.layout.items.map(i=>i.role)).size,3);for(const d of s.layout.items)assert.ok(s.svg.includes('aria-label="'+d.day.date+'"'));assert.ok(specimensFor('desktop').some(s=>s.id==='type-specimen'));assert.ok(!specimensFor('phone-lock').some(s=>s.id==='type-specimen'));});
+test('supported sizes, name styles, composition and time visibility',async()=>{for(const dimensions of [{width:960,height:600},{width:1920,height:1080},{width:1920,height:1200},{width:2560,height:1440},{width:3840,height:2160}])for(const nameStyle of ['short','compact','full'])for(const composition of ['full','schedule-only'])for(const showTimes of [true,false]){const s=await render({...input,dimensions,preferences:{...input.preferences,nameStyle,composition,showTimes}},m);assert.equal(s.examIds.length,8);assert.equal(s.layout.header===0,composition==='schedule-only');assert.equal(s.svg.includes('1:30–4:30 PM'),showTimes);assertUniformRows(s.layout);}});
+test('Studio reflow and date-only recoloring',async()=>{for(const frame of [null,{width:1300,height:740},{width:1100,height:850},{width:850,height:950}])for(const nameStyle of ['short','full']){const s=await renderOverlay({styleKey:'type-specimen:default',schedule,frame,heading:true,nameStyle,appearance:{date:'#AABBCC',subject:'#FFCC00'}},m);assert.equal(s.examIds.length,8);assert.ok(s.svg.includes('fill="#AABBCC" fill-rule="evenodd"'));if(frame){assert.equal(s.w,frame.width);assert.equal(s.h,frame.height);}}});
+test('capacity rejection never drops exams',async()=>{await assert.rejects(render({...input,schedule:Array.from({length:200},(_,i)=>({...schedule[0],id:'dense'+i}))},m),CapacityError);});
