@@ -26,7 +26,7 @@ function fit(e,r,m,w,h,preferred){
  return null;
 }
 function nativePlan(r,m){
- const a=r.area,full=r.preferences.composition==='full',header=full?90:0,margin=Math.min(22,a.w*.018),body={x:a.x+margin,y:a.y+header,w:a.w-margin*2,h:a.h-header},days=r.days.filter(d=>d.exams.length),n=days.length,footer=note(r)?25:0;
+ const a=r.area,full=r.preferences.composition==='full',header=full?90:0,margin=r.axonFrame?0:Math.min(22,a.w*.018),body={x:a.x+margin,y:a.y+header,w:a.w-margin*2,h:a.h-header},days=r.days.filter(d=>d.exams.length),n=days.length,footer=note(r)?25:0;
  if(!n)return {mode:'empty',header,footer,body,items:[],size:24};
  if(body.w<260||body.h<150)throw new CapacityError();
  // The approved seven-day composition is 4+3. More/fewer dates use balanced rows.
@@ -64,16 +64,16 @@ export const theme={...manifest,plan:nativePlan,
  reflow(r,m,frame){const heading=frame.heading?73:0,body={x:48,y:80+heading,w:frame.width-20,h:frame.height-18-heading};
   if(body.w<180||body.h<100)throw new CapacityError();
   const area={x:body.x,y:80,w:body.w,h:body.h+heading+42};
-  const l=nativePlan({...r,area:body,preferences:{...r.preferences,composition:'schedule-only'}},m);
+  const l=nativePlan({...r,axonFrame:true,area:body,preferences:{...r.preferences,composition:'schedule-only'}},m);
   // Studio crop uses the exact native body dimensions.
   r.area=area;r.W=Math.max(r.W,area.x+area.w+48);r.H=Math.max(r.H,area.y+area.h+48);return l;
  },
  compose(r,l,k,m){
   const a=r.area,b=l.body;k.rect(0,0,r.W,r.H,P.paper);
   if(l.header){
-   line(k,m,r.label,b.x,a.y+32,b.w*.65,44,P.ink,700);
-   if(r.subtitle)line(k,m,r.subtitle.toUpperCase(),b.x,a.y+60,b.w*.65,15,P.muted,700);
-   if(r.exams.length){const first=month(r.exams[0].date),last=month(r.exams.at(-1).date);line(k,m,first===last?first:first+' / '+last,b.x+b.w*.65,a.y+32,b.w*.35,20,P.purple,700,'right');}
+   line(k,m,r.label,b.x,a.y+45,b.w*.65,44,P.ink,700);
+   if(r.subtitle)line(k,m,r.subtitle.toUpperCase(),b.x,a.y+67,b.w*.65,15,P.muted,700);
+   if(r.exams.length){const first=month(r.exams[0].date),last=month(r.exams.at(-1).date);line(k,m,first===last?first:first+' / '+last,b.x+b.w*.65,a.y+45,b.w*.35,20,P.purple,700,'right');}
    k.rect(b.x,a.y+78,b.w,1,P.rule);
   }
   k.calendar(()=>{
