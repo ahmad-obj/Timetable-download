@@ -49,14 +49,14 @@ function nativePlan(r,m){
  }throw new CapacityError();
 }
 function text(k,m,v,x,y,w,size,c,weight=400,align='left'){if(!v)return;while(size>10&&m(v,size,weight)>w)size--;const ww=m(v,size,weight);if(ww>w)throw new CapacityError();k.text(v,align==='right'?x+w-ww:x,y,size,c,weight,w);}
-function register(k,value,x,y,w,h,reverse=false){
+function register(k,value,x,y,w,h,reverse=false,ghost=false){
  const g=displayOutline(value,1,0);if(!g)return;
  const s=Math.min((w-8)/(g.right-g.left),(h-8)/(g.bottom-g.top)),fit={g,scale:s},hh=(g.bottom-g.top)*s;
- drawOutline(k,fit,x+5,y+4,0,hh,reverse?P.ink:P.cyan);
- drawOutline(k,fit,x,y,0,hh,reverse?P.cyan:P.ink);
+ drawOutline(k,fit,x+5,y+4,0,hh,ghost?P.cyan:reverse?P.ink:P.cyan);
+ drawOutline(k,fit,x,y,0,hh,ghost?P.light:reverse?P.cyan:P.ink);
 }
 function target(k,x,y){
- const n=v=>Number(v.toFixed(3));k.circle(x,y,8,P.cyan);k.circle(x,y,5.5,P.paper);k.rect(x-13,y-.6,26,1.2,P.ink);k.rect(x-.6,y-13,1.2,26,P.ink);
+ k.circle(x,y,8,P.cyan);k.circle(x,y,5.5,P.paper);k.rect(x-13,y-.6,26,1.2,P.ink);k.rect(x-.6,y-13,1.2,26,P.ink);
 }
 export const theme={...manifest,includeBodyHeight:true,plan:nativePlan,
  reflow(r,m,frame){const heading=frame.heading?73:0,body={x:48,y:80+heading,w:frame.width-20,h:frame.height-18-heading};if(body.w<280||body.h<140)throw new CapacityError();const l=nativePlan({...r,area:body,preferences:{...r.preferences,composition:'schedule-only'}},m);r.area={x:body.x,y:80,w:body.w,h:body.h+heading+42};r.W=Math.max(r.W,r.area.x+r.area.w+48);r.H=Math.max(r.H,r.area.y+r.area.h+48);return l;},
@@ -67,6 +67,7 @@ export const theme={...manifest,includeBodyHeight:true,plan:nativePlan,
    if(r.subtitle)text(k,m,r.subtitle,a.x+a.w*.60,a.y+33,a.w*.37,17,P.muted,700,'right');
    target(k,a.x+a.w-13,a.y+21);
    k.rect(a.x,a.y+48,a.w,1,P.rule);
+   if(l.panels.length===2){const seam=l.panels[0].x+l.panels[0].w+l.gap/2;k.rect(seam-1,a.y+52,1,a.h-52-l.footer,P.rule,.55);k.rect(seam+1,a.y+52,1,a.h-52-l.footer,'#FAF7EE',.8);}
    for(const [i,p] of l.panels.entries()){
     const dates=l.items.filter(z=>z.col===i).map(z=>z.day.date),first=dates[0].slice(0,7),last=dates.at(-1).slice(0,7);
     const label=first===last?month(dates[0]).slice(0,3):month(dates[0]).slice(0,3)+' / '+month(dates.at(-1)).slice(0,3);
@@ -74,7 +75,7 @@ export const theme={...manifest,includeBodyHeight:true,plan:nativePlan,
     register(k,label,p.x,a.y+58,p.w-10,ht,i%2===1);
     // Spare lower page space carries a decorative year impression, only in full mode.
     const bottom=b.y+l.panelHead+p.count*l.rowHeight,space=b.y+b.h-l.footer-bottom;
-    if(space>150&&first===last){register(k,p.year,p.x+4,bottom+24,p.w-8,Math.min(space-35,170),true);}
+    if(space>180&&first===last){const ht=Math.min(space-42,232),g=displayOutline(p.year,1,0),s=Math.min((p.w-16)/(g.right-g.left),(ht-8)/(g.bottom-g.top)),actualH=(g.bottom-g.top)*s;register(k,p.year,p.x+4,bottom+(space-actualH)/2,p.w-8,ht,true,true);}
    }
   }
   k.calendar(()=>{
