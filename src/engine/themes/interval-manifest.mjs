@@ -1,0 +1,1 @@
+export const manifest={id:'interval',name:'Interval',deviceMode:'desktop',collection:'abstract',description:'Geometric rhythm in negative space',version:1,variants:['default'],capabilities:{layouts:['agenda'],compositions:['full','schedule-only']},preparationDays:false,defaultNameStyle:'compact'};
