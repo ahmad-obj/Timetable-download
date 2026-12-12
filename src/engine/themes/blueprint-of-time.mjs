@@ -1,5 +1,5 @@
 import {manifest} from './blueprint-of-time-manifest.mjs';
-import {exposure} from './blueprint-art.mjs';
+import {exposure} from './blueprint-art.mjs?v=2';
 import {CapacityError,fitExamBlock} from '../layout.mjs';
 import {displayName} from '../names.mjs';
 const P={blue:'#124A80',paper:'#F4F5E7',light:'#B5D4E5',active:'#235F8B',outside:'#9ABBD2',line:'#6696B6'};
@@ -60,7 +60,7 @@ export const theme={...manifest,includeBodyHeight:true,accentPaint:P.active,plan
    for(const i of l.items){if(i.hiddenDay)continue;const {day,x,y,w,h,blocks,active,ds,dateH}=i;
     if(active)k.rect(x,y,w,h,P.active);
     const ink=active?P.paper:day.outsideExamRange?P.outside:P.light;
-    text(k,m,day.date.slice(-2),x+pad,y+ds+4,w-pad*2,ds,ink,active?700:400);
+    text(k,m,day.date.slice(-2),x+pad,y+ds+4,w-pad*2,active?ds:Math.min(ds,day.outsideExamRange?20:24),ink,active?700:400);
     text(k,m,meta(day.date),x+pad,y+ds+21,w-pad*2,11,ink,700);
     let yy=y+dateH;
     for(const z of blocks){for(const v of z.lines){yy+=z.size;k.text(v,x+pad,yy,z.size,P.paper,700,w-pad*2);yy+=z.size*.23;}
