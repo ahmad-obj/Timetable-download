@@ -34,6 +34,8 @@ export function cohortOptions(exams) {
 /** Exact tuples only; ambiguous/missing eligibility must be confirmed. Never auto-select a lab subgroup. */
 export function recommend(exams,student) {
   const recommended=[], confirm=[], other=[];
+  if(student.mode==='manual')return {recommended,confirm,other:sortExams(exams)};
+  if(student.mode==='semester'){for(const e of sortExams(exams)){(e.cohorts.some(c=>c.program===student.program&&c.semester===student.semester)?recommended:other).push(e);}return {recommended,confirm,other};}
   for (const e of sortExams(exams)) {
     const matching=e.cohorts.filter(c=>c.program===student.program&&(c.batch===student.batch||c.batch==null)&&(c.section===student.section||c.section==null)&&(!c.group||!student.group||c.group===student.group));
     if (!matching.length) {other.push(e);continue;}
