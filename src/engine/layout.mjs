@@ -155,7 +155,7 @@ export function plan(r,measure){
 
 /** Row-based layouts must never change a row height to accommodate content. */
 export function assertUniformRows(layout){
-  if(!['calendar','agenda','split-agenda','date-modules'].includes(layout.mode))return;
+  if(!['calendar','agenda','split-agenda','date-modules','broadside'].includes(layout.mode))return;
   const rows=layout.items.filter(item=>!item.free);
   if(!rows.length||!Number.isFinite(layout.rowHeight)||layout.rowHeight<=0||rows.some(item=>!Number.isFinite(item.h)||Math.abs(item.h-layout.rowHeight)>.001))throw new Error('Theme layout must use equal-height rows');
 }

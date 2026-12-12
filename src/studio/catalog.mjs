@@ -6,6 +6,7 @@ import {spiderEditions} from '../engine/themes/approved/spider-manifests.mjs';
 import {approvedEditions} from '../engine/themes/approved-manifests.mjs';
 import {graphicEditions} from '../engine/themes/graphic-editions.mjs';
 import {manifest as axon} from '../engine/themes/axon-manifest.mjs';
+import {manifest as playbill} from '../engine/themes/playbill-manifest.mjs';
 // Collection and specimen metadata: renderer modules remain independent of gallery organization.
 export const collections=[{id:'essentials',name:'Essentials',description:'Simple, clear, made for every day.'},{id:'abstract',name:'Abstract & Generative',description:'Geometry, color and computation.'},{id:'editorial',name:'Editorial & Typography',description:'Type-led compositions.'},{id:'special',name:'Special Editions',description:'Original, individually directed artwork.'}];
 // A device family is an art-direction boundary, not a resize setting.
@@ -27,14 +28,15 @@ export const crimsonPrototype={id:'crimson-knight-desktop',themeId:'crimson-knig
 export const gothamPrototypes=editions.map(e=>({id:e.id+'-edition',themeId:e.id,variantId:'default',name:e.name,description:e.description,collectionIds:['special'],deviceMode:e.deviceMode,layoutStyle:'calendar',prototype:true,ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[0.4,0.57]}));
 export const graphicSpecimens=graphicEditions.map(e=>({id:e.id,themeId:e.id,variantId:'default',name:e.name,description:e.description,collectionIds:[e.collection],deviceMode:e.deviceMode,layoutStyle:'calendar',ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[.4,.57]}));
 const axonSpecimen={id:axon.id,themeId:axon.id,variantId:'default',name:axon.name,description:axon.description,collectionIds:['abstract'],deviceMode:'desktop',layoutStyle:'date-modules',ratioRange:[1.6,1.8],presets:['1920x1080','1920x1200','2560x1440','3840x2160'],preparationDays:false};
+const playbillSpecimen={id:playbill.id,themeId:playbill.id,variantId:'default',name:playbill.name,description:playbill.description,collectionIds:['editorial'],deviceMode:'desktop',layoutStyle:'broadside',ratioRange:[1.6,1.8],presets:['1920x1080','1920x1200','2560x1440','3840x2160'],preparationDays:false,defaultNameStyle:'compact'};
 const allApproved=[...approvedEditions,...spiderEditions,...inkEditions,...mangaEditions,...cinemaEditions];
 export const approvedSpecimens=allApproved.map(e=>({id:e.id,themeId:e.id,variantId:'default',name:e.name,description:e.description,collectionIds:['special'],deviceMode:e.deviceMode,layoutStyle:e.layout??'calendar',ratioRange:e.deviceMode==='desktop'?[1.6,2.5]:[.4,.57]}));
-export const specimens=[...references,...graphicSpecimens,axonSpecimen];
+export const specimens=[...references,...graphicSpecimens,axonSpecimen,playbillSpecimen];
 let availableApproved=new Set(),availableGotham=new Set();
 function refreshAvailable(){
  const gotham=gothamPrototypes.filter(s=>availableGotham.has(editions.find(e=>e.id===s.themeId).art));
  const approved=approvedSpecimens.filter(s=>availableApproved.has(allApproved.find(e=>e.id===s.themeId).asset));
- specimens.splice(0,specimens.length,...references,...graphicSpecimens,axonSpecimen,...gotham,...approved);
+ specimens.splice(0,specimens.length,...references,...graphicSpecimens,axonSpecimen,playbillSpecimen,...gotham,...approved);
 }
 export function setApprovedAvailability(available){availableApproved=new Set(available);refreshAvailable();}
 export async function detectApprovedAssets(fetchAsset=fetch){

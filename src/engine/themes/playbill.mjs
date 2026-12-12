@@ -56,11 +56,11 @@ export const theme={...manifest,outlinedText:true,plan:nativePlan,
   const a=r.area,b=l.body;k.rect(0,0,r.W,r.H,P.ink);
   if(l.header){
    const sw=l.spine+a.x*.55;k.rect(0,0,sw,r.H,P.yellow);
-   const value=r.label.toUpperCase(),len=a.h-56,th=Math.min(sw*.57,105),fit=chooseOutline(value,len,th,0,0);
+   const value=r.label.toUpperCase(),len=a.y+a.h-57,th=Math.min(sw*.57,105),fit=chooseOutline(value,len,th,0,0);
    // Rotate the original outline as a unit. A non-Latin custom heading falls back to a safe horizontal label.
    if(fit)drawOutline(k,fit,0,(sw-th)/2,len,th,P.ink,true,value);
    else text(k,m,r.label,a.x,a.y+24,Math.max(30,sw-a.x-4),16,P.ink,700);
-   if(r.subtitle)text(k,m,r.subtitle,a.x*.30,r.H-39,sw-a.x*.60,17,P.ink,700);
+   if(r.subtitle)text(k,m,r.subtitle,a.x,a.y+a.h-8,sw-a.x-8,17,P.ink,700);
   }
   k.calendar(()=>{
    if(!l.items.length){text(k,m,'Select your examinations',b.x,b.y+36,b.w,28,P.paper,700);return;}

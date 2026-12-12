@@ -1,0 +1,2 @@
+# Playbill Broadside — native implementation
+Approved A. Independent broadside planner, true width outline cuts, alternate yellow/ivory slants, accurate dates/times/codes, chronological bands, adaptive display fitting and Studio reflow. Desktop 16:9 and 16:10 only; preparation days do not apply. Non-Latin/unsupported outline characters use measured live text. No external font or image requests. Axon retained. Verification in progress; main unchanged.

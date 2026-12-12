@@ -1,5 +1,5 @@
 // Layout is a design decision; composition controls the visible heading.
-export const LAYOUT_STYLES=Object.freeze(['auto','calendar','agenda','split-agenda','date-modules']);
+export const LAYOUT_STYLES=Object.freeze(['auto','calendar','agenda','split-agenda','date-modules','broadside']);
 export const COMPOSITIONS=Object.freeze(['full','schedule-only']);
 export function assertThemeCapabilities(manifest){
  const c=manifest?.capabilities;
