@@ -18,6 +18,7 @@ import {manifest as typeSpecimen} from './themes/type-specimen-manifest.mjs';
 import {manifest as gridType} from './themes/grid-type-manifest.mjs';
 import {manifest as numberField} from './themes/number-field-manifest.mjs';
 import {manifest as brokenGrid} from './themes/broken-grid-manifest.mjs';
+import {manifest as timeFold} from './themes/time-fold-manifest.mjs';
 const registry=new Map([[swiss.id,{manifest:swiss,load:()=>import('./themes/swiss.mjs')}],[crimson.id,{manifest:crimson,load:()=>import('./themes/crimson.mjs')}] ]);
 for(const edition of editions) registry.set(edition.id,{manifest:edition,load:async()=>({theme:(await import('./themes/gotham.mjs')).makeGothamTheme(edition)})});
 // Print editions have a dedicated loader: never send their bases to the legacy palette renderer.
@@ -35,6 +36,7 @@ registry.set(typeSpecimen.id,{manifest:typeSpecimen,load:()=>import('./themes/ty
 registry.set(gridType.id,{manifest:gridType,load:()=>import('./themes/grid-type.mjs?v=2')});
 registry.set(numberField.id,{manifest:numberField,load:()=>import('./themes/number-field.mjs?v=2')});
 registry.set(brokenGrid.id,{manifest:brokenGrid,load:()=>import('./themes/broken-grid.mjs?v=2')});
+registry.set(timeFold.id,{manifest:timeFold,load:()=>import('./themes/time-fold.mjs')});
 const approvedLoaders={
  ...Object.fromEntries(['arrakis','imperial-vector','event-horizon','orange-dystopia','neon-metropolis'].map(id=>[id,()=>import('./themes/approved/cinema.mjs').then(m=>m.makeCinema)])),
  ...Object.fromEntries(['solitude','joy-boy','dawn-of-freedom','city-of-tears','silksong'].map(id=>[id,()=>import('./themes/approved/manga.mjs').then(m=>m.makeManga)])),

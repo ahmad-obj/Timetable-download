@@ -1,0 +1,1 @@
+export const manifest={id:'time-fold',name:'Time Fold',deviceMode:'desktop',collection:'abstract',description:'Rhythm of examination intervals',version:1,variants:['default'],capabilities:{layouts:['date-modules'],compositions:['full','schedule-only']},preparationDays:false,defaultNameStyle:'compact'};
