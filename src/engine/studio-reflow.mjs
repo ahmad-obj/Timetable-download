@@ -4,6 +4,7 @@ import {pixelMeasure} from './themes/approved/pixel-glyphs.mjs';
 // Work in a new coordinate system, not a non-uniform SVG transform. Every
 // box is redrawn and every name/time is measured against its new width.
 export function reflowNative(r,m,native,frame,requested){
+ if(native.reflow)return native.reflow(r,m,frame);
  const original=native.plan?native.plan(r,m,plan):plan(r,m);
  const heading=frame.heading?73:0,body={x:48,y:80+heading,w:frame.width-20,h:frame.height-18-heading};
  if(body.w<180||body.h<100)throw new CapacityError();

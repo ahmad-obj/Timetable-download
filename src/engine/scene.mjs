@@ -19,6 +19,8 @@ export function createScene(input,theme,measure,assets={}){
     rect(x,y,w,h,fill,opacity=1){if(w<0||h<0)throw new Error('Negative dimensions');nodes.push(`<rect x="${num(x)}" y="${num(y)}" width="${num(w)}" height="${num(h)}" fill="${paint(fill)}"${opacity===1?'':` opacity="${alpha(opacity)}"`}/>`);},
     circle(x,y,rad,fill){if(rad<0)throw new Error('Negative radius');nodes.push(`<circle cx="${num(x)}" cy="${num(y)}" r="${num(rad)}" fill="${paint(fill)}"/>`);},
     path(d,fill,opacity=1){nodes.push(`<path d="${validPath(d)}" fill="${paint(fill)}"${opacity===1?'':` opacity="${alpha(opacity)}"`}/>`);},
+    // Original date glyphs use even-odd contours and a validated fine outline.
+    glyphPath(d,fill,stroke=null,width=0){if(!Number.isFinite(width)||width<0||width>20)throw Error('Invalid glyph outline');nodes.push('<path d="'+validPath(d)+'" fill="'+(fill==='none'?'none':paint(fill))+'" fill-rule="evenodd"'+(stroke?' stroke="'+paint(stroke)+'" stroke-width="'+num(width)+'" stroke-linejoin="round"':'')+'/>');},
     gradientRect(x,y,w,h,top,bottom){const id='theme-gradient-'+(++clipId);if(w<=0||h<=0)throw Error('Invalid gradient dimensions');nodes.push(`<defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${paint(top)}"/><stop offset="1" stop-color="${paint(bottom)}"/></linearGradient></defs><rect x="${num(x)}" y="${num(y)}" width="${num(w)}" height="${num(h)}" fill="url(#${id})"/>`);},
     clip(d,draw){const id='theme-clip-'+(++clipId);nodes.push(`<defs><clipPath id="${id}" clipPathUnits="userSpaceOnUse"><path d="${validPath(d)}"/></clipPath></defs><g clip-path="url(#${id})">`);draw();nodes.push('</g>');},
     image(uri,x,y,w,h,{fit='contain',align='center',opacity=1}={}){

@@ -1,0 +1,1 @@
+export const manifest={id:'axon',name:'Axon',deviceMode:'desktop',collection:'abstract',description:'Architectural date numerals',version:1,variants:['default'],capabilities:{layouts:['date-modules'],compositions:['full','schedule-only']},preparationDays:false};

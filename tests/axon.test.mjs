@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {render} from '../src/engine/index.mjs';
+import {specimensFor} from '../src/studio/catalog.mjs';
+import {renderOverlay} from '../src/engine/custom-wallpaper.mjs';
+const schedule=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url),'utf8')).exams;
+const measure=(s,z)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*z,1);
+const renderAxon=(dimensions={width:1920,height:1080},preferences={},exams=schedule)=>render({themeId:'axon',deviceMode:'desktop',dimensions,schedule:exams,label:'Final exams',subtitle:'BSCS–3J',preferences:{layoutStyle:'date-modules',nameStyle:'compact',...preferences}},measure);
+test('Axon is a desktop-only date-module composition',async()=>{const s=await renderAxon();assert.equal(s.mode,'date-modules');assert.deepEqual(s.layout.items.reduce((a,i)=>(a[i.row]=(a[i.row]??0)+1,a),[]),[4,3]);assert.equal(s.examIds.length,8);assert.equal(s.layout.items.find(i=>i.day.date==='2026-12-19').blocks.length,2);assert.ok(s.svg.includes('fill-rule="evenodd"'));assert.ok(s.svg.includes('13:30–16:30'));assert.ok(s.svg.includes('2027'));assert.ok(specimensFor('desktop').some(s=>s.id==='axon'));assert.ok(!specimensFor('phone-lock').some(s=>s.id==='axon'));});
+test('Axon preferences and schedules',async()=>{for(const dimensions of [{width:1920,height:1080},{width:1920,height:1200},{width:2560,height:1440},{width:3840,height:2160},{width:960,height:600}])for(const nameStyle of ['short','compact','full'])for(const composition of ['full','schedule-only']){const s=await renderAxon(dimensions,{nameStyle,composition});assert.deepEqual(new Set(s.examIds),new Set(schedule.map(e=>e.id)));assert.equal(s.layout.header===0,composition==='schedule-only');}const hidden=await renderAxon(undefined,{showTimes:false});assert.ok(!hidden.svg.includes('13:30–16:30'));for(const subset of [[],schedule.slice(0,1),schedule.slice(0,4),schedule.toReversed()]){const s=await renderAxon(undefined,{},subset);assert.equal(s.examIds.length,subset.length);} });
+test('Studio preserves all numeral inks on native reflow',async()=>{const s=await renderOverlay({styleKey:'axon:default',schedule,frame:{width:1300,height:740},appearance:{accent:'#FF0000'},heading:true},measure);assert.equal(s.examIds.length,8);assert.equal(s.mode,'date-modules');assert.ok(s.svg.includes('#51449A'));assert.ok(s.svg.includes('#0B9C88'));assert.ok(s.svg.includes('fill-rule="evenodd"'));});
