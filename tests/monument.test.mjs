@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {render} from '../src/engine/index.mjs';
+import {renderOverlay} from '../src/engine/custom-wallpaper.mjs';
+import {assertUniformRows} from '../src/engine/layout.mjs';
+import {specimensFor} from '../src/studio/catalog.mjs';
+const schedule=JSON.parse(readFileSync(new URL('./bcs-3j.fixture.json',import.meta.url),'utf8')).exams;
+const m=(s,z)=>[...s].reduce((n,c)=>n+(/[ilI.,: ]/.test(c)?.3:/[MW]/.test(c)?.9:.58)*z,1);
+const input={themeId:'monument',deviceMode:'desktop',dimensions:{width:1920,height:1080},schedule,label:'Final exams',subtitle:'BSCS–3J',preferences:{layoutStyle:'date-modules',nameStyle:'compact',composition:'full'}};
+test('Monument groups occupied dates by month and retains the year transition',async()=>{const s=await render(input,m);assert.equal(s.mode,'date-modules');assertUniformRows(s.layout);assert.deepEqual(new Set(s.examIds),new Set(schedule.map(e=>e.id)));assert.deepEqual(s.layout.panels.map(p=>p.key),['2026-12','2027-01']);assert.equal(s.layout.items.length,7);assert.equal(s.layout.items.find(i=>i.day.date==='2026-12-19').blocks.length,2);assert.ok(s.svg.includes('December 2026')&&s.svg.includes('January 2027')&&s.svg.includes('SS1022'));assert.ok(specimensFor('desktop').some(s=>s.id==='monument'));assert.ok(!specimensFor('phone-lock').some(s=>s.id==='monument'));});
+test('Monument dimensions, names, composition and time visibility',async()=>{for(const dimensions of [{width:960,height:600},{width:1920,height:1080},{width:1920,height:1200},{width:2560,height:1440},{width:3840,height:2160}])for(const nameStyle of ['short','compact','full'])for(const composition of ['full','schedule-only'])for(const showTimes of [true,false]){const s=await render({...input,dimensions,preferences:{...input.preferences,nameStyle,composition,showTimes}},m);assert.equal(s.examIds.length,8);assert.equal(s.layout.header===0,composition==='schedule-only');assertUniformRows(s.layout);assert.equal(s.svg.includes('1:30–4:30 PM'),showTimes);}});
+test('Monument Studio frame reflow',async()=>{for(const frame of [null,{width:1300,height:740},{width:1100,height:850},{width:850,height:950}])for(const nameStyle of ['compact','full']){const s=await renderOverlay({styleKey:'monument:default',schedule,frame,heading:true,nameStyle},m);assert.equal(s.examIds.length,8);assert.equal(s.mode,'date-modules');if(frame){assert.equal(s.w,frame.width);assert.equal(s.h,frame.height);}}});
