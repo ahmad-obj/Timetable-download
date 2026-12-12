@@ -1,0 +1,1 @@
+export const manifest={id:'broken-grid',name:'Broken Grid',deviceMode:'desktop',collection:'editorial',description:'Fragmented Swiss print typography',version:1,variants:['default'],capabilities:{layouts:['split-agenda'],compositions:['full','schedule-only']},preparationDays:false,defaultNameStyle:'compact'};
