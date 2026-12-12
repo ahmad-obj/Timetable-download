@@ -1,5 +1,5 @@
 import {manifest} from './time-fold-manifest.mjs';
-import {drawFolds} from './time-fold-art.mjs';
+import {drawFolds} from './time-fold-art.mjs?v=2';
 import {CapacityError,fitExamBlock} from '../layout.mjs';
 import {displayName} from '../names.mjs';
 const P={paper:'#EDE6D3',ink:'#28221F',red:'#B73B31',muted:'#68564D',rule:'#B8AA98'};
@@ -17,7 +17,7 @@ function fit(e,r,m,w,h,rescue,preferred){
 function nativePlan(r,m){
  const a=r.area,full=r.preferences.composition==='full',days=r.days.filter(d=>d.exams.length),n=days.length,footer=note(r)?31:0;
  if(!n)return {mode:'empty',header:full?80:0,footer:0,body:{...a},items:[]};
- for(const rescue of [false,true])for(const header of full?[Math.min(310,a.h*.345),Math.min(240,a.h*.27),150]:[0]){
+ for(const rescue of [false,true])for(const header of full?[Math.min(342,a.h*.38),Math.min(240,a.h*.27),150]:[0]){
   const body={x:a.x,y:a.y+header,w:a.w,h:a.h-header},ideal=Math.max(1,Math.ceil(n/(body.w>=1300?4:body.w>=900?3:2)));
   const choices=[...new Set([ideal,...Array.from({length:Math.min(n,10)},(_,i)=>i+1).sort((a,b)=>Math.abs(a-ideal)-Math.abs(b-ideal))])];
   for(const rows of choices){
@@ -27,7 +27,7 @@ function nativePlan(r,m){
    for(let row=0;row<rows&&ok;row++){
     const group=days.slice(at,at+counts[row]),weights=group.map(d=>d.exams.length>1?1.43:1),sum=weights.reduce((a,b)=>a+b,0);let x=body.x;
     for(const [col,day] of group.entries()){
-     const w=body.w*weights[col]/sum,y=body.y+row*(rh+gapY),pad=18,ds=Math.min(66,Math.floor(rh*.25)),ms=14,contentY=ds+43;
+     const w=body.w*weights[col]/sum,y=body.y+row*(rh+gapY),pad=18,ds=Math.min(66,Math.floor(rh*.25)),ms=14,contentY=ds+51;
      if(w<175||rh-contentY<30||m(month(day.date),ms,700)>w-pad*2){ok=false;break;}
      const blocks=day.exams.map(e=>fit(e,r,m,w-pad*2,(rh-contentY-7)/day.exams.length,rescue,day.exams.length>1?24:30));
      if(blocks.some(b=>!b)){ok=false;break;}
@@ -46,7 +46,7 @@ export const theme={...manifest,includeBodyHeight:true,plan:nativePlan,
   if(l.header){
    text(k,m,r.label,a.x,a.y+43,a.w*.60,40,P.ink,700);
    if(r.subtitle)text(k,m,r.subtitle,a.x+a.w*.60,a.y+43,a.w*.40,20,P.ink,700,'right');
-   if(l.items.length){const dates=l.items.map(i=>i.day.date);drawFolds(k,dates,{x:a.x,y:a.y+57,w:a.w,h:l.header-69});}
+   if(l.items.length){const dates=l.items.map(i=>i.day.date);const art=drawFolds(k,dates,{x:a.x,y:a.y+57,w:a.w,h:l.header-69});for(const v of art.labels){const label=v.free+' free day'+(v.free===1?'':'s'),size=13,ww=m(label,size,700);if(ww+16<=v.w&&l.header>=210)text(k,m,label,v.x-ww/2,v.y+size*.32,ww+.01,size,P.muted,700);}}
   }
   k.calendar(()=>{
    if(!l.items.length){text(k,m,'Select your examinations',b.x,b.y+l.header+35,b.w,26,P.ink,700);return;}
@@ -54,7 +54,7 @@ export const theme={...manifest,includeBodyHeight:true,plan:nativePlan,
     const {x,y,w,h,day,blocks,pad,ds,ms,contentY}=i;
     k.rect(x,y,w,2,P.red);if(i.col)k.rect(x,y,1,h,P.rule);
     text(k,m,day.date.slice(-2),x+pad,y+ds+9,w-pad*2,ds,P.red,700);
-    text(k,m,week(day.date)+' / '+month(day.date),x+pad,y+ds+32,w-pad*2,ms,P.muted,700);
+    text(k,m,week(day.date)+' / '+month(day.date),x+pad,y+ds+39,w-pad*2,ms,P.muted,700);
     let yy=y+contentY;
     for(const z of blocks){
      for(const v of z.lines){yy+=z.size;k.text(v,x+pad,yy,z.size,P.ink,700,w-pad*2);yy+=z.size*.23;}
