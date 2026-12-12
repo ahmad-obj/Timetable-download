@@ -57,7 +57,7 @@ export const theme={...manifest,fontFamily:'Georgia, Times New Roman, serif',
   const a=r.area,b=l.grid??l.body;k.rect(0,0,r.W,r.H,P.paper);
   if(l.header){
    const y=a.y,h=l.header;
-   text(k,m,r.label,a.x,y+Math.min(66,h*.54),a.w*.66,Math.min(72,h*.53),P.ink,400);
+   text(k,m,r.label,a.x,y+Math.min(75,h*.60),a.w*.66,Math.min(72,h*.53),P.ink,400);
    if(r.subtitle)text(k,m,r.subtitle.toUpperCase(),a.x,y+h-14,a.w*.61,17,P.muted,700);
    if(r.exams.length){const start=date(r.exams[0].date),end=date(r.exams.at(-1).date),range=start===end?start:start+' — '+end;
     text(k,m,range,a.x+a.w*.57,y+h-14,a.w*.43,19,P.ink,400,'right');}
