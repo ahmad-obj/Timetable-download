@@ -13,7 +13,8 @@ function fit(e,r,m,w,h,preferred,rescue){
  const requested=displayName(e,r.preferences.nameStyle),short=displayName(e,'short'),marks=(flag(e)?' *':'')+(warn(e)?' †':'');
  const labels=rescue?[requested,short,...(e.code&&e.code!=='MANUAL'?[e.code]:[])]:[r.preferences.nameStyle==='compact'&&flag(e)?short:requested];
  for(const v of [...new Set(labels)]){
-  const label=v+(flag(e)&&!v.includes(e.code)?' · '+e.code:'')+marks;
+  const clean=r.preferences.nameStyle==='compact'?v.replace(/\s+-\s+(lab)\b/gi,' $1'):v;
+  const label=clean+(flag(e)&&!v.includes(e.code)?' · '+e.code:'')+marks;
   const z=fitExamBlock(e,w,h,preferred,r,m,{label,floors:rescue?{title:12,time:10}:{title:16,time:13},spacing:4});if(z)return {...z,shortened:v!==requested};
  }
  return null;
@@ -31,8 +32,9 @@ function nativePlan(r,m){
    const items=[];let ok=true;
    for(const [i,day] of r.days.entries()){
     const x=body.x+(i%7)*cw,y=body.y+weekhead+Math.floor(i/7)*rh;
-    const glyph=modularGlyphs(day.date.slice(-2),cw-pad*2-3,numeralH);
-    const active=day.exams.length>0,tagW=active?glyph.width+10:glyph.width;
+    const active=day.exams.length>0;
+    const glyph=modularGlyphs(day.date.slice(-2),cw-pad*2-3,active?numeralH:Math.min(numeralH,day.outsideExamRange?20:27));
+    const tagW=active?glyph.width+10:glyph.width;
     const mw=cw-pad*2-tagW-8,ms=m(meta(day.date),12,700)<=mw?12:10;
     if(m(meta(day.date),ms,700)>mw){ok=false;break;}
     const blocks=day.exams.map(e=>fit(e,r,m,cw-pad*2,budget/day.exams.length,day.exams.length>1?18:24,rescue));
@@ -48,7 +50,7 @@ function text(k,m,v,x,y,w,size,c,weight=400,align='left',floor=10){
  if(!v)return;while(size>floor&&m(v,size,weight)>w)size--;const ww=m(v,size,weight);if(ww>w)throw new CapacityError();
  k.text(v,align==='right'?x+w-ww:x,y,size,c,weight,w);
 }
-export const theme={...manifest,outlinedText:true,dateOutline:true,includeBodyHeight:true,plan:nativePlan,
+export const theme={...manifest,outlinedText:true,dateOutline:true,includeBodyHeight:true,accentPaint:P.accent,plan:nativePlan,
  reflow(r,m,frame){const heading=frame.heading?73:0,body={x:48,y:80+heading,w:frame.width-20,h:frame.height-18-heading};if(body.w<602||body.h<140)throw new CapacityError();const l=nativePlan({...r,area:body,preferences:{...r.preferences,composition:'schedule-only'}},m);
  r.area={x:body.x,y:80,w:body.w,h:body.h+heading+42};r.W=Math.max(r.W,r.area.x+r.area.w+48);r.H=Math.max(r.H,r.area.y+r.area.h+48);return l;},
  compose(r,l,k,m){
@@ -77,7 +79,7 @@ export const theme={...manifest,outlinedText:true,dateOutline:true,includeBodyHe
     const gx=x+pad+(active?5:0),gy=y+7+(numeralH-glyph.height)/2;
     if(active)k.rect(x+pad,y+4,tagW,numeralH+6,P.accent);
     drawModular(k,glyph,gx,gy,active?P.ink:day.outsideExamRange?P.faint:P.muted,day.date);
-    text(k,m,meta(day.date),x+pad+tagW+8,y+7+numeralH*.72,w-pad*2-tagW-8,ms,active?P.ink:P.muted,700);
+    text(k,m,meta(day.date),x+pad+tagW+8,y+7+numeralH*.72,w-pad*2-tagW-8,ms,active?P.ink:day.outsideExamRange?P.faint:P.muted,700);
     let yy=y+dateH;
     for(const z of blocks){for(const v of z.lines){yy+=z.size;k.text(v,x+pad,yy,z.size,P.ink,700,w-pad*2);yy+=z.size*.23;}
      for(const v of z.times){yy+=z.timeSize;k.text(v,x+pad,yy,z.timeSize,P.muted,400,w-pad*2);yy+=z.timeSize*.25;}

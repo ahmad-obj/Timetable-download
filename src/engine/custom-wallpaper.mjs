@@ -24,7 +24,7 @@ export async function renderOverlay({styleKey,schedule,subtitle='',nameStyle='sh
  for(const key of ['rect','circle','path','glyphPath','gradientRect','image','text','exam','clip'])gated[key]=(...args)=>{if(!inside)return;if(key==='image')return;
   if(key==='text'){headingColor??=args[4];const value=args[0],isTime=l.items.some(i=>i.blocks?.some(b=>b.times.includes(value))),isSubject=l.items.some(i=>i.blocks?.some(b=>b.lines.includes(value)));const role=isTime?'time':isSubject?'subject':'date';if(appearance[role])args[4]=color(appearance[role]);else if(override)args[4]=override;}
   if(key==='glyphPath'&&native.outlinedText&&args[4]){headingColor??=args[1];const role=native.dateOutline?'date':'subject';if(appearance[role])args[1]=color(appearance[role]);else if(override)args[1]=override;}
-  if(key==='rect'&&appearance.accent&&args[2]>28&&args[3]>28)args[4]=color(appearance.accent);
+  if(key==='rect'&&appearance.accent&&(native.accentPaint?args[4]===native.accentPaint:args[2]>28&&args[3]>28))args[4]=color(appearance.accent);
   if(key==='rect'&&(args[2]<=5||args[3]<=5)&&Number.isFinite(appearance.lineWeight)){const dim=args[2]<=args[3]?2:3;args[dim]*=clamp(appearance.lineWeight,.25,3);}
   if(key==='rect'&&(args[2]<=5||args[3]<=5)&&appearance.rule)args[4]=color(appearance.rule);
   if(key==='rect'&&(args[2]<=5||args[3]<=5)&&Number.isFinite(appearance.lineOpacity))args[5]=(args[5]??1)*clamp(appearance.lineOpacity,0,1);

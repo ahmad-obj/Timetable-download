@@ -30,7 +30,7 @@ registry.set(playbill.id,{manifest:playbill,load:()=>import('./themes/playbill.m
 registry.set(negativeDays.id,{manifest:negativeDays,load:()=>import('./themes/negative-days.mjs?v=2')});
 registry.set(monument.id,{manifest:monument,load:()=>import('./themes/monument.mjs?v=2')});
 registry.set(typeSpecimen.id,{manifest:typeSpecimen,load:()=>import('./themes/type-specimen.mjs?v=2')});
-registry.set(gridType.id,{manifest:gridType,load:()=>import('./themes/grid-type.mjs')});
+registry.set(gridType.id,{manifest:gridType,load:()=>import('./themes/grid-type.mjs?v=2')});
 const approvedLoaders={
  ...Object.fromEntries(['arrakis','imperial-vector','event-horizon','orange-dystopia','neon-metropolis'].map(id=>[id,()=>import('./themes/approved/cinema.mjs').then(m=>m.makeCinema)])),
  ...Object.fromEntries(['solitude','joy-boy','dawn-of-freedom','city-of-tears','silksong'].map(id=>[id,()=>import('./themes/approved/manga.mjs').then(m=>m.makeManga)])),
