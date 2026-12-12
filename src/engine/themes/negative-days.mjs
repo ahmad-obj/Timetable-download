@@ -1,5 +1,5 @@
 import {manifest} from './negative-days-manifest.mjs';
-import {coastalScreen} from './negative-days-art.mjs';
+import {coastalScreen} from './negative-days-art.mjs?v=2';
 import {CapacityError,fitExamBlock} from '../layout.mjs';
 import {displayName} from '../names.mjs';
 const P={paper:'#DADCD3',active:'#F2F0E6',outside:'#CFD2C8',ink:'#24382F',muted:'#53625A',art:'#273D34',rule:'#78857B'};

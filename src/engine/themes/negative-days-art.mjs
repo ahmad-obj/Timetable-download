@@ -11,26 +11,26 @@ export function coast(u,v){
  // View across a misty bay: low cloud, distant promontories, layered water,
  // wind-blown foam and a near headland. All tones are original procedural values.
  const cloud=fbm(u*6.2+2,v*10.5+9),fine=fbm(u*47,v*52);
- let ink=.10+.38*smooth(.31,.77,cloud)*(.8+.2*Math.cos(v*11))+.055*(fine-.5);
+ let ink=.018+.34*smooth(.38,.76,cloud)*(.72+.28*Math.cos(v*11))+.045*(fine-.5);
  const horizon=.46+.006*Math.sin(u*4);
- const far=ridge(u,.423,.13,7.0,31);
- if(v>far&&v<horizon)ink=.47+.14*fbm(u*17,v*20);
- const near=ridge(u,.407,.24,4.6,8)+.10*smooth(.05,.52,u);
- if(u<.43&&v>near&&v<horizon+.022)ink=.69+.14*fbm(u*24,v*28);
+ const far=ridge(u,.365,.23,5.2,31)+.075*smooth(.45,.80,u);
+ if(v>far&&v<horizon)ink=.60+.22*fbm(u*17,v*20);
+ const near=ridge(u,.308,.28,4.6,8)+.20*smooth(.05,.48,u);
+ if(u<.43&&v>near&&v<horizon+.022)ink=.79+.14*fbm(u*24,v*28);
  if(v>=horizon){
   const z=(v-horizon)/(1-horizon),perspective=1/(.16+z);
   const wave=Math.sin(34*Math.log(1+z*5)+4*noise(u*8,z*5)+.9*Math.sin(u*34));
   const ripple=Math.sin(90*Math.log(1+z*4)+3*noise(u*17,z*9));
   const patch=fbm(u*10,z*12),glare=Math.exp(-(((u-.72)*(.9+perspective)*2.5)**2));
-  ink=.36+.23*z+.16*(patch-.5)+.12*wave+.07*ripple-.15*glare*(1-z*.6);
+  ink=.43+.34*z+.25*(patch-.5)+.16*wave+.09*ripple-.23*glare*(1-z*.6);
   if(wave>.79)ink-=.18*(.4+.6*patch);
   const beach=.77+.18*u+.075*Math.sin(u*5.9+1.7)+.11*(fbm(u*11,23)-.5);
-  const headland=.61+.48*smooth(0,.39,u)+.10*(fbm(u*12,17)-.5);
+  const headland=.54+.55*smooth(0,.40,u)+.16*(fbm(u*12,17)-.5);
   const bank=Math.min(beach,headland);
   if(v>bank){ink=.77+.15*(fbm(u*33,v*45)-.5)+.10*fine;if(v-bank<.015)ink=.42+.16*fine;}
   if(v>bank+.07&&u<.36){const grain=fbm(u*85,v*70);ink+=.15*(grain-.5);}
  }
- return clamp(ink,.045,.91);
+ return clamp(ink,.005,.98);
 }
 const f=n=>String(Number(n.toFixed(2)));
 // Round print dots rather than independent noisy pixels. All cells use the
@@ -50,7 +50,7 @@ export function coastalScreen(cell,field,knockout,step=6){
    if(px-rad<x+1||px+rad>x+w-1||py-rad<y+1||py+rad>y+h-1)continue;
    if(px+rad>knockout.x&&px-rad<knockout.x+knockout.w&&py+rad>knockout.y&&py-rad<knockout.y+knockout.h)continue;
    // A circular mark with 2 arc segments, batched into one safe SVG path.
-   if(rad<.3)continue;
+   if(shade<.045||rad<.3)continue;
    const a=f(rad),diam=f(rad*2);
    path+='M '+f(px-rad)+' '+f(py)+' a '+a+' '+a+' 0 1 0 '+diam+' 0 a '+a+' '+a+' 0 1 0 -'+diam+' 0 Z ';
    count++;
