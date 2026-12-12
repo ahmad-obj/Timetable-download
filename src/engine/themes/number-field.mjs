@@ -32,6 +32,7 @@ function nativePlan(r,m){
  for(const [i,e] of r.exams.entries()){
   const blocks=[fit(e,r,m,subjectW,rh-12,false,stacked)??fit(e,r,m,subjectW,rh-12,true,stacked)];
   if(!blocks[0]||m(month(e.date),metaSize,700)>rail-12||(!stacked&&r.preferences.showTimes&&m(timeLabel(e),timeSize,400)>timeW-4))throw new CapacityError();
+  if(!stacked&&r.preferences.showTimes)blocks[0].times=[timeLabel(e)];
   items.push({x:body.x,y:body.y+offset+i*rh,w:body.w,h:rh,day:{date:e.date,exams:[e]},blocks,rail,timeW,subjectW,stacked,dateSize,metaSize,timeSize});
  }
  return {mode:'agenda',header,footer,body,items,art,split,rowHeight:rh,columns:1};
@@ -52,8 +53,8 @@ export const theme={...manifest,includeBodyHeight:true,plan:nativePlan,
    const start=month(dates[0]),end=month(dates.at(-1));text(k,m,start===end?start:start+' — '+end,a.x,a.y+a.h-20,artW,20,P.paper,700);
   }
   if(l.header){
-   text(k,m,r.label,b.x,a.y+39,b.w,44,P.ink,700);
-   if(r.subtitle)text(k,m,r.subtitle,b.x,a.y+67,b.w,17,P.muted,700);
+   text(k,m,r.label,b.x,a.y+49,b.w,44,P.ink,700);
+   if(r.subtitle)text(k,m,r.subtitle,b.x,a.y+78,b.w,17,P.muted,700);
   }
   k.calendar(()=>{
    if(!l.items.length){text(k,m,'Select your examinations',b.x,b.y+38,b.w,26,P.ink,700);return;}
@@ -65,7 +66,7 @@ export const theme={...manifest,includeBodyHeight:true,plan:nativePlan,
     text(k,m,meta,x,y+dateSize+metaSize+8,rail-12,metaSize,P.muted,700);
     let yy=y+Math.max(5,(h-z.h)/2),sx=x+rail;
     for(const v of z.lines){yy+=z.size;k.text(v,sx,yy,z.size,P.ink,700,subjectW);yy+=z.size*.23;}
-    for(const v of z.times){yy+=z.timeSize;k.text(v,sx,yy,z.timeSize,P.muted,400,subjectW);yy+=z.timeSize*.25;}
+    for(const v of stacked?z.times:[]){yy+=z.timeSize;k.text(v,sx,yy,z.timeSize,P.muted,400,subjectW);yy+=z.timeSize*.25;}
     if(!stacked&&r.preferences.showTimes)text(k,m,timeLabel(e),x+w-timeW,y+h*.5+timeSize*.35,timeW-3,timeSize,P.muted,400,'right');
     k.exam(e.id);
    }
