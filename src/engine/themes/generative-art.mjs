@@ -17,15 +17,15 @@ export function topography(k,b){
  const {x,y,w,h}=b;k.rect(x,y,w,h,'#E1CDA6');
  clipBox(k,b,()=>{
   // Level sets of F(r,theta)=r/(1 + harmonic angular variation), warped into an elongated map.
-  for(const [cx,cy,stretch,phase] of [[x+w*.39,y+h*.57,1.16,.4],[x+w*1.13,y+h*.04,.86,2.2]]){
-   for(let i=1;i<=25;i++){
+  for(const [cx,cy,stretch,phase] of [[x+w*.43,y+h*.54,1.16,.4]]){
+   for(let i=1;i<=38;i++){
     const radius=i*Math.min(w,h)*.033;
-    const pts=Array.from({length:80},(_,j)=>{const t=j/80*TAU,rr=radius*(1+.16*Math.cos(3*t+phase)+.085*Math.sin(5*t+phase)+.08*Math.cos(2*t-phase));return [cx+rr*Math.cos(t)*stretch,cy+rr*Math.sin(t)/stretch];});
+    const pts=Array.from({length:64},(_,j)=>{const t=j/64*TAU,rr=radius*(1+.16*Math.cos(3*t+phase)+.085*Math.sin(5*t+phase)+.08*Math.cos(2*t-phase));return [cx+rr*Math.cos(t)*stretch,cy+rr*Math.sin(t)/stretch];});
     stroke(k,pts,i%5===0?2.3:.9,i%5===0?'#925432':'#A98C59',.91,true);
    }
   }
   const q=Math.min(w,h)*.035;
-  for(const [px,py] of [[x+w*.39,y+h*.57],[x+w*.82,y+h*.18]]){k.rect(px-q,py-.7,q*2,1.4,'#71462E');k.rect(px-.7,py-q,1.4,q*2,'#71462E');k.circle(px,py,2.5,'#71462E');}
+  for(const [px,py] of [[x+w*.43,y+h*.54]]){k.rect(px-q,py-.7,q*2,1.4,'#71462E');k.rect(px-.7,py-q,1.4,q*2,'#71462E');k.circle(px,py,2.5,'#71462E');}
  });
 }
 export function orbit(k,b){

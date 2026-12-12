@@ -1,10 +1,10 @@
 import {dateLabel,CapacityError} from '../layout.mjs';
-import {artwork} from './generative-art.mjs';
+import {artwork} from './generative-art.mjs?v=batch2-2';
 const palette={
  topography:{bg:'#F2E6CE',ink:'#342D23',muted:'#675941',line:'#AA9977',accent:'#925432',fill:'#E4D2AD',on:'#342D23',side:'right',fraction:.36,mode:'calendar'},
  orbit:{bg:'#101D35',ink:'#F0EFE2',muted:'#AABDD6',line:'#4E6380',accent:'#E6B876',fill:'#243852',on:'#F0EFE2',side:'left',fraction:.40,mode:'agenda'},
  wireframe:{bg:'#132C93',ink:'#F1F5FF',muted:'#C3D1F9',line:'#5876CB',accent:'#A9C8FF',fill:'#F1F5FF',on:'#18347F',side:'right',fraction:.38,mode:'calendar'},
- voronoi:{bg:'#EAE5D8',ink:'#263B38',muted:'#4D6560',line:'#A6ABA0',accent:'#4C6C70',fill:'#D4DDD2',on:'#263B38',side:'left',fraction:.39,mode:'agenda'},
+ voronoi:{bg:'#EAE5D8',ink:'#263B38',muted:'#4D6560',line:'#A6ABA0',accent:'#4C6C70',fill:'#D4DDD2',on:'#263B38',side:'right',fraction:.38,mode:'agenda'},
  frequency:{bg:'#F2EADD',ink:'#292B28',muted:'#625B52',line:'#AAA397',accent:'#C44A31',fill:'#E7D1C2',on:'#292B28',side:'right',fraction:.34,mode:'calendar'}
 };
 const weekdays=['MON','TUE','WED','THU','FRI','SAT','SUN'];
@@ -17,7 +17,7 @@ function layout(r,m,plan,p,type){
  const a=r.area,full=r.preferences.composition==='full',mode=r.preferences.layoutStyle,wide=a.w/a.h>=1.15;
  // Schedule-only/Studio overlays reuse the existing tested fitting logic.
  if(!full)return plan(r,m);
- if(mode==='auto'&&wide){
+ if(mode==='auto'&&wide&&type!=='frequency'){
   for(const fraction of [p.fraction,p.fraction*.80,p.fraction*.64]){
    const sw=Math.round(a.w*fraction),gap=32,left=p.side==='left',area={...a,x:left?a.x+sw+gap:a.x,w:a.w-sw-gap};
    for(const style of [p.mode,p.mode==='agenda'?'split-agenda':'auto','auto'])try{
@@ -27,7 +27,7 @@ function layout(r,m,plan,p,type){
   }
  }
  // Narrow canvas: allocate a compact art band in the header, without spending clock-safe area.
- for(const extra of [36,18,0])try{
+ for(const extra of (type==='frequency'&&wide?[132,88,44,0]:[36,18,0]))try{
   const area={...a,y:a.y+extra,h:a.h-extra};
   const l=plan({...r,area},m);return {...l,header:l.header+extra};
  }catch(e){if(!(e instanceof CapacityError)||extra===0)throw e;}
@@ -36,17 +36,19 @@ function artAndHeading(k,r,l,m,p,type){
  const a=r.area,b=l.body; k.rect(0,0,r.W,r.H,p.bg);
  if(!l.header)return;
  if(l.stage){
-  const s=l.stage,head=Math.min(220,s.h*.27),art={x:s.x,y:s.y+head,w:s.w,h:s.h-head-8};
+  const s=l.stage,head=Math.min(220,s.h*.27),bottomTitle=type==='wireframe'||type==='voronoi',hy=bottomTitle?s.y+s.h-head:s.y;
+  const art={x:s.x,y:bottomTitle?s.y:s.y+head,w:s.w,h:s.h-head-8};
   const sz=Math.min(92,s.w*.23,head*.45);
-  txt(k,m,r.label,s.x,s.y+sz+4,sz,p.ink,s.w,700,20);
-  if(r.subtitle)txt(k,m,r.subtitle,s.x,s.y+sz+34,19,p.muted,s.w);
-  txt(k,m,range(r),s.x,s.y+head-23,21,p.accent,s.w,700);
-  k.rect(s.x,s.y+head-8,s.w,2,p.line);artwork[type](k,art);
+  txt(k,m,r.label,s.x,hy+sz+4,sz,p.ink,s.w,700,20);
+  if(r.subtitle)txt(k,m,r.subtitle,s.x,hy+sz+34,19,p.muted,s.w);
+  txt(k,m,range(r),s.x,hy+head-23,21,p.accent,s.w,700);
+  k.rect(s.x,bottomTitle?hy-8:hy+head-8,s.w,2,p.line);artwork[type](k,art);
   const x=s.side==='left'?s.x+s.w+15:s.x-17;k.rect(x,a.y,1,a.h,p.line);
  }else{
-  const h=l.header,sz=Math.min(76,h*.53),artW=Math.min(a.w*.29,h*1.8),artH=Math.max(20,h-18),textW=a.w-artW-16;
+  const h=l.header,wideFrequency=type==='frequency'&&a.w/a.h>=1.15,sz=Math.min(wideFrequency?94:76,h*.53),artW=wideFrequency?a.w*.56:Math.min(a.w*.29,h*1.8),artH=Math.max(20,h-18),textW=a.w-artW-24;
   txt(k,m,r.label,a.x,a.y+sz+3,sz,p.ink,textW,700,20);
   if(r.subtitle)txt(k,m,r.subtitle,a.x,a.y+sz+Math.min(28,h*.27),Math.min(19,h*.19),p.muted,textW);
+  if(wideFrequency&&h>=170)txt(k,m,range(r),a.x,a.y+h-28,22,p.accent,textW,700);
   artwork[type](k,{x:a.x+a.w-artW,y:a.y,w:artW,h:artH});
   k.rect(a.x,b.y-6,a.w,1,p.line);
  }
