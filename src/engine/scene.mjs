@@ -37,7 +37,7 @@ export function createScene(input,theme,measure,assets={}){
   theme.compose(r,layout,kit,measure,assets);
   if(seen.size!==r.exams.length||r.exams.some(e=>!seen.has(e.id)))throw new Error('Theme must render every exam exactly once');
   const adjustedNames=layout.items.flatMap(item=>(item.blocks??[]).filter(b=>b.shortened).map(b=>({id:b.exam.id,code:b.exam.code,title:b.exam.title,label:b.label})));
-  const description=[...((theme.pixelType||theme.outlinedText)?r.exams.map(e=>e.date+' '+(r.preferences.showTimes?e.start+'–'+e.end+' ':'')+e.code+' '+e.title):[]),...adjustedNames.map(e=>e.label+' = '+e.title)];
+  const description=[...(theme.pixelType?r.exams.map(e=>e.date+' '+e.start+'–'+e.end+' '+e.title):theme.outlinedText?r.exams.map(e=>e.date+' '+(r.preferences.showTimes?e.start+'–'+e.end+' ':'')+e.code+' '+e.title):[]),...adjustedNames.map(e=>e.label+' = '+e.title)];
   const desc=description.length?`<desc>${esc(description.join('; '))}</desc>`:'';
   const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${r.width}" height="${r.height}" viewBox="0 0 ${num(r.W)} ${num(r.H)}" role="img"><title>${esc(r.label)}</title>${desc}<g font-family="${font}">${nodes.join('')}</g></svg>`;
   return {svg,width:r.width,height:r.height,mode:layout.mode,examIds:[...seen],layout,adjustedNames,placementLocked:theme.placementLocked===true,calendarBounds:grouped&&!theme.placementLocked?{...layout.body}:null,editBounds:{...r.area}};

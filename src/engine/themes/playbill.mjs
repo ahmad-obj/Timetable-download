@@ -10,7 +10,7 @@ const code=e=>e.code+(flag(e)?' *':'')+(warn(e)?' †':'');
 const note=r=>[r.exams.some(flag)?'* Confirm registration':null,r.exams.some(warn)?'† Verify source title':null].filter(Boolean).join('   /   ');
 function title(e,r){const style=r.preferences.nameStyle;
  const raw=style==='compact'&&flag(e)?displayName(e,'short'):displayName(e,style);
- return raw.replace(/\s+and\s+/gi,' & ').replace(/\s+-\s+(lab)\b/gi,' $1').toUpperCase().trim();
+ return (style==='compact'?raw.replace(/\s+and\s+/gi,' & ').replace(/\s+-\s+(lab)\b/gi,' $1'):raw).toUpperCase().trim();
 }
 function fitDisplay(label,m,w,h,skew){
  const fit=chooseOutline(label,w,h,skew);if(fit&&fit.scale*170>=Math.min(24,h*.42))return {lines:[{label,fit}],size:fit.scale*170};
@@ -27,11 +27,11 @@ function nativePlan(r,m){
  const a=r.area,full=r.preferences.composition==='full',spine=full?Math.min(194,a.w*.119):0,header=full?1:0,footer=note(r)?33:0;
  const body={x:a.x+spine,y:a.y,w:a.w-spine,h:a.h};
  if(!r.exams.length)return {mode:'empty',header,footer,body,items:[],spine};
- const n=r.exams.length;let result=null;
+ const n=r.exams.length;
  // Single uninterrupted broadside by default; no forced multi-column redesign.
- const h=Math.min(170,(body.h-footer)/n),rail=Math.min(234,Math.max(132,body.w*.158)),w=body.w;
+ const h=Math.min(n<4?270:170,(body.h-footer)/n),rail=Math.min(234,Math.max(170,body.w*.158)),w=body.w;
  if(h<49||w-rail<160)throw new CapacityError();
- const rows=[],start=body.y;
+ const rows=[],start=body.y+(n<4?(body.h-footer-h*n)/2:0);
  for(const [i,e] of r.exams.entries()){
   const x=body.x,y=start+i*h,available=w-rail-12,skew=i%2?.13:-.13,subject=title(e,r);
   const ds=Math.min(20,h*.21),ts=Math.min(23,h*.23),cs=Math.min(16,h*.17);
@@ -45,7 +45,7 @@ function nativePlan(r,m){
   const titleW=available-detailW,artH=h-20,display=fitDisplay(subject,m,titleW,artH,skew);
   if(!display)throw new CapacityError();
   const label=displayName(e,r.preferences.nameStyle);
-  rows.push({x,y,w,h,rail,day:{date:e.date,exams:[e]},blocks:[{exam:e,lines:[subject],times:r.preferences.showTimes?[e.start+'–'+e.end]:[],label,shortened:r.preferences.nameStyle==='compact'&&flag(e)&&displayName(e,'short')!==label}],subject,display,detail,detailW,titleW,artH,skew,ds,ts,cs});
+  rows.push({x,y,w,h,rail,day:{date:e.date,exams:[e]},blocks:[{exam:e,lines:[subject],times:r.preferences.showTimes?[e.start+'–'+e.end]:[],label:r.preferences.nameStyle==='compact'&&flag(e)?displayName(e,'short'):label,shortened:r.preferences.nameStyle==='compact'&&flag(e)&&displayName(e,'short')!==label}],subject,display,detail,detailW,titleW,artH,skew,ds,ts,cs});
  }
  return {mode:'broadside',header,footer,body,items:rows,rowHeight:h,spine,columns:1};
 }
