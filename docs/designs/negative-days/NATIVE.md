@@ -1,0 +1,3 @@
+# Negative Days — candidate
+Reference: Koos Breen, Royal Academy of Art The Hague calendar 2016–17; actual calendar spread inspected at https://m.itsnicethat.com/original_images/5821aca37fa44cbdd600dcd6.png?class=w828 and artist interview https://www.itsnicethat.com/articles/koos-breen-royal-academy-of-art-the-hague-081116.
+Original deterministic coastal print, no reused source images. One continuous coordinate field; empty in-range dates reveal the halftone, occupied and outside-range dates remain clean. Date knockouts, continuous rules, warm gray and forest ink, serif typesetting. Original artwork retained by Studio glyph path primitive. Desktop only. Native candidate; verification and visual refinement pending. Axon and Playbill preserved; main unchanged.

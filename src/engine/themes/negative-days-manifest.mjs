@@ -1,0 +1,1 @@
+export const manifest={id:'negative-days',name:'Negative Days',deviceMode:'desktop',collection:'abstract',description:'An interrupted coastal print',version:1,variants:['default'],capabilities:{layouts:['calendar'],compositions:['full','schedule-only']},defaultNameStyle:'compact'};
