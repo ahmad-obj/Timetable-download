@@ -11,7 +11,7 @@ export function readText(node){
 export function applyText(node,original,patch){
  const p={...original,...patch};
  if(original.pixel){
-  if(p.value!==original.value||p.size!==original.size){
+  if(p.value!==node.getAttribute('data-pixel-text')||p.size!==Number(node.getAttribute('data-pixel-size'))){
    node.setAttribute('d','');
    pixelText({path(d){node.setAttribute('d',d);}},p.value,Number(node.getAttribute('data-pixel-x')),Number(node.getAttribute('data-pixel-y')),p.size,p.color);
   }
@@ -55,7 +55,7 @@ export function textEditor({board,toggle,panel,layer,value,size,color,add,remove
  function close(){active=false;panel.hidden=true;toggle.setAttribute('aria-expanded','false');board.classList.remove('is-text-editing');drag=null;highlight();say('');}
  function change(next,updateControls=true){
   const e=current();if(!e)return false;const p={...e.original,...e.patch,...next};
-  if(!validSize(p.size)||!validColor(p.color)||p.value.length>160){say('Use a text size from 8 to 300.');return false;}
+  if((p.size!==e.original.size&&!validSize(p.size))||!validColor(p.color)||(p.value!==e.original.value&&p.value.length>160)){say('Use a text size from 8 to 300.');return false;}
   if(e.original.pixel&&!Number.isFinite(pixelMeasure(p.value,p.size))){say('This pixel font does not support that character.');return false;}
   for(const [k,v] of Object.entries(next)){if(v===e.original[k])delete e.patch[k];else e.patch[k]=v;}
   applyText(e.node,e.original,e.patch);refreshList();if(updateControls)controls();else{resetAll.disabled=!dirty();highlight();}say('');return true;
@@ -90,7 +90,8 @@ export function textEditor({board,toggle,panel,layer,value,size,color,add,remove
   const at=localPoint(e,entry.node);if(!at)return;
   change({dx:Math.round((drag.dx+at.x-drag.at.x)*100)/100,dy:Math.round((drag.dy+at.y-drag.at.y)*100)/100},false);
  });
- for(const name of ['pointerup','pointercancel','lostpointercapture'])board.addEventListener(name,()=>{drag=null;});
+ board.addEventListener('pointerup',e=>{if(drag?.pointer===e.pointerId&&!drag.moved){value.focus();value.select();}drag=null;});
+ for(const name of ['pointercancel','lostpointercapture'])board.addEventListener(name,()=>{drag=null;});
  panel.addEventListener('keydown',e=>{if(e.key==='Escape'){close();toggle.focus();return;}if(!e.altKey||!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return;e.preventDefault();const d=e.shiftKey?20:4;move(e.key==='ArrowLeft'?-d:e.key==='ArrowRight'?d:0,e.key==='ArrowUp'?-d:e.key==='ArrowDown'?d:0);});
  return {setScene(next){close();scene=next;svg=board.querySelector('svg');entries=svg?[...svg.querySelectorAll(SELECTOR)].map(node=>({node,original:readText(node),patch:{},added:false})):[];originalCount=entries.length;selected=-1;toggle.disabled=!svg;refreshList();controls();},clear(){close();scene=null;svg=null;entries=[];originalCount=0;selected=-1;toggle.disabled=true;refreshList();controls();},close,exportScene(base){
   if(!base||!dirty())return base;
