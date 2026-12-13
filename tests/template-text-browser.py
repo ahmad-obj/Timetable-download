@@ -26,7 +26,7 @@ with sync_playwright() as p:
     page.evaluate("""async ({module,pixel})=>{
         const {textEditor}=await import(module), {pixelText}=await import(pixel);
         const $=id=>document.getElementById(id);
-        let d='';pixelText({path:v=>d=v},'PIXEL',50,190,21,'#123456');
+        let d='';pixelText({path:v=>d=v},'PIXEL',50.0004,190.0004,21.0004,'#123456');
         window.base={width:600,height:360,examIds:['e1'],svg:'<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360"><rect width="600" height="360" fill="#FFFFFF"/><g font-family="sans-serif"><text x="50" y="45" font-size="30" fill="#123456">Final exams</text><text x="50" y="80" font-size="18" fill="#123456">BS(CS) · 2025 · J</text><g data-calendar-layer="true"><text x="50" y="125" font-size="20" fill="#123456">Data Structures</text><path d="'+d+'" fill="#123456" data-pixel-text="PIXEL" data-pixel-x="50" data-pixel-y="190" data-pixel-size="21"/></g></g></svg>'};
         $('board').innerHTML=base.svg;window.editor=textEditor({...Object.fromEntries(['board','toggle','panel','layer','value','size','color','add','remove','reset','resetAll','done','status'].map(k=>[k,$(k)])),calendarEditing:()=>false,finishCalendar:()=>{}});
         editor.setScene(base);window.exported=()=>editor.exportScene(base).svg;

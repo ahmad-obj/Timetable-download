@@ -6,12 +6,12 @@ const validColor=v=>/^#[0-9a-f]{6}$/i.test(v);
 const validSize=v=>Number.isFinite(v)&&v>=8&&v<=300;
 export function readText(node){
  const pixel=node.hasAttribute('data-pixel-text');
- return {pixel,value:pixel?node.getAttribute('data-pixel-text'):node.textContent,size:Number(node.getAttribute(pixel?'data-pixel-size':'font-size'))||24,color:node.getAttribute('fill')||'#000000',transform:node.getAttribute('transform')||'',dx:0,dy:0,hidden:false};
+ return {pixel,path:pixel?node.getAttribute('d'):null,value:pixel?node.getAttribute('data-pixel-text'):node.textContent,size:Number(node.getAttribute(pixel?'data-pixel-size':'font-size'))||24,color:node.getAttribute('fill')||'#000000',transform:node.getAttribute('transform')||'',dx:0,dy:0,hidden:false};
 }
 export function applyText(node,original,patch){
  const p={...original,...patch};
  if(original.pixel){
-  if(p.value!==node.getAttribute('data-pixel-text')||p.size!==Number(node.getAttribute('data-pixel-size'))){
+  if(p.value===original.value&&p.size===original.size){node.setAttribute('d',original.path);}else if(p.value!==node.getAttribute('data-pixel-text')||p.size!==Number(node.getAttribute('data-pixel-size'))){
    node.setAttribute('d','');
    pixelText({path(d){node.setAttribute('d',d);}},p.value,Number(node.getAttribute('data-pixel-x')),Number(node.getAttribute('data-pixel-y')),p.size,p.color);
   }
