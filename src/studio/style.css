@@ -11,3 +11,29 @@
  #print-sheet table{width:100%;border-collapse:collapse;table-layout:fixed}#print-sheet th,#print-sheet td{border:0.6pt solid #999;text-align:left;vertical-align:top;padding:3mm;overflow-wrap:anywhere}#print-sheet th{font-weight:bold;border-bottom:1.2pt solid #111}#print-sheet th:first-child{width:23%}#print-sheet th:last-child{width:25%}#print-sheet small{font-size:9pt;color:#444}#print-sheet thead{display:table-header-group}#print-sheet tr{break-inside:avoid;page-break-inside:avoid}#print-sheet .print-note{font-size:9pt;margin-top:5mm;color:#333}
 }
 @media print{#print-sheet{font-family:Arial,Helvetica,sans-serif;color:#000}body{display:block}}
+/* Timetable discovery and optional template text editing. Uses the approved Arctic & Saffron tokens. */
+.repeat-fields{display:flex;justify-content:center;margin:24px 0 12px}
+.repeat-fields .repeat-choice{display:flex;flex-direction:row;justify-content:center;align-items:center;gap:12px;width:min(100%,440px);min-height:68px;padding:12px 20px;border:1px solid var(--accent-link);border-radius:var(--radius);background:var(--selected);cursor:pointer;color:var(--ink)}
+.repeat-choice input{width:19px;height:19px;flex:none;margin:0}
+.repeat-choice span{display:grid;gap:2px;text-align:left}
+.repeat-choice strong{font-size:16px;font-weight:650;color:var(--accent-link)}
+.repeat-choice small{font-size:12px;color:var(--muted)}
+.repeat-choice:hover{border-color:var(--accent-hover)}
+.edit-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.edit-actions #edit-calendar{min-width:92px}
+.edit-actions #edit-text[aria-expanded=true]{background:var(--selected);border-color:var(--accent-link);color:var(--accent-link)}
+.artboard:not(.is-editing) svg text,.artboard:not(.is-editing) svg [data-pixel-text]{cursor:text;pointer-events:bounding-box}
+.artboard.is-text-editing{touch-action:none;user-select:none}
+.artboard.is-text-editing svg text,.artboard.is-text-editing svg [data-pixel-text]{cursor:move}
+.artboard svg [data-text-active]{outline:1px dashed var(--accent-link);outline-offset:3px}
+.text-panel{margin-top:12px;padding:14px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.text-panel-head,.text-panel-actions,.text-properties{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.text-panel-head{justify-content:space-between;margin-bottom:10px}
+.text-panel label{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--muted);margin-bottom:10px}
+.text-panel select,.text-panel input:not([type=color]){width:100%;min-height:40px;min-width:0;border:1px solid var(--control);background:var(--input);color:var(--ink);border-radius:var(--radius);padding:8px 10px}
+.text-properties label:first-child{width:100px}.text-properties label:last-child{min-width:90px}
+.text-panel input[type=color]{width:90px;height:40px;border:1px solid var(--control);border-radius:var(--radius);padding:4px;background:var(--input)}
+.text-panel-actions{justify-content:flex-end}.text-panel-actions #text-remove{margin-right:auto;color:var(--error)}
+.text-panel .text-hint,.text-panel #text-status{font-size:12px;color:var(--muted);margin:0 0 8px}
+.text-panel #text-status:empty{display:none}
+@media(max-width:480px){.repeat-fields .repeat-choice{padding-inline:12px}.text-panel-actions{gap:8px}.text-panel-actions .text-button{font-size:13px}.text-panel select,.text-panel input:not([type=color]){font-size:16px}}

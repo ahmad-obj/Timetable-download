@@ -1,0 +1,5919 @@
+{
+  "manifest": {
+    "id": "faisalabad-fall-2026-final",
+    "campus": "Chiniot-Faisalabad",
+    "term": "Fall 2026",
+    "timezone": "Asia/Karachi",
+    "sourceFile": "DateSheet_Final Term Fall 2026.pdf",
+    "reviewState": "source-extracted",
+    "selectionMode": "semester",
+    "counts": {
+      "All": 186
+    }
+  },
+  "exams": [
+    {
+      "id": "fsd-2026-12-14-ee5049-0",
+      "code": "EE5049",
+      "title": "Computational Statistics",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "MS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MEE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 5
+      },
+      "raw": "EE5049 - Computational Statistics (St: 5) MEE-1"
+    },
+    {
+      "id": "fsd-2026-12-14-al4003-1",
+      "code": "AL4003",
+      "title": "Applied Machine Learning - Lab",
+      "kind": "lab",
+      "date": "2026-12-14",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 50
+      },
+      "raw": "AL4003 - Applied Machine Learning - Lab (St: 50) BEE-7"
+    },
+    {
+      "id": "fsd-2026-12-14-cs2009-0",
+      "code": "CS2009",
+      "title": "Design and Analysis of Algorithms",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSE-5"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BCS-5"
+        },
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BAI-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 464
+      },
+      "raw": "CS2009 - Design and Analysis of Algorithms (St: 464) BSE-5, BCS-5, BAI-5"
+    },
+    {
+      "id": "fsd-2026-12-14-cs4002-1",
+      "code": "CS4002",
+      "title": "Applied Programming",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "MS(DS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MDS-1"
+        },
+        {
+          "program": "MS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MCS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 11
+      },
+      "raw": "CS4002 - Applied Programming (St: 11) MDS-1, MCS-1"
+    },
+    {
+      "id": "fsd-2026-12-14-ee3005-0",
+      "code": "EE3005",
+      "title": "Electromagnetic Theory",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BEE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 56
+      },
+      "raw": "EE3005 - Electromagnetic Theory (St: 56) BEE-5"
+    },
+    {
+      "id": "fsd-2026-12-14-cs2001-1",
+      "code": "CS2001",
+      "title": "Data Structures",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCS-3"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSE-3"
+        },
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BAI-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 318
+      },
+      "raw": "CS2001 - Data Structures (St: 318) BCS-3, BSE-3, BAI-3"
+    },
+    {
+      "id": "fsd-2026-12-14-af2003-0",
+      "code": "AF2003",
+      "title": "Management Accounting",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BBA-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 25
+      },
+      "raw": "AF2003 - Management Accounting (St: 25) BBA-3"
+    },
+    {
+      "id": "fsd-2026-12-14-cs1002-1",
+      "code": "CS1002",
+      "title": "Programming Fundamentals",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCS-1"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSE-1"
+        },
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BAI-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 435
+      },
+      "raw": "CS1002 - Programming Fundamentals (St: 435) BCS-1, BSE-1, BAI-1"
+    },
+    {
+      "id": "fsd-2026-12-14-cs1004-0",
+      "code": "CS1004",
+      "title": "Object Oriented Programming",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCS-3"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSE-3"
+        },
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 189
+      },
+      "raw": "CS1004 - Object Oriented Programming (St: 189) BCS-3, BSE-3, BCE-3"
+    },
+    {
+      "id": "fsd-2026-12-14-cl2016-0",
+      "code": "CL2016",
+      "title": "Programming for Business - Lab",
+      "kind": "lab",
+      "date": "2026-12-14",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSBA-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 66
+      },
+      "raw": "CL2016 - Programming for Business - Lab (St: 66) BSBA-3"
+    },
+    {
+      "id": "fsd-2026-12-14-cs4040-0",
+      "code": "CS4040",
+      "title": "Remote Sensing and GIS",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BCS-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 27
+      },
+      "raw": "CS4040 - Remote Sensing and GIS (St: 27) BCS-9"
+    },
+    {
+      "id": "fsd-2026-12-14-ee6095-0",
+      "code": "EE6095",
+      "title": "Stochastic Modeling",
+      "kind": "theory",
+      "date": "2026-12-14",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "PhD(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PEE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 5
+      },
+      "raw": "EE6095 - Stochastic Modeling (St: 5) PEE-1"
+    },
+    {
+      "id": "fsd-2026-12-14-el2004-0",
+      "code": "EL2004",
+      "title": "Electrical Network Analysis - Lab",
+      "kind": "lab",
+      "date": "2026-12-14",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BEE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 59
+      },
+      "raw": "EL2004 - Electrical Network Analysis - Lab (St: 59) BEE-3"
+    },
+    {
+      "id": "fsd-2026-12-15-mg3012-0",
+      "code": "MG3012",
+      "title": "Blockchain Technology for Business",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BFT-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 42
+      },
+      "raw": "MG3012 - Blockchain Technology for Business (St: 42) BFT-5"
+    },
+    {
+      "id": "fsd-2026-12-15-mg1011-1",
+      "code": "MG1011",
+      "title": "Business Mathematics",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BFT-1"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSBA-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 118
+      },
+      "raw": "MG1011 - Business Mathematics (St: 118) BFT-1, BSBA-1"
+    },
+    {
+      "id": "fsd-2026-12-15-cs4045-0",
+      "code": "CS4045",
+      "title": "Deep Learning for Perception",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BCS-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 160
+      },
+      "raw": "CS4045 - Deep Learning for Perception (St: 160) BCS-7"
+    },
+    {
+      "id": "fsd-2026-12-15-cl2003-1",
+      "code": "CL2003",
+      "title": "Data Structures and Business Applications - Lab",
+      "kind": "lab",
+      "date": "2026-12-15",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSBA-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 38
+      },
+      "raw": "CL2003 - Data Structures and Business Applications - Lab (St: 38) BSBA-5"
+    },
+    {
+      "id": "fsd-2026-12-15-ss2018-1",
+      "code": "SS2018",
+      "title": "Sociology",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BBA-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 40
+      },
+      "raw": "SS2018 - Sociology (St: 40) BBA-1"
+    },
+    {
+      "id": "fsd-2026-12-15-mg4003-1",
+      "code": "MG4003",
+      "title": "Strategic Management",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BBA-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 21
+      },
+      "raw": "MG4003 - Strategic Management (St: 21) BBA-7"
+    },
+    {
+      "id": "fsd-2026-12-15-mt1002-1",
+      "code": "MT1002",
+      "title": "Business Math – I",
+      "kind": "theory",
+      "date": "2026-12-15",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BBA-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 10
+      },
+      "raw": "MT1002 - Business Math – I (St: 10) BBA-3"
+    },
+    {
+      "id": "fsd-2026-12-16-ss5014-0",
+      "code": "SS5014",
+      "title": "Understanding of Holy Quran I/Comparative Study of Religions I",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "MS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MCS-1"
+        },
+        {
+          "program": "MS(DS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MDS-1"
+        },
+        {
+          "program": "MS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MEE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 34
+      },
+      "raw": "SS5014 - Understanding of Holy Quran I/Comparative Study of Religions I (St: 34) MCS-1, MDS-1, MEE-1"
+    },
+    {
+      "id": "fsd-2026-12-16-ai2002-1",
+      "code": "AI2002",
+      "title": "Artificial Intelligence",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 113
+      },
+      "raw": "AI2002 - Artificial Intelligence (St: 113) BSE-5"
+    },
+    {
+      "id": "fsd-2026-12-16-ss1021-0",
+      "code": "SS1021",
+      "title": "Understanding of Holy Quran I/Introduction to Major World Religions I",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BAI-3"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCS-3"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSE-3"
+        },
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BEE-3"
+        },
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCE-3"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSBA-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 539
+      },
+      "raw": "SS1021 - Understanding of Holy Quran I/Introduction to Major World Religions I (St: 539) BAI-3, BCS-3, BSE-3, BEE-3, BCE-3, BSBA-3"
+    },
+    {
+      "id": "fsd-2026-12-16-ss6007-0",
+      "code": "SS6007",
+      "title": "Understanding of Holy Quran I/Philosophy of Religions I",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "PhD(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PCS-1"
+        },
+        {
+          "program": "PhD(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PEE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 23
+      },
+      "raw": "SS6007 - Understanding of Holy Quran I/Philosophy of Religions I (St: 23) PCS-1, PEE-1"
+    },
+    {
+      "id": "fsd-2026-12-16-ss2033-1",
+      "code": "SS2033",
+      "title": "Chinese Language",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 130
+      },
+      "raw": "SS2033 - Chinese Language (St: 130) BSE-1"
+    },
+    {
+      "id": "fsd-2026-12-16-ss5016-0",
+      "code": "SS5016",
+      "title": "Understanding of Holy Quran II/Comparative Study of Religions II",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "MS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MCS-1"
+        },
+        {
+          "program": "MS(DS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MDS-1"
+        },
+        {
+          "program": "MS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MEE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 34
+      },
+      "raw": "SS5016 - Understanding of Holy Quran II/Comparative Study of Religions II (St: 34) MCS-1, MDS-1, MEE-1"
+    },
+    {
+      "id": "fsd-2026-12-16-ss2043-1",
+      "code": "SS2043",
+      "title": "Civics and Community Engagement",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BBA-3"
+        },
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BFT-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 79
+      },
+      "raw": "SS2043 - Civics and Community Engagement (St: 79) BBA-3, BFT-3"
+    },
+    {
+      "id": "fsd-2026-12-16-ss1022-0",
+      "code": "SS1022",
+      "title": "Understanding of Holy Quran II/Introduction to Major World Religions II",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BAI-3"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCS-3"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSE-3"
+        },
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BEE-3"
+        },
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCE-3"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSBA-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 589
+      },
+      "raw": "SS1022 - Understanding of Holy Quran II/Introduction to Major World Religions II (St: 589) BAI-3, BCS-3, BSE-3, BEE-3, BCE-3, BSBA-3"
+    },
+    {
+      "id": "fsd-2026-12-16-al4002-1",
+      "code": "AL4002",
+      "title": "Computer Vision - Lab",
+      "kind": "lab",
+      "date": "2026-12-16",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BAI-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 49
+      },
+      "raw": "AL4002 - Computer Vision - Lab (St: 49) BAI-7"
+    },
+    {
+      "id": "fsd-2026-12-16-ss6008-0",
+      "code": "SS6008",
+      "title": "Understanding of Holy Quran II/Philosophy of Religions II",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "PhD(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PCS-1"
+        },
+        {
+          "program": "PhD(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PEE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 23
+      },
+      "raw": "SS6008 - Understanding of Holy Quran II/Philosophy of Religions II (St: 23) PCS-1, PEE-1"
+    },
+    {
+      "id": "fsd-2026-12-16-ee2031-1",
+      "code": "EE2031",
+      "title": "Instrumentation and Measurements",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 23
+      },
+      "raw": "EE2031 - Instrumentation and Measurements (St: 23) BEE-7"
+    },
+    {
+      "id": "fsd-2026-12-16-al3002-1",
+      "code": "AL3002",
+      "title": "Machine Learning - Lab",
+      "kind": "lab",
+      "date": "2026-12-16",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BAI-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 52
+      },
+      "raw": "AL3002 - Machine Learning - Lab (St: 52) BAI-5"
+    },
+    {
+      "id": "fsd-2026-12-16-mt2012-1",
+      "code": "MT2012",
+      "title": "Multivariable Calculus",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BEE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 22
+      },
+      "raw": "MT2012 - Multivariable Calculus (St: 22) BEE-5"
+    },
+    {
+      "id": "fsd-2026-12-16-mt2008-1",
+      "code": "MT2008",
+      "title": "Multivariable Calculus",
+      "kind": "theory",
+      "date": "2026-12-16",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 1
+      },
+      "raw": "MT2008 - Multivariable Calculus (St: 1) BEE-7"
+    },
+    {
+      "id": "fsd-2026-12-16-nl1002-0",
+      "code": "NL1002",
+      "title": "Physics for Engineers - Lab",
+      "kind": "lab",
+      "date": "2026-12-16",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCE-1"
+        },
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BEE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 140
+      },
+      "raw": "NL1002 - Physics for Engineers - Lab (St: 140) BCE-1, BEE-1"
+    },
+    {
+      "id": "fsd-2026-12-16-nl1007-0",
+      "code": "NL1007",
+      "title": "Applied Physics - Lab",
+      "kind": "lab",
+      "date": "2026-12-16",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BEE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 7
+      },
+      "raw": "NL1007 - Applied Physics - Lab (St: 7) BEE-3"
+    },
+    {
+      "id": "fsd-2026-12-16-el3006-0",
+      "code": "EL3006",
+      "title": "Embedded Systems - Lab",
+      "kind": "lab",
+      "date": "2026-12-16",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 30
+      },
+      "raw": "EL3006 - Embedded Systems - Lab (St: 30) BEE-7"
+    },
+    {
+      "id": "fsd-2026-12-17-fl1003-0",
+      "code": "FL1003",
+      "title": "Introduction to Financial Accounting Lab",
+      "kind": "lab",
+      "date": "2026-12-17",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BBA-1"
+        },
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BFT-1"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSBA-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 158
+      },
+      "raw": "FL1003 - Introduction to Financial Accounting Lab (St: 158) BBA-1, BFT-1, BSBA-1"
+    },
+    {
+      "id": "fsd-2026-12-17-fl3001-1",
+      "code": "FL3001",
+      "title": "Financial Management - Lab",
+      "kind": "lab",
+      "date": "2026-12-17",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BBA-5"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSBA-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 54
+      },
+      "raw": "FL3001 - Financial Management - Lab (St: 54) BBA-5, BSBA-5"
+    },
+    {
+      "id": "fsd-2026-12-17-cs4044-1",
+      "code": "CS4044",
+      "title": "Fundamentals of Software Project Management",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BCS-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 55
+      },
+      "raw": "CS4044 - Fundamentals of Software Project Management (St: 55) BCS-9"
+    },
+    {
+      "id": "fsd-2026-12-17-se4002-1",
+      "code": "SE4002",
+      "title": "Fundamentals of Software Project Management",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BSE-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 6
+      },
+      "raw": "SE4002 - Fundamentals of Software Project Management (St: 6) BSE-9"
+    },
+    {
+      "id": "fsd-2026-12-17-ss2006-1",
+      "code": "SS2006",
+      "title": "Macro Economics",
+      "kind": "theory",
+      "date": "2026-12-17",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BFT-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 1,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 38
+      },
+      "raw": "SS2006 - Macro Economics (St: 38) BFT-5"
+    },
+    {
+      "id": "fsd-2026-12-18-ee1005-0",
+      "code": "EE1005",
+      "title": "Digital Logic Design",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BEE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 62
+      },
+      "raw": "EE1005 - Digital Logic Design (St: 62) BEE-3"
+    },
+    {
+      "id": "fsd-2026-12-18-cs6020-1",
+      "code": "CS6020",
+      "title": "Advanced Computational Intelligence",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "PhD(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PCS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 1
+      },
+      "raw": "CS6020 - Advanced Computational Intelligence (St: 1) PCS-1"
+    },
+    {
+      "id": "fsd-2026-12-18-cs2016-0",
+      "code": "CS2016",
+      "title": "Programming for Business",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSBA-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 65
+      },
+      "raw": "CS2016 - Programming for Business (St: 65) BSBA-3"
+    },
+    {
+      "id": "fsd-2026-12-18-cs6043-1",
+      "code": "CS6043",
+      "title": "Advanced Topics in Internet of Things",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "PhD(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PEE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 4
+      },
+      "raw": "CS6043 - Advanced Topics in Internet of Things (St: 4) PEE-1"
+    },
+    {
+      "id": "fsd-2026-12-18-ss2012-0",
+      "code": "SS2012",
+      "title": "Technical and Business Writing",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BAI-5"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BCS-5"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 418
+      },
+      "raw": "SS2012 - Technical and Business Writing (St: 418) BAI-5, BCS-5, BSE-5"
+    },
+    {
+      "id": "fsd-2026-12-18-ss1004-1",
+      "code": "SS1004",
+      "title": "English Composition and Comprehension",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BCS-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 1
+      },
+      "raw": "SS1004 - English Composition and Comprehension (St: 1) BCS-9"
+    },
+    {
+      "id": "fsd-2026-12-18-ss2007-0",
+      "code": "SS2007",
+      "title": "Technical and Business Writing",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BAI-9"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BCS-9"
+        },
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BSE-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 57
+      },
+      "raw": "SS2007 - Technical and Business Writing (St: 57) BAI-9, BCS-9, BEE-7, BSE-9"
+    },
+    {
+      "id": "fsd-2026-12-18-ss1012-1",
+      "code": "SS1012",
+      "title": "Functional English",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCS-1"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSE-1"
+        },
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BAI-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 433
+      },
+      "raw": "SS1012 - Functional English (St: 433) BCS-1, BSE-1, BAI-1"
+    },
+    {
+      "id": "fsd-2026-12-18-ai4001-1",
+      "code": "AI4001",
+      "title": "Fundamentals of Natural Language Processing",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BAI-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 4
+      },
+      "raw": "AI4001 - Fundamentals of Natural Language Processing (St: 4) BAI-9"
+    },
+    {
+      "id": "fsd-2026-12-18-io5031-1",
+      "code": "IO5031",
+      "title": "Internet of Things",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "MS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MEE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 5
+      },
+      "raw": "IO5031 - Internet of Things (St: 5) MEE-1"
+    },
+    {
+      "id": "fsd-2026-12-18-mg1008-1",
+      "code": "MG1008",
+      "title": "Occupational Health and Safety",
+      "kind": "theory",
+      "date": "2026-12-18",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BEE-1"
+        },
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 140
+      },
+      "raw": "MG1008 - Occupational Health and Safety (St: 140) BEE-1, BCE-1"
+    },
+    {
+      "id": "fsd-2026-12-19-ds5001-0",
+      "code": "DS5001",
+      "title": "Advanced Big Data Analytics",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "MS(DS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 2,
+          "sourceLabel": "MDS-2"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 10
+      },
+      "raw": "DS5001 - Advanced Big Data Analytics (St: 10) MDS-2"
+    },
+    {
+      "id": "fsd-2026-12-19-mg2003-1",
+      "code": "MG2003",
+      "title": "Consumer Behaviour",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BBA-5"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSBA-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 60
+      },
+      "raw": "MG2003 - Consumer Behaviour (St: 60) BBA-5, BSBA-5"
+    },
+    {
+      "id": "fsd-2026-12-19-ee6005-0",
+      "code": "EE6005",
+      "title": "Applications of Deep Learning in Engineering",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "PhD(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PEE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 2
+      },
+      "raw": "EE6005 - Applications of Deep Learning in Engineering (St: 2) PEE-1"
+    },
+    {
+      "id": "fsd-2026-12-19-ai4009-1",
+      "code": "AI4009",
+      "title": "Generative AI",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BAI-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 33
+      },
+      "raw": "AI4009 - Generative AI (St: 33) BAI-9"
+    },
+    {
+      "id": "fsd-2026-12-19-cl2001-0",
+      "code": "CL2001",
+      "title": "Data Structures - Lab",
+      "kind": "lab",
+      "date": "2026-12-19",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BAI-3"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCS-3"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 318
+      },
+      "raw": "CL2001 - Data Structures - Lab (St: 318) BAI-3, BCS-3, BSE-3"
+    },
+    {
+      "id": "fsd-2026-12-19-cl1001-1",
+      "code": "CL1001",
+      "title": "IT in Business - Lab",
+      "kind": "lab",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BBA-1"
+        },
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BFT-1"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSBA-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 166
+      },
+      "raw": "CL1001 - IT in Business - Lab (St: 166) BBA-1, BFT-1, BSBA-1"
+    },
+    {
+      "id": "fsd-2026-12-19-cs5102-0",
+      "code": "CS5102",
+      "title": "Deep Learning",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "MS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MCS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 11
+      },
+      "raw": "CS5102 - Deep Learning (St: 11) MCS-1"
+    },
+    {
+      "id": "fsd-2026-12-19-se4012-1",
+      "code": "SE4012",
+      "title": "Next Generation Communication Networks",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BSE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 45
+      },
+      "raw": "SE4012 - Next Generation Communication Networks (St: 45) BSE-7"
+    },
+    {
+      "id": "fsd-2026-12-19-ee5006-0",
+      "code": "EE5006",
+      "title": "Deep Learning",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "MS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MEE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 2
+      },
+      "raw": "EE5006 - Deep Learning (St: 2) MEE-1"
+    },
+    {
+      "id": "fsd-2026-12-19-cs3006-1",
+      "code": "CS3006",
+      "title": "Parallel and Distributed Computing",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BCS-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 288
+      },
+      "raw": "CS3006 - Parallel and Distributed Computing (St: 288) BCS-7"
+    },
+    {
+      "id": "fsd-2026-12-19-cl2012-0",
+      "code": "CL2012",
+      "title": "Introduction to Object - Oriented Programming - Lab",
+      "kind": "lab",
+      "date": "2026-12-19",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BFT-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 53
+      },
+      "raw": "CL2012 - Introduction to Object - Oriented Programming - Lab (St: 53) BFT-3"
+    },
+    {
+      "id": "fsd-2026-12-19-cl1004-1",
+      "code": "CL1004",
+      "title": "Object Oriented Programming - Lab",
+      "kind": "lab",
+      "date": "2026-12-19",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCE-3"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCS-3"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 191
+      },
+      "raw": "CL1004 - Object Oriented Programming - Lab (St: 191) BCE-3, BCS-3, BSE-3"
+    },
+    {
+      "id": "fsd-2026-12-19-cs6018-0",
+      "code": "CS6018",
+      "title": "Recent Advances in Deep Learning",
+      "kind": "theory",
+      "date": "2026-12-19",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "PhD(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PCS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 9
+      },
+      "raw": "CS6018 - Recent Advances in Deep Learning (St: 9) PCS-1"
+    },
+    {
+      "id": "fsd-2026-12-19-el3012-0",
+      "code": "EL3012",
+      "title": "µP Interfacing and Programming - Lab",
+      "kind": "lab",
+      "date": "2026-12-19",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BEE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 71
+      },
+      "raw": "EL3012 - µP Interfacing and Programming - Lab (St: 71) BEE-5"
+    },
+    {
+      "id": "fsd-2026-12-19-el3002-0",
+      "code": "EL3002",
+      "title": "µP Interfacing and Programming - Lab",
+      "kind": "lab",
+      "date": "2026-12-19",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 4
+      },
+      "raw": "EL3002 - µP Interfacing and Programming - Lab (St: 4) BEE-7"
+    },
+    {
+      "id": "fsd-2026-12-21-cs1009-0",
+      "code": "CS1009",
+      "title": "Applications of Information Communication Technologies",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BEE-1"
+        },
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 146
+      },
+      "raw": "CS1009 - Applications of Information Communication Technologies (St: 146) BEE-1, BCE-1"
+    },
+    {
+      "id": "fsd-2026-12-21-ee3009-1",
+      "code": "EE3009",
+      "title": "Computer Architecture",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BCS-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 265
+      },
+      "raw": "EE3009 - Computer Architecture (St: 265) BCS-5"
+    },
+    {
+      "id": "fsd-2026-12-21-el2001-0",
+      "code": "EL2001",
+      "title": "Electronic Circuit Design - Lab",
+      "kind": "lab",
+      "date": "2026-12-21",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BEE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 28
+      },
+      "raw": "EL2001 - Electronic Circuit Design - Lab (St: 28) BEE-5"
+    },
+    {
+      "id": "fsd-2026-12-21-ee2003-1",
+      "code": "EE2003",
+      "title": "Computer Organization and Assembly Language",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BAI-3"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BCS-5"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCS-3"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 485
+      },
+      "raw": "EE2003 - Computer Organization and Assembly Language (St: 485) BAI-3, BCS-5, BCS-3, BSE-3"
+    },
+    {
+      "id": "fsd-2026-12-21-ee1004-0",
+      "code": "EE1004",
+      "title": "Electronic Devices and Circuits",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 56
+      },
+      "raw": "EE1004 - Electronic Devices and Circuits (St: 56) BCE-3"
+    },
+    {
+      "id": "fsd-2026-12-21-mg4011-1",
+      "code": "MG4011",
+      "title": "Entrepreneurship",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BCS-9"
+        },
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BFT-5"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BSBA-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 80
+      },
+      "raw": "MG4011 - Entrepreneurship (St: 80) BCS-9, BFT-5, BSBA-7"
+    },
+    {
+      "id": "fsd-2026-12-21-ss2031-0",
+      "code": "SS2031",
+      "title": "French Language",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BAI-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 69
+      },
+      "raw": "SS2031 - French Language (St: 69) BAI-7"
+    },
+    {
+      "id": "fsd-2026-12-21-mg3006-1",
+      "code": "MG3006",
+      "title": "Operations Management",
+      "kind": "theory",
+      "date": "2026-12-21",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BBA-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 18
+      },
+      "raw": "MG3006 - Operations Management (St: 18) BBA-5"
+    },
+    {
+      "id": "fsd-2026-12-21-cl1002-0",
+      "code": "CL1002",
+      "title": "Programming Fundamentals - Lab",
+      "kind": "lab",
+      "date": "2026-12-21",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BAI-1"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCS-1"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 435
+      },
+      "raw": "CL1002 - Programming Fundamentals - Lab (St: 435) BAI-1, BCS-1, BSE-1"
+    },
+    {
+      "id": "fsd-2026-12-21-sl1016-1",
+      "code": "SL1016",
+      "title": "English - I - Lab",
+      "kind": "lab",
+      "date": "2026-12-21",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BBA-1"
+        },
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BFT-1"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSBA-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 165
+      },
+      "raw": "SL1016 - English - I - Lab (St: 165) BBA-1, BFT-1, BSBA-1"
+    },
+    {
+      "id": "fsd-2026-12-22-cs4031-0",
+      "code": "CS4031",
+      "title": "Compiler Construction",
+      "kind": "theory",
+      "date": "2026-12-22",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BCS-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 283
+      },
+      "raw": "CS4031 - Compiler Construction (St: 283) BCS-7"
+    },
+    {
+      "id": "fsd-2026-12-22-cs6052-0",
+      "code": "CS6052",
+      "title": "Advanced Optical Networks",
+      "kind": "theory",
+      "date": "2026-12-22",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "PhD(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PCS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 2,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 15
+      },
+      "raw": "CS6052 - Advanced Optical Networks (St: 15) PCS-1"
+    },
+    {
+      "id": "fsd-2026-12-23-sl1004-0",
+      "code": "SL1004",
+      "title": "English Composition and Comprehension - Lab",
+      "kind": "lab",
+      "date": "2026-12-23",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BCS-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 1
+      },
+      "raw": "SL1004 - English Composition and Comprehension - Lab (St: 1) BCS-9"
+    },
+    {
+      "id": "fsd-2026-12-23-cs4043-1",
+      "code": "CS4043",
+      "title": "Advanced Programming",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BAI-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 47
+      },
+      "raw": "CS4043 - Advanced Programming (St: 47) BAI-9"
+    },
+    {
+      "id": "fsd-2026-12-23-sl1012-0",
+      "code": "SL1012",
+      "title": "Functional English - Lab",
+      "kind": "lab",
+      "date": "2026-12-23",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BAI-1"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCS-1"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 437
+      },
+      "raw": "SL1012 - Functional English - Lab (St: 437) BAI-1, BCS-1, BSE-1"
+    },
+    {
+      "id": "fsd-2026-12-23-al2002-1",
+      "code": "AL2002",
+      "title": "Artificial Intelligence - Lab",
+      "kind": "lab",
+      "date": "2026-12-23",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 115
+      },
+      "raw": "AL2002 - Artificial Intelligence - Lab (St: 115) BSE-5"
+    },
+    {
+      "id": "fsd-2026-12-23-cs2003-1",
+      "code": "CS2003",
+      "title": "Data Structures and Business Applications",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSBA-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 38
+      },
+      "raw": "CS2003 - Data Structures and Business Applications (St: 38) BSBA-5"
+    },
+    {
+      "id": "fsd-2026-12-23-ee3006-1",
+      "code": "EE3006",
+      "title": "Embedded Systems",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 30
+      },
+      "raw": "EE3006 - Embedded Systems (St: 30) BEE-7"
+    },
+    {
+      "id": "fsd-2026-12-23-cs3017-1",
+      "code": "CS3017",
+      "title": "Enterprise Systems and Applications",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BFT-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 38
+      },
+      "raw": "CS3017 - Enterprise Systems and Applications (St: 38) BFT-5"
+    },
+    {
+      "id": "fsd-2026-12-23-ee3012-1",
+      "code": "EE3012",
+      "title": "µP Interfacing and Programming",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BEE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 71
+      },
+      "raw": "EE3012 - µP Interfacing and Programming (St: 71) BEE-5"
+    },
+    {
+      "id": "fsd-2026-12-23-ee3002-1",
+      "code": "EE3002",
+      "title": "µP Interfacing and Programming",
+      "kind": "theory",
+      "date": "2026-12-23",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 4
+      },
+      "raw": "EE3002 - µP Interfacing and Programming (St: 4) BEE-7"
+    },
+    {
+      "id": "fsd-2026-12-24-cs6022-0",
+      "code": "CS6022",
+      "title": "Advanced Topics in Software Testing",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "PhD(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PCS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 7
+      },
+      "raw": "CS6022 - Advanced Topics in Software Testing (St: 7) PCS-1"
+    },
+    {
+      "id": "fsd-2026-12-24-cl1009-1",
+      "code": "CL1009",
+      "title": "Applications of Information Communication Technologies - Lab",
+      "kind": "lab",
+      "date": "2026-12-24",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCE-1"
+        },
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BEE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 146
+      },
+      "raw": "CL1009 - Applications of Information Communication Technologies - Lab (St: 146) BCE-1, BEE-1"
+    },
+    {
+      "id": "fsd-2026-12-24-cs3001-0",
+      "code": "CS3001",
+      "title": "Computer Networks",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BCS-7"
+        },
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BAI-5"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BCS-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 333
+      },
+      "raw": "CS3001 - Computer Networks (St: 333) BCS-7, BAI-5, BCS-5"
+    },
+    {
+      "id": "fsd-2026-12-24-ba3002-1",
+      "code": "BA3002",
+      "title": "Business Data and Text Mining",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BSBA-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 29
+      },
+      "raw": "BA3002 - Business Data and Text Mining (St: 29) BSBA-7"
+    },
+    {
+      "id": "fsd-2026-12-24-mg2009-0",
+      "code": "MG2009",
+      "title": "Data Analysis for Business II",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BBA-3"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSBA-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 80
+      },
+      "raw": "MG2009 - Data Analysis for Business II (St: 80) BBA-3, BSBA-3"
+    },
+    {
+      "id": "fsd-2026-12-24-mt2004-1",
+      "code": "MT2004",
+      "title": "Business Math – II",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BFT-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 59
+      },
+      "raw": "MT2004 - Business Math – II (St: 59) BFT-3"
+    },
+    {
+      "id": "fsd-2026-12-24-cs5001-0",
+      "code": "CS5001",
+      "title": "Research Methodology",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "MS(DS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MDS-1"
+        },
+        {
+          "program": "MS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MCS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 36
+      },
+      "raw": "CS5001 - Research Methodology (St: 36) MDS-1, MCS-1"
+    },
+    {
+      "id": "fsd-2026-12-24-mg4001-1",
+      "code": "MG4001",
+      "title": "Economy of Pakistan",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BBA-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 21
+      },
+      "raw": "MG4001 - Economy of Pakistan (St: 21) BBA-7"
+    },
+    {
+      "id": "fsd-2026-12-24-ss5005-0",
+      "code": "SS5005",
+      "title": "Research Methodology",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "PhD(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PCS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 2
+      },
+      "raw": "SS5005 - Research Methodology (St: 2) PCS-1"
+    },
+    {
+      "id": "fsd-2026-12-24-mg1001-1",
+      "code": "MG1001",
+      "title": "Fundamentals of Management",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BCS-9"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BSE-9"
+        },
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BBA-1"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSBA-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 118
+      },
+      "raw": "MG1001 - Fundamentals of Management (St: 118) BCS-9, BSE-9, BBA-1, BSBA-1"
+    },
+    {
+      "id": "fsd-2026-12-24-se4094-1",
+      "code": "SE4094",
+      "title": "Software Testing",
+      "kind": "theory",
+      "date": "2026-12-24",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BSE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 80
+      },
+      "raw": "SE4094 - Software Testing (St: 80) BSE-7"
+    },
+    {
+      "id": "fsd-2026-12-24-el1004-0",
+      "code": "EL1004",
+      "title": "Electronic Devices and Circuits - Lab",
+      "kind": "lab",
+      "date": "2026-12-24",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 56
+      },
+      "raw": "EL1004 - Electronic Devices and Circuits - Lab (St: 56) BCE-3"
+    },
+    {
+      "id": "fsd-2026-12-24-el2031-0",
+      "code": "EL2031",
+      "title": "Instrumentation and Measurements - Lab",
+      "kind": "lab",
+      "date": "2026-12-24",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 23
+      },
+      "raw": "EL2031 - Instrumentation and Measurements - Lab (St: 23) BEE-7"
+    },
+    {
+      "id": "fsd-2026-12-26-ee3010-0",
+      "code": "EE3010",
+      "title": "Analogue and Digital Communication",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BEE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 60
+      },
+      "raw": "EE3010 - Analogue and Digital Communication (St: 60) BEE-5"
+    },
+    {
+      "id": "fsd-2026-12-26-mg3004-1",
+      "code": "MG3004",
+      "title": "Human Resource Mgmt.",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BBA-5"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSBA-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 53
+      },
+      "raw": "MG3004 - Human Resource Mgmt. (St: 53) BBA-5, BSBA-5"
+    },
+    {
+      "id": "fsd-2026-12-26-ee3003-0",
+      "code": "EE3003",
+      "title": "Analogue and Digital Communication",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 7
+      },
+      "raw": "EE3003 - Analogue and Digital Communication (St: 7) BEE-7"
+    },
+    {
+      "id": "fsd-2026-12-26-mg2001-1",
+      "code": "MG2001",
+      "title": "Organizational Behaviour",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BBA-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 23
+      },
+      "raw": "MG2001 - Organizational Behaviour (St: 23) BBA-3"
+    },
+    {
+      "id": "fsd-2026-12-26-me2002-0",
+      "code": "ME2002",
+      "title": "Applied Thermodynamics",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 3
+      },
+      "raw": "ME2002 - Applied Thermodynamics (St: 3) BEE-7"
+    },
+    {
+      "id": "fsd-2026-12-26-ss1015-1",
+      "code": "SS1015",
+      "title": "Pakistan Studies",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BEE-1"
+        },
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCE-1"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSBA-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 211
+      },
+      "raw": "SS1015 - Pakistan Studies (St: 211) BEE-1, BCE-1, BSBA-1"
+    },
+    {
+      "id": "fsd-2026-12-26-mt2013-0",
+      "code": "MT2013",
+      "title": "Complex Variables and Transforms",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BEE-3"
+        },
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 95
+      },
+      "raw": "MT2013 - Complex Variables and Transforms (St: 95) BEE-3, BCE-3"
+    },
+    {
+      "id": "fsd-2026-12-26-cs4001-1",
+      "code": "CS4001",
+      "title": "Professional Practices in IT",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BCS-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 304
+      },
+      "raw": "CS4001 - Professional Practices in IT (St: 304) BCS-7"
+    },
+    {
+      "id": "fsd-2026-12-26-mt2011-0",
+      "code": "MT2011",
+      "title": "Complex Variables and Transforms",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BEE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 18
+      },
+      "raw": "MT2011 - Complex Variables and Transforms (St: 18) BEE-5"
+    },
+    {
+      "id": "fsd-2026-12-26-se4013-1",
+      "code": "SE4013",
+      "title": "Secure Software Development",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BSE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 52
+      },
+      "raw": "SE4013 - Secure Software Development (St: 52) BSE-7"
+    },
+    {
+      "id": "fsd-2026-12-26-mt2003-0",
+      "code": "MT2003",
+      "title": "Complex Variables and Transforms",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 1
+      },
+      "raw": "MT2003 - Complex Variables and Transforms (St: 1) BEE-7"
+    },
+    {
+      "id": "fsd-2026-12-26-se3005-1",
+      "code": "SE3005",
+      "title": "Software Construction and Development",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 106
+      },
+      "raw": "SE3005 - Software Construction and Development (St: 106) BSE-5"
+    },
+    {
+      "id": "fsd-2026-12-26-cs2012-0",
+      "code": "CS2012",
+      "title": "Introduction to Object - Oriented Programming",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BFT-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 53
+      },
+      "raw": "CS2012 - Introduction to Object - Oriented Programming (St: 53) BFT-3"
+    },
+    {
+      "id": "fsd-2026-12-26-se1001-0",
+      "code": "SE1001",
+      "title": "Introduction to Software Engineering",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 87
+      },
+      "raw": "SE1001 - Introduction to Software Engineering (St: 87) BSE-3"
+    },
+    {
+      "id": "fsd-2026-12-26-ss1007-0",
+      "code": "SS1007",
+      "title": "Islamic Studies/Ethics",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCS-1"
+        },
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BAI-1"
+        },
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BBA-1"
+        },
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BFT-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 401
+      },
+      "raw": "SS1007 - Islamic Studies/Ethics (St: 401) BCS-1, BAI-1, BBA-1, BFT-1"
+    },
+    {
+      "id": "fsd-2026-12-26-ba4002-0",
+      "code": "BA4002",
+      "title": "Predictive Analytics",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BSBA-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 25
+      },
+      "raw": "BA4002 - Predictive Analytics (St: 25) BSBA-7"
+    },
+    {
+      "id": "fsd-2026-12-26-cs3009-0",
+      "code": "CS3009",
+      "title": "Software Engineering",
+      "kind": "theory",
+      "date": "2026-12-26",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BCS-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 3
+      },
+      "raw": "CS3009 - Software Engineering (St: 3) BCS-9"
+    },
+    {
+      "id": "fsd-2026-12-28-ns1001-0",
+      "code": "NS1001",
+      "title": "Applied Physics",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 139
+      },
+      "raw": "NS1001 - Applied Physics (St: 139) BSE-1"
+    },
+    {
+      "id": "fsd-2026-12-28-mg3014-1",
+      "code": "MG3014",
+      "title": "Advanced Business Communications",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BBA-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 21
+      },
+      "raw": "MG3014 - Advanced Business Communications (St: 21) BBA-5"
+    },
+    {
+      "id": "fsd-2026-12-28-ns1007-0",
+      "code": "NS1007",
+      "title": "Applied Physics",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BEE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 6
+      },
+      "raw": "NS1007 - Applied Physics (St: 6) BEE-3"
+    },
+    {
+      "id": "fsd-2026-12-28-mg2012-1",
+      "code": "MG2012",
+      "title": "Business Economics",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BBA-3"
+        },
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BFT-3"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSBA-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 127
+      },
+      "raw": "MG2012 - Business Economics (St: 127) BBA-3, BFT-3, BSBA-3"
+    },
+    {
+      "id": "fsd-2026-12-28-ee2004-0",
+      "code": "EE2004",
+      "title": "Electrical Network Analysis",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BEE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 58
+      },
+      "raw": "EE2004 - Electrical Network Analysis (St: 58) BEE-3"
+    },
+    {
+      "id": "fsd-2026-12-28-ee2007-1",
+      "code": "EE2007",
+      "title": "Data Communication and Networks",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BEE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 42
+      },
+      "raw": "EE2007 - Data Communication and Networks (St: 42) BEE-5"
+    },
+    {
+      "id": "fsd-2026-12-28-mt4031-0",
+      "code": "MT4031",
+      "title": "Operations Research",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BCS-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 35
+      },
+      "raw": "MT4031 - Operations Research (St: 35) BCS-9"
+    },
+    {
+      "id": "fsd-2026-12-28-ai4019-1",
+      "code": "AI4019",
+      "title": "Edge Computing and Intelligent Systems",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BAI-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 42
+      },
+      "raw": "AI4019 - Edge Computing and Intelligent Systems (St: 42) BAI-9"
+    },
+    {
+      "id": "fsd-2026-12-28-ns1002-0",
+      "code": "NS1002",
+      "title": "Physics for Engineers",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BEE-1"
+        },
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 140
+      },
+      "raw": "NS1002 - Physics for Engineers (St: 140) BEE-1, BCE-1"
+    },
+    {
+      "id": "fsd-2026-12-28-cs1001-1",
+      "code": "CS1001",
+      "title": "IT in Business",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BBA-1"
+        },
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BFT-1"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSBA-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 166
+      },
+      "raw": "CS1001 - IT in Business (St: 166) BBA-1, BFT-1, BSBA-1"
+    },
+    {
+      "id": "fsd-2026-12-28-ai5011-0",
+      "code": "AI5011",
+      "title": "Quality Assurance of AI Models",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "MS(DS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 2,
+          "sourceLabel": "MDS-2"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 2
+      },
+      "raw": "AI5011 - Quality Assurance of AI Models (St: 2) MDS-2"
+    },
+    {
+      "id": "fsd-2026-12-28-ss2002-1",
+      "code": "SS2002",
+      "title": "Micro Economics",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BFT-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 13
+      },
+      "raw": "SS2002 - Micro Economics (St: 13) BFT-5"
+    },
+    {
+      "id": "fsd-2026-12-28-cs6063-0",
+      "code": "CS6063",
+      "title": "Quality Assurance of Generative AI Models",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "PhD(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PCS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 11
+      },
+      "raw": "CS6063 - Quality Assurance of Generative AI Models (St: 11) PCS-1"
+    },
+    {
+      "id": "fsd-2026-12-28-se2001-0",
+      "code": "SE2001",
+      "title": "Software Requirements Engineering",
+      "kind": "theory",
+      "date": "2026-12-28",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 3,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 17
+      },
+      "raw": "SE2001 - Software Requirements Engineering (St: 17) BSE-5"
+    },
+    {
+      "id": "fsd-2026-12-29-el2003-0",
+      "code": "EL2003",
+      "title": "Computer Organization and Assembly Language - Lab",
+      "kind": "lab",
+      "date": "2026-12-29",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BAI-3"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCS-3"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BCS-5"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 487
+      },
+      "raw": "EL2003 - Computer Organization and Assembly Language - Lab (St: 487) BAI-3, BCS-3, BCS-5, BSE-3"
+    },
+    {
+      "id": "fsd-2026-12-29-lg3003-1",
+      "code": "LG3003",
+      "title": "Basic Econometrics - Lab",
+      "kind": "lab",
+      "date": "2026-12-29",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BFT-5"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSBA-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 74
+      },
+      "raw": "LG3003 - Basic Econometrics - Lab (St: 74) BFT-5, BSBA-5"
+    },
+    {
+      "id": "fsd-2026-12-30-el2007-0",
+      "code": "EL2007",
+      "title": "Data Communication and Networks - Lab",
+      "kind": "lab",
+      "date": "2026-12-30",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BEE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 42
+      },
+      "raw": "EL2007 - Data Communication and Networks - Lab (St: 42) BEE-5"
+    },
+    {
+      "id": "fsd-2026-12-30-cl3001-1",
+      "code": "CL3001",
+      "title": "Computer Networks - Lab",
+      "kind": "lab",
+      "date": "2026-12-30",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BAI-5"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BCS-5"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BCS-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 334
+      },
+      "raw": "CL3001 - Computer Networks - Lab (St: 334) BAI-5, BCS-5, BCS-7"
+    },
+    {
+      "id": "fsd-2026-12-30-ee2001-0",
+      "code": "EE2001",
+      "title": "Electronic Circuit Design",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BEE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 28
+      },
+      "raw": "EE2001 - Electronic Circuit Design (St: 28) BEE-5"
+    },
+    {
+      "id": "fsd-2026-12-30-cl2021-1",
+      "code": "CL2021",
+      "title": "Object Oriented Data Structures - Lab",
+      "kind": "lab",
+      "date": "2026-12-30",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BEE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 55
+      },
+      "raw": "CL2021 - Object Oriented Data Structures - Lab (St: 55) BEE-3"
+    },
+    {
+      "id": "fsd-2026-12-30-ss1016-0",
+      "code": "SS1016",
+      "title": "English - I",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BBA-1"
+        },
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BFT-1"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSBA-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 161
+      },
+      "raw": "SS1016 - English - I (St: 161) BBA-1, BFT-1, BSBA-1"
+    },
+    {
+      "id": "fsd-2026-12-30-mt4032-1",
+      "code": "MT4032",
+      "title": "Stochastic Processes",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BSE-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 10
+      },
+      "raw": "MT4032 - Stochastic Processes (St: 10) BSE-9"
+    },
+    {
+      "id": "fsd-2026-12-30-ss1005-0",
+      "code": "SS1005",
+      "title": "English Language",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BEE-1"
+        },
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 146
+      },
+      "raw": "SS1005 - English Language (St: 146) BEE-1, BCE-1"
+    },
+    {
+      "id": "fsd-2026-12-30-ds5007-0",
+      "code": "DS5007",
+      "title": "Natural Language Processing",
+      "kind": "theory",
+      "date": "2026-12-30",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "MS(DS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MDS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 13
+      },
+      "raw": "DS5007 - Natural Language Processing (St: 13) MDS-1"
+    },
+    {
+      "id": "fsd-2026-12-31-ss1013-0",
+      "code": "SS1013",
+      "title": "Ideology and Constitution of Pakistan",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCS-1"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSE-1"
+        },
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BFT-3"
+        },
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BBA-3"
+        },
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BAI-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 518
+      },
+      "raw": "SS1013 - Ideology and Constitution of Pakistan (St: 518) BCS-1, BSE-1, BFT-3, BBA-3, BAI-1"
+    },
+    {
+      "id": "fsd-2026-12-31-cs1005-1",
+      "code": "CS1005",
+      "title": "Discrete Structures",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCS-3"
+        },
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 334
+      },
+      "raw": "CS1005 - Discrete Structures (St: 334) BCS-3, BCE-3"
+    },
+    {
+      "id": "fsd-2026-12-31-cs4085-0",
+      "code": "CS4085",
+      "title": "MLOps",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BCS-9"
+        },
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BAI-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 41
+      },
+      "raw": "CS4085 - MLOps (St: 41) BCS-9, BAI-7"
+    },
+    {
+      "id": "fsd-2026-12-31-mg2011-1",
+      "code": "MG2011",
+      "title": "Environmental Science and Sustainability for Business",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BBA-9"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSBA-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 58
+      },
+      "raw": "MG2011 - Environmental Science and Sustainability for Business (St: 58) BBA-9, BSBA-3"
+    },
+    {
+      "id": "fsd-2026-12-31-af3001-1",
+      "code": "AF3001",
+      "title": "Financial Management",
+      "kind": "theory",
+      "date": "2026-12-31",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BBA-5"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSBA-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 54
+      },
+      "raw": "AF3001 - Financial Management (St: 54) BBA-5, BSBA-5"
+    },
+    {
+      "id": "fsd-2026-12-31-al2001-1",
+      "code": "AL2001",
+      "title": "Programming for AI - Lab",
+      "kind": "lab",
+      "date": "2026-12-31",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BAI-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 90
+      },
+      "raw": "AL2001 - Programming for AI - Lab (St: 90) BAI-3"
+    },
+    {
+      "id": "fsd-2027-01-01-cs4048-0",
+      "code": "CS4048",
+      "title": "Data Science",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BCS-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 159
+      },
+      "raw": "CS4048 - Data Science (St: 159) BCS-7"
+    },
+    {
+      "id": "fsd-2027-01-01-me1001-1",
+      "code": "ME1001",
+      "title": "Engineering Drawing",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BEE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 78
+      },
+      "raw": "ME1001 - Engineering Drawing (St: 78) BEE-1"
+    },
+    {
+      "id": "fsd-2027-01-01-mg4015-0",
+      "code": "MG4015",
+      "title": "Engineering Management",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 49
+      },
+      "raw": "MG4015 - Engineering Management (St: 49) BEE-7"
+    },
+    {
+      "id": "fsd-2027-01-01-mg1002-1",
+      "code": "MG1002",
+      "title": "Marketing Management",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BFT-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 55
+      },
+      "raw": "MG1002 - Marketing Management (St: 55) BFT-1"
+    },
+    {
+      "id": "fsd-2027-01-01-cs2021-1",
+      "code": "CS2021",
+      "title": "Object Oriented Data Structures",
+      "kind": "theory",
+      "date": "2027-01-01",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BEE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 55
+      },
+      "raw": "CS2021 - Object Oriented Data Structures (St: 55) BEE-3"
+    },
+    {
+      "id": "fsd-2027-01-02-lg2009-0",
+      "code": "LG2009",
+      "title": "Data Analysis for Business II - Lab",
+      "kind": "lab",
+      "date": "2027-01-02",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BBA-3"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSBA-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 81
+      },
+      "raw": "LG2009 - Data Analysis for Business II - Lab (St: 81) BBA-3, BSBA-3"
+    },
+    {
+      "id": "fsd-2027-01-02-cs5033-1",
+      "code": "CS5033",
+      "title": "Advanced Computer Vision",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "MS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MCS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 4
+      },
+      "raw": "CS5033 - Advanced Computer Vision (St: 4) MCS-1"
+    },
+    {
+      "id": "fsd-2027-01-02-mt1004-0",
+      "code": "MT1004",
+      "title": "Linear Algebra",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCS-3"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BSE-3"
+        },
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BAI-3"
+        },
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BCE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 512
+      },
+      "raw": "MT1004 - Linear Algebra (St: 512) BCS-3, BSE-3, BAI-3, BCE-3"
+    },
+    {
+      "id": "fsd-2027-01-02-cs6039-1",
+      "code": "CS6039",
+      "title": "Advanced Computer Vision",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "PhD(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PCS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 4
+      },
+      "raw": "CS6039 - Advanced Computer Vision (St: 4) PCS-1"
+    },
+    {
+      "id": "fsd-2027-01-02-se4095-0",
+      "code": "SE4095",
+      "title": "Social Network: Theory and Practice",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BSE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 86
+      },
+      "raw": "SE4095 - Social Network: Theory and Practice (St: 86) BSE-7"
+    },
+    {
+      "id": "fsd-2027-01-02-mg3003-1",
+      "code": "MG3003",
+      "title": "Basic Econometrics",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BFT-5"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSBA-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 72
+      },
+      "raw": "MG3003 - Basic Econometrics (St: 72) BFT-5, BSBA-5"
+    },
+    {
+      "id": "fsd-2027-01-02-ai4002-1",
+      "code": "AI4002",
+      "title": "Computer Vision",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BAI-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 49
+      },
+      "raw": "AI4002 - Computer Vision (St: 49) BAI-7"
+    },
+    {
+      "id": "fsd-2027-01-02-cs4059-1",
+      "code": "CS4059",
+      "title": "Fundamentals of Computer Vision",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BEE-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 3
+      },
+      "raw": "CS4059 - Fundamentals of Computer Vision (St: 3) BEE-9"
+    },
+    {
+      "id": "fsd-2027-01-02-cl1000-1",
+      "code": "CL1000",
+      "title": "Introduction to Information and Communication Technology",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BAI-1"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCS-1"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 434
+      },
+      "raw": "CL1000 - Introduction to Information and Communication Technology (St: 434) BAI-1, BCS-1, BSE-1"
+    },
+    {
+      "id": "fsd-2027-01-02-ai3002-1",
+      "code": "AI3002",
+      "title": "Machine Learning",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BAI-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 52
+      },
+      "raw": "AI3002 - Machine Learning (St: 52) BAI-5"
+    },
+    {
+      "id": "fsd-2027-01-02-ss2019-1",
+      "code": "SS2019",
+      "title": "Psychology",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BFT-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 52
+      },
+      "raw": "SS2019 - Psychology (St: 52) BFT-3"
+    },
+    {
+      "id": "fsd-2027-01-02-ss2003-1",
+      "code": "SS2003",
+      "title": "Psychology",
+      "kind": "theory",
+      "date": "2027-01-02",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BCS-9"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 1
+      },
+      "raw": "SS2003 - Psychology (St: 1) BCS-9"
+    },
+    {
+      "id": "fsd-2027-01-02-el3010-0",
+      "code": "EL3010",
+      "title": "Analogue and Digital Communication - Lab",
+      "kind": "lab",
+      "date": "2027-01-02",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BEE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 60
+      },
+      "raw": "EL3010 - Analogue and Digital Communication - Lab (St: 60) BEE-5"
+    },
+    {
+      "id": "fsd-2027-01-02-el3003-0",
+      "code": "EL3003",
+      "title": "Analogue and Digital Communication - Lab",
+      "kind": "lab",
+      "date": "2027-01-02",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 4,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 7
+      },
+      "raw": "EL3003 - Analogue and Digital Communication - Lab (St: 7) BEE-7"
+    },
+    {
+      "id": "fsd-2027-01-04-mt1001-0",
+      "code": "MT1001",
+      "title": "Applied Calculus",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BEE-1"
+        },
+        {
+          "program": "BS(CE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCE-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 145
+      },
+      "raw": "MT1001 - Applied Calculus (St: 145) BEE-1, BCE-1"
+    },
+    {
+      "id": "fsd-2027-01-04-mg4036-1",
+      "code": "MG4036",
+      "title": "Advanced Business Concepts",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BBA-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 37
+      },
+      "raw": "MG4036 - Advanced Business Concepts (St: 37) BBA-7"
+    },
+    {
+      "id": "fsd-2027-01-04-mt1003-0",
+      "code": "MT1003",
+      "title": "Calculus and Analytical Geometry",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BCS-1"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSE-1"
+        },
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BAI-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 440
+      },
+      "raw": "MT1003 - Calculus and Analytical Geometry (St: 440) BCS-1, BSE-1, BAI-1"
+    },
+    {
+      "id": "fsd-2027-01-04-ai4003-1",
+      "code": "AI4003",
+      "title": "Applied Machine Learning",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BEE-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 50
+      },
+      "raw": "AI4003 - Applied Machine Learning (St: 50) BEE-7"
+    },
+    {
+      "id": "fsd-2027-01-04-me2001-1",
+      "code": "ME2001",
+      "title": "Basic Mechanical Engineering",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BEE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 76
+      },
+      "raw": "ME2001 - Basic Mechanical Engineering (St: 76) BEE-5"
+    },
+    {
+      "id": "fsd-2027-01-04-ai3001-1",
+      "code": "AI3001",
+      "title": "Knowledge Representation and Reasoning",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BAI-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 43
+      },
+      "raw": "AI3001 - Knowledge Representation and Reasoning (St: 43) BAI-5"
+    },
+    {
+      "id": "fsd-2027-01-04-se3002-1",
+      "code": "SE3002",
+      "title": "Software Quality Engineering",
+      "kind": "theory",
+      "date": "2027-01-04",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BSE-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 100
+      },
+      "raw": "SE3002 - Software Quality Engineering (St: 100) BSE-5"
+    },
+    {
+      "id": "fsd-2027-01-05-cs5009-0",
+      "code": "CS5009",
+      "title": "Advanced Operating Systems",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "MS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MCS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 23
+      },
+      "raw": "CS5009 - Advanced Operating Systems (St: 23) MCS-1"
+    },
+    {
+      "id": "fsd-2027-01-05-af2004-1",
+      "code": "AF2004",
+      "title": "Business Finance",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BFT-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 66
+      },
+      "raw": "AF2004 - Business Finance (St: 66) BFT-3"
+    },
+    {
+      "id": "fsd-2027-01-05-cs3014-0",
+      "code": "CS3014",
+      "title": "Applied Human Computer Interaction",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 5,
+          "sourceLabel": "BCS-5"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 280
+      },
+      "raw": "CS3014 - Applied Human Computer Interaction (St: 280) BCS-5"
+    },
+    {
+      "id": "fsd-2027-01-05-ss2041-1",
+      "code": "SS2041",
+      "title": "Critical Thinking",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BBA-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 27
+      },
+      "raw": "SS2041 - Critical Thinking (St: 27) BBA-3"
+    },
+    {
+      "id": "fsd-2027-01-05-af1001-0",
+      "code": "AF1001",
+      "title": "Fundamentals of Accounting",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BBA-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 11
+      },
+      "raw": "AF1001 - Fundamentals of Accounting (St: 11) BBA-3"
+    },
+    {
+      "id": "fsd-2027-01-05-ds5002-1",
+      "code": "DS5002",
+      "title": "Data Science Tools and Techniques",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "MS(DS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "MDS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 19
+      },
+      "raw": "DS5002 - Data Science Tools and Techniques (St: 19) MDS-1"
+    },
+    {
+      "id": "fsd-2027-01-05-af1003-0",
+      "code": "AF1003",
+      "title": "Introduction to Financial Accounting",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BBA",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BBA-1"
+        },
+        {
+          "program": "BS(FT)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BFT-1"
+        },
+        {
+          "program": "BS(BA)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "BSBA-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 158
+      },
+      "raw": "AF1003 - Introduction to Financial Accounting (St: 158) BBA-1, BFT-1, BSBA-1"
+    },
+    {
+      "id": "fsd-2027-01-05-cs3002-1",
+      "code": "CS3002",
+      "title": "Information Security",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 9,
+          "sourceLabel": "BCS-9"
+        },
+        {
+          "program": "BS(SE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BSE-7"
+        },
+        {
+          "program": "BS(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 7,
+          "sourceLabel": "BCS-7"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 267
+      },
+      "raw": "CS3002 - Information Security (St: 267) BCS-9, BSE-7, BCS-7"
+    },
+    {
+      "id": "fsd-2027-01-05-ai2001-1",
+      "code": "AI2001",
+      "title": "Programming for AI",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "BS(AI)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BAI-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 90
+      },
+      "raw": "AI2001 - Programming for AI (St: 90) BAI-3"
+    },
+    {
+      "id": "fsd-2027-01-05-cs6009-1",
+      "code": "CS6009",
+      "title": "Tools and Techniques For Data Science",
+      "kind": "theory",
+      "date": "2027-01-05",
+      "start": "13:30",
+      "end": "16:30",
+      "cohorts": [
+        {
+          "program": "PhD(CS)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 1,
+          "sourceLabel": "PCS-1"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 1
+      },
+      "raw": "CS6009 - Tools and Techniques For Data Science (St: 1) PCS-1"
+    },
+    {
+      "id": "fsd-2027-01-05-el1005-0",
+      "code": "EL1005",
+      "title": "Digital Logic Design - Lab",
+      "kind": "lab",
+      "date": "2027-01-05",
+      "start": "09:30",
+      "end": "12:30",
+      "cohorts": [
+        {
+          "program": "BS(EE)",
+          "batch": null,
+          "section": null,
+          "group": null,
+          "semester": 3,
+          "sourceLabel": "BEE-3"
+        }
+      ],
+      "flags": [],
+      "source": {
+        "page": 5,
+        "school": "All",
+        "timeSource": "column_header",
+        "studentCount": 62
+      },
+      "raw": "EL1005 - Digital Logic Design - Lab (St: 62) BEE-3"
+    }
+  ],
+  "audit": {
+    "notes": [
+      {
+        "text": "All 19 daily paper counts (91 AM, 95 PM) match the official exam-statistics table. Some printed student totals differ from the sum of the individual row student counts; preserve each source row and its printed count. No exam dates or slots were inferred from the student totals."
+      }
+    ],
+    "unparsedCells": [],
+    "flaggedCount": 0
+  }
+}

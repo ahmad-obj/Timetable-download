@@ -1,0 +1,4 @@
+import {validateDataset} from '../studio/state.mjs';
+// The legacy Islamabad source key is preserved for existing saved schedules.
+export const campusRegistry=Object.freeze([{key:'campus',name:'Islamabad',file:'islamabad-fall-2026.json'},{key:'lahore',name:'Lahore',file:'lahore-fall-2026.json'},{key:'faisalabad',name:'Chiniot-Faisalabad',file:'faisalabad-fall-2026.json'}]);
+export async function loadCampusDatasets(){const results=await Promise.all(campusRegistry.map(async c=>{try{const r=await fetch(new URL(c.file,import.meta.url),{signal:AbortSignal.timeout(8000)});if(!r.ok)throw Error('HTTP '+r.status);const data=validateDataset(await r.json());if(data.manifest.campus!==c.name)throw Error('Campus mismatch');return [c.key,data];}catch{return [c.key,null];}}));return Object.fromEntries(results);}
