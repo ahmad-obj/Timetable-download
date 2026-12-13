@@ -1,0 +1,5 @@
+# Template text editing
+
+The Collection editor now supports optional per-label text customization on the existing SVG preview. The approved default compositions remain unchanged. Use **Edit** to move/resize the complete calendar, and **Text** or click a visible label to edit, move, remove/restore, resize, recolor, or add text. Edits are local to the current rendered composition; changing design controls re-renders the template and resets these edits, as with calendar placement. The confirmed exam dataset and plain printable timetable are not changed. PNG and SVG use the same edited scene, without selection outlines or editor controls. Pixel Brooklyn retains vector pixel glyphs for supported characters; decorative outlined date artwork is not a text label. Custom text can overlap other design elements if moved or expanded; position and size are intentionally user-controlled.
+
+The timetable's additional-subject checkbox is now centered and highlighted with the existing theme tokens. The underlying campus-specific selection logic is unchanged.
